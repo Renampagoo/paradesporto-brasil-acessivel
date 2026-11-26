@@ -1,0 +1,83 @@
+/* ===== Trilhas de gamificação — piloto (estilos próprios; base em css/pd.css) ===== */
+.tg-painel{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.tg-kpi{background:var(--pd-branco);border-radius:var(--raio);box-shadow:var(--sombra);padding:1rem 1.25rem}
+.tg-kpi__r{display:block;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pd-cinza)}
+.tg-kpi__v{display:block;font:400 2.25rem/1.1 var(--f-titulo);color:var(--pd-tinta)}
+.tg-barra{height:14px;border-radius:999px;background:var(--pd-linha);overflow:hidden;margin:.5rem 0 .25rem}
+.tg-barra>span{display:block;height:100%;background:var(--pd-verde);transition:width .4s}
+.tg-trilhas{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.tg-trilha{display:flex;flex-direction:column;gap:.6rem;border-top:8px solid var(--cor,var(--pd-azul))}
+.tg-trilha h3{margin:0}
+.tg-trilha dl{display:grid;grid-template-columns:auto 1fr;gap:.2rem .6rem;margin:0;font-size:.95rem}
+.tg-trilha dt{font-weight:700}
+.tg-trilha dd{margin:0}
+.tg-trilha .botao{margin-top:auto;align-self:flex-start}
+.tg-etapas{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));counter-reset:et}
+.tg-etapa{position:relative;background:var(--pd-branco);border-radius:var(--raio);box-shadow:var(--sombra);padding:1rem 1rem 1rem 1rem;border-left:8px solid var(--pd-linha)}
+.tg-etapa[data-estado="feita"]{border-left-color:var(--pd-verde)}
+.tg-etapa[data-estado="atual"]{border-left-color:var(--pd-laranja)}
+.tg-etapa__n{font:400 1.5rem/1 var(--f-titulo);color:var(--pd-tinta)}
+.tg-etapa__st{display:block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-top:.4rem}
+.tg-etapa[data-estado="feita"] .tg-etapa__st{color:var(--pd-verde-texto)}
+.tg-etapa[data-estado="atual"] .tg-etapa__st{color:var(--pd-laranja-texto)}
+.tg-etapa[data-estado="bloq"] .tg-etapa__st{color:var(--pd-cinza)}
+.tg-missao{margin-top:2rem}
+.tg-missao[hidden]{display:none}
+.tg-missao__cab{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin-bottom:1rem}
+.tg-mat{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:1rem 0 1.5rem}
+.tg-mat .cartao{display:flex;gap:1rem;align-items:flex-start;padding:1.25rem}
+.tg-mat img{width:72px;height:auto;border-radius:6px;flex:none;box-shadow:var(--sombra)}
+.tg-mat h4{margin:0 0 .3rem;font-size:1rem}
+.tg-mat p{margin:0 0 .5rem;font-size:.95rem}
+.tg-mat audio{width:100%;max-width:280px;margin-top:.25rem}
+.tg-q{border:1px solid var(--pd-linha);border-radius:var(--raio);padding:1rem 1.25rem;margin:0 0 1rem;background:var(--pd-branco)}
+.tg-q legend{font-weight:700;padding:0 .25rem;max-width:100%}
+.tg-q label{display:flex;gap:.6rem;align-items:flex-start;padding:.45rem .25rem;min-height:24px;cursor:pointer}
+.tg-q input[type=radio]{width:20px;height:20px;margin-top:.15rem;flex:none;accent-color:var(--pd-azul)}
+.tg-fb{margin:.5rem 0 0;padding:.6rem .8rem;border-radius:var(--raio-p);font-size:.95rem}
+.tg-fb:empty{display:none}
+.tg-fb--ok{background:var(--pd-verde-claro);color:var(--pd-tinta);border-left:6px solid var(--pd-verde)}
+.tg-fb--erro{background:var(--pd-laranja-claro);color:var(--pd-tinta);border-left:6px solid var(--pd-laranja)}
+.tg-ordem{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.6rem}
+.tg-ordem li{display:flex;gap:.75rem;align-items:center;background:var(--pd-branco);border:1px solid var(--pd-linha);border-radius:var(--raio-p);padding:.6rem .8rem}
+.tg-ordem__n{font:400 1.25rem/1 var(--f-titulo);min-width:1.5rem}
+.tg-ordem__t{flex:1}
+.tg-ordem button{min-width:40px;min-height:40px;border:1px solid var(--pd-borda-campo);background:var(--pd-branco);border-radius:var(--raio-p);cursor:pointer;font-size:1.1rem}
+.tg-ordem button:disabled{opacity:.4;cursor:not-allowed}
+.tg-assoc{display:grid;gap:.75rem;margin:0 0 1rem}
+.tg-assoc__l{display:grid;gap:.4rem;grid-template-columns:1fr;background:var(--pd-branco);border:1px solid var(--pd-linha);border-radius:var(--raio-p);padding:.75rem}
+@media(min-width:640px){.tg-assoc__l{grid-template-columns:1fr 1fr;align-items:center}}
+.tg-assoc select,.tg-texto{font:inherit;padding:.55rem .7rem;border:2px solid var(--pd-borda-campo);border-radius:var(--raio-p);background:#fff;color:var(--pd-tinta);width:100%}
+.tg-texto{min-height:8rem;resize:vertical}
+.tg-medalhas{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));list-style:none;padding:0;margin:0}
+.tg-medalha{text-align:center;background:var(--pd-branco);border-radius:var(--raio);box-shadow:var(--sombra);padding:1.25rem 1rem}
+.tg-medalha svg{width:64px;height:64px}
+.tg-medalha strong{display:block;margin-top:.5rem}
+.tg-medalha span{display:block;font-size:.85rem;color:var(--pd-cinza)}
+.tg-medalha[data-ok="0"] svg{filter:grayscale(1);opacity:.35}
+.tg-toast{position:fixed;left:50%;bottom:1.25rem;transform:translateX(-50%);background:var(--pd-tinta);color:#fff;padding:.8rem 1.2rem;border-radius:var(--raio-p);box-shadow:var(--sombra-g);z-index:50;max-width:calc(100% - 32px)}
+.tg-toast[hidden]{display:none}
+.tg-certificado{border:3px double var(--pd-verde);text-align:center}
+.tg-certificado[hidden]{display:none}
+.tg-aviso{font-size:.9rem;color:var(--pd-cinza)}
+.tg-tabela{width:100%;border-collapse:collapse;background:var(--pd-branco);border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra)}
+.tg-tabela th,.tg-tabela td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid var(--pd-linha);vertical-align:top}
+.tg-tabela th{background:var(--pd-tinta);color:#fff;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+@media (prefers-reduced-motion: reduce){.tg-barra>span{transition:none}}
+/* ===== área de Trilhas: componentes novos ===== */
+.tg-niveis4{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:n}
+.tg-niveis4 li{background:var(--pd-branco);border-radius:var(--raio);box-shadow:var(--sombra);padding:1.25rem;border-top:8px solid var(--cor)}
+.tg-niveis4 .tg-niveis4__n{display:block;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pd-cinza)}
+.tg-niveis4 h3{margin:.25rem 0 .5rem}
+.tg-niveis4 p{margin:0}
+.tg-nota{border-left:6px solid var(--pd-laranja);background:var(--pd-laranja-claro);padding:1rem 1.25rem;border-radius:var(--raio-p)}
+.tg-passos{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.tg-passos li{background:var(--pd-branco);border-radius:var(--raio);box-shadow:var(--sombra);padding:1.25rem}
+.tg-passos strong{display:block;font:400 1.35rem/1.2 var(--f-titulo);text-transform:uppercase;color:var(--pd-tinta);margin-bottom:.4rem}
+.tg-blocos details{background:var(--pd-branco);border-radius:var(--raio);box-shadow:var(--sombra);margin:0 0 .75rem}
+.tg-blocos summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;min-height:24px}
+.tg-blocos details>div{padding:0 1.25rem 1rem}
+.tg-likert{display:flex;flex-wrap:wrap;gap:.25rem .75rem}
+.tg-likert label{padding:.35rem .25rem}
+.tg-item textarea{min-height:4.5rem}
+.tg-regra{font-size:.95rem}

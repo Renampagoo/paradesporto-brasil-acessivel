@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+  <!-- Análise dos PPC: documento do curso, lupa e mapa do Brasil estilizado (paleta 2026) -->
+  <rect width="480" height="270" fill="#E1EAF6"/>
+  <circle cx="404" cy="44" r="88" fill="#C7D6EE"/>
+  <circle cx="58" cy="236" r="68" fill="#C7D6EE"/>
+  <rect x="60" y="222" width="360" height="10" rx="5" fill="#A9C1E6"/>
+  <!-- mapa estilizado -->
+  <path d="M286 64 C318 52 352 60 372 80 C392 98 404 104 410 124 C416 146 396 158 384 176 C372 196 352 204 336 214 C326 220 318 210 320 198 C322 184 306 178 294 168 C278 156 262 150 262 130 C262 108 266 74 286 64 Z" fill="#339b74"/>
+  <circle cx="352" cy="120" r="7" fill="#ffdf00"/>
+  <circle cx="312" cy="98" r="6" fill="#ffdf00"/>
+  <circle cx="336" cy="170" r="6" fill="#ffdf00"/>
+  <circle cx="376" cy="148" r="5" fill="#ffdf00"/>
+  <!-- documento -->
+  <rect x="110" y="56" width="128" height="160" rx="12" fill="#FFFFFF" stroke="#0b2f08" stroke-width="5"/>
+  <rect x="130" y="78" width="70" height="10" rx="5" fill="#004aad"/>
+  <rect x="130" y="102" width="88" height="7" rx="3.5" fill="#A9C1E6"/>
+  <rect x="130" y="118" width="78" height="7" rx="3.5" fill="#A9C1E6"/>
+  <rect x="130" y="134" width="88" height="7" rx="3.5" fill="#A9C1E6"/>
+  <rect x="130" y="150" width="60" height="7" rx="3.5" fill="#A9C1E6"/>
+  <path d="M132 180 l10 10 20 -22" fill="none" stroke="#339b74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lupa -->
+  <circle cx="232" cy="164" r="32" fill="#f0f1f6" fill-opacity=".7" stroke="#ec501b" stroke-width="9"/>
+  <path d="M255 188 L282 214" stroke="#ec501b" stroke-width="13" stroke-linecap="round"/>
+  <!-- símbolo de acessibilidade -->
+  <circle cx="228" cy="150" r="5" fill="#0b2f08"/>
+  <path d="M220 160 H238 M229 158 V172 L238 182 M229 172 L221 182" fill="none" stroke="#0b2f08" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 70 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z" fill="#ffdf00"/>
+</svg>

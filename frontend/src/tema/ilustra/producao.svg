@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+  <!-- livro aberto: capa por trás, páginas com a borda curva e lombada no meio -->
+  <path d="M240 118 C204 100 162 96 126 102 L126 218 C162 212 204 214 240 230 C276 214 318 212 354 218 L354 102 C318 96 276 100 240 118 Z" fill="#004aad" stroke="#0b2f08" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M240 108 C206 88 170 84 138 90 L138 206 C170 200 206 204 240 220 Z" fill="#FFFFFF" stroke="#0b2f08" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M240 108 C274 88 310 84 342 90 L342 206 C310 200 274 204 240 220 Z" fill="#FFFFFF" stroke="#0b2f08" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M240 108 V220" stroke="#0b2f08" stroke-width="3"/>
+  <path d="M154 112 C178 108 202 110 224 120 M154 130 C176 126 198 128 218 136 M154 148 C178 144 202 146 224 156 M154 166 C172 163 190 164 206 170" fill="none" stroke="#004aad" stroke-width="6" stroke-linecap="round"/>
+  <path d="M256 120 C278 110 302 108 326 112 M262 136 C280 128 298 126 316 128" fill="none" stroke="#ec501b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M256 156 C278 146 302 144 326 148 M262 172 C278 165 294 163 308 164" fill="none" stroke="#A9C1E6" stroke-width="6" stroke-linecap="round"/>
+  <rect x="44" y="40" width="66" height="34" rx="10" fill="#ec501b"/>
+  <text x="77" y="63" text-anchor="middle" font-family="Arimo, Arial, sans-serif" font-weight="700" font-size="17" fill="#FFFFFF">PDF</text>
+  <rect x="44" y="86" width="66" height="34" rx="10" fill="#0b2f08"/>
+  <text x="77" y="109" text-anchor="middle" font-family="Arimo, Arial, sans-serif" font-weight="700" font-size="15" fill="#FFFFFF">ePUB</text>
+  <rect x="44" y="132" width="66" height="34" rx="10" fill="#339b74"/>
+  <path d="M60 149 h4 M68 141 v16 M76 137 v24 M84 143 v12 M92 146 v6" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

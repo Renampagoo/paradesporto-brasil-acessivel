@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+  <rect width="480" height="270" fill="#E1EAF6"/>
+  <circle cx="240" cy="300" r="150" fill="#C7D6EE"/>
+  <circle cx="452" cy="24" r="60" fill="#C7D6EE"/>
+  <path d="M240 214 L112 200 L112 84 L240 98 Z" fill="#FFFFFF" stroke="#0b2f08" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M240 214 L368 200 L368 84 L240 98 Z" fill="#FFFFFF" stroke="#0b2f08" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M240 98 V214" stroke="#0b2f08" stroke-width="3"/>
+  <path d="M132 112 L218 120 M132 130 L210 137 M132 148 L218 155 M132 166 L196 172" stroke="#004aad" stroke-width="6" stroke-linecap="round"/>
+  <path d="M262 120 L348 112 M262 137 L330 131" stroke="#ec501b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M262 156 L348 148 M262 174 L316 169" stroke="#A9C1E6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M352 70 A48 48 0 0 1 448 70" fill="none" stroke="#0b2f08" stroke-width="10" stroke-linecap="round"/>
+  <rect x="340" y="62" width="26" height="46" rx="12" fill="#339b74"/>
+  <rect x="434" y="62" width="26" height="46" rx="12" fill="#339b74"/>
+  <rect x="44" y="40" width="66" height="34" rx="10" fill="#ec501b"/>
+  <text x="77" y="63" text-anchor="middle" font-family="Arimo, Arial, sans-serif" font-weight="700" font-size="17" fill="#FFFFFF">PDF</text>
+  <rect x="44" y="86" width="66" height="34" rx="10" fill="#0b2f08"/>
+  <text x="77" y="109" text-anchor="middle" font-family="Arimo, Arial, sans-serif" font-weight="700" font-size="15" fill="#FFFFFF">ePUB</text>
+  <rect x="44" y="132" width="66" height="34" rx="10" fill="#339b74"/>
+  <path d="M60 149 h4 M68 141 v16 M76 137 v24 M84 143 v12 M92 146 v6" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

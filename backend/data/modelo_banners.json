@@ -1,0 +1,326 @@
+{
+ "_fonte": "Rótulos dos banners oficiais do Modelo de Desenvolvimento Paradesportivo (site/congresso/img/banner), transcritos em 21/11/2026 para o desenho em HTML/SVG. Nos banners em guarani, a versão adquirida troca os rótulos das linhas (vermelha = Ñeimeporãjevy, branca = Peteiha Ñemboja); a transcrição segue cada banner.",
+ "pt": {
+  "lang": "pt-BR",
+  "nome": "Português",
+  "titulo": [
+   "MODELO DE",
+   "DESENVOLVIMENTO",
+   "PARADESPORTIVO"
+  ],
+  "participacao": "PARADESPORTO DE PARTICIPAÇÃO",
+  "fases": {
+   "letramento": "LETRAMENTO MOTOR",
+   "iniciacao": "INICIAÇÃO PARADESPORTIVA",
+   "excelencia": "EXCELÊNCIA PARADESPORTIVA"
+  },
+  "versao": {
+   "c": "CONGÊNITA",
+   "a": "ADQUIRIDA"
+  },
+  "etapas": {
+   "c": [
+    "Estimulação inicial",
+    "Experimentar e brincar",
+    "Brincar e aprender",
+    "Aprender e treinar",
+    "Treinar e competir",
+    "Competir e vencer",
+    "Vencer e inspirar",
+    "Inspirar e reinventar"
+   ],
+   "a": [
+    "Experimentar e brincar",
+    "Brincar e aprender",
+    "Aprender e treinar",
+    "Treinar e competir",
+    "Competir e vencer",
+    "Vencer e inspirar",
+    "Inspirar e reinventar"
+   ]
+  },
+  "marcos": {
+   "c": {
+    "contato": "Primeiro contato",
+    "classificacao": "Classificação paradesportiva"
+   },
+   "a": {
+    "reabilitacao": "Reabilitação",
+    "contato": "Primeiro contato",
+    "precoce": "Deficiência precoce",
+    "tardia": "Deficiência tardia",
+    "desenvolvimento": "Desenvolvimento motor",
+    "classificacao": "Classificação paradesportiva"
+   }
+  }
+ },
+ "en": {
+  "lang": "en",
+  "nome": "English",
+  "titulo": [
+   "PARA SPORTS",
+   "DEVELOPMENT",
+   "MODEL"
+  ],
+  "participacao": "PARTICIPATION PARA SPORT",
+  "fases": {
+   "letramento": "MOTOR LITERACY",
+   "iniciacao": "PARA SPORTS INITIATION",
+   "excelencia": "PARA SPORTS EXCELLENCE"
+  },
+  "versao": {
+   "c": "CONGENITAL",
+   "a": "ACQUIRED"
+  },
+  "etapas": {
+   "c": [
+    "Initial encouragement",
+    "Experiment and play",
+    "Play and learn",
+    "Learn and train",
+    "Train and compete",
+    "Compete and win",
+    "Win and inspire",
+    "Inspire and reinvent"
+   ],
+   "a": [
+    "Experiment and play",
+    "Play and learn",
+    "Learn and train",
+    "Train and compete",
+    "Compete and win",
+    "Win and inspire",
+    "Inspire and reinvent"
+   ]
+  },
+  "marcos": {
+   "c": {
+    "contato": "First involvement",
+    "classificacao": "Para sport classification"
+   },
+   "a": {
+    "reabilitacao": "Rehabilitation",
+    "contato": "First involvement",
+    "precoce": "Early disability",
+    "tardia": "Late disability",
+    "desenvolvimento": "Motor development",
+    "classificacao": "Para sport classification"
+   }
+  }
+ },
+ "es": {
+  "lang": "es",
+  "nome": "Español",
+  "titulo": [
+   "MODELO DE",
+   "DESARROLLO",
+   "PARA-DEPORTIVO"
+  ],
+  "participacao": "PARTICIPACIÓN EN PARA-DEPORTE",
+  "fases": {
+   "letramento": "ALFABETIZACIÓN MOTRIZ",
+   "iniciacao": "INICIACIÓN PARA-DEPORTIVA",
+   "excelencia": "EXCELENCIA PARA-DEPORTIVA"
+  },
+  "versao": {
+   "c": "CONGÉNITA",
+   "a": "ADQUIRIDA"
+  },
+  "etapas": {
+   "c": [
+    "Estimulación inicial",
+    "Experimentar y jugar",
+    "Jugar y aprender",
+    "Aprender y entrenar",
+    "Entrenar y competir",
+    "Competir y ganar",
+    "Ganar e inspirar",
+    "Inspirar y reinventar"
+   ],
+   "a": [
+    "Experimentar y jugar",
+    "Jugar y aprender",
+    "Aprender y entrenar",
+    "Entrenar y competir",
+    "Competir y ganar",
+    "Ganar e inspirar",
+    "Inspirar y reinventar"
+   ]
+  },
+  "marcos": {
+   "c": {
+    "contato": "Primer contacto",
+    "classificacao": "Clasificación para-deportiva"
+   },
+   "a": {
+    "reabilitacao": "Rehabilitación",
+    "contato": "Primer contacto",
+    "precoce": "Discapacidad precoz",
+    "tardia": "Discapacidad tardía",
+    "desenvolvimento": "Desarrollo motor",
+    "classificacao": "Clasificación para-deportiva"
+   }
+  }
+ },
+ "fr": {
+  "lang": "fr",
+  "nome": "Français",
+  "titulo": [
+   "MODÈLE DE",
+   "DÉVELOPPEMENT",
+   "PARASPORTIF"
+  ],
+  "participacao": "PARTICIPATION PARASPORT",
+  "fases": {
+   "letramento": "LETRAGE MOTEUR",
+   "iniciacao": "INITIATION PARASPORTIVE",
+   "excelencia": "EXCELLENCE PARASPORTIVE"
+  },
+  "versao": {
+   "c": "CONGÉNITAL",
+   "a": "ACQUISE"
+  },
+  "etapas": {
+   "c": [
+    "Stimulation initiale",
+    "Expérimenter et jouer",
+    "Jouer et apprendre",
+    "Apprendre et s'entraîner",
+    "S'entraîner et compétitionner",
+    "Compétitionner et gagner",
+    "Gagner et inspirer",
+    "Inspirer et réinventer"
+   ],
+   "a": [
+    "Expérimenter et jouer",
+    "Jouer et apprendre",
+    "Apprendre et s'entraîner",
+    "S'entraîner et compétitionner",
+    "Compétitionner et gagner",
+    "Gagner et inspirer",
+    "Inspirer et réinventer"
+   ]
+  },
+  "marcos": {
+   "c": {
+    "contato": "Premier contact",
+    "classificacao": "Classification parasportive"
+   },
+   "a": {
+    "reabilitacao": "Réhabilitation",
+    "contato": "Premier contact",
+    "precoce": "Handicap précoce",
+    "tardia": "Handicap tardif",
+    "desenvolvimento": "Développement moteur",
+    "classificacao": "Classification parasportive"
+   }
+  }
+ },
+ "gr": {
+  "lang": "gn",
+  "nome": "Guarani",
+  "titulo": [
+   "TECHAUKAPYRÃ",
+   "JEHUGA POTY",
+   "PORÃRE"
+  ],
+  "participacao": "ÑEMOINGE PE JEHUGA POTY PORÃ PE",
+  "fases": {
+   "letramento": "TETE ÑEMONGU'E",
+   "iniciacao": "JEHUGAPYRÃ ÑEPYRŨMBY",
+   "excelencia": "JEHUGA IPORÃITEREÍVA"
+  },
+  "versao": {
+   "c": "HEKO YPYVA",
+   "a": "OJEHUPYTYVA'EKUE"
+  },
+  "etapas": {
+   "c": [
+    "Peteiha ñemboja",
+    "Techauka há ñembosarai",
+    "Ñembosarai há kuaapyhy",
+    "Eikuaa há eñembokatupyry",
+    "Eñembokatupyry há eñeha'ã ejapo",
+    "Eñeha'ã ha egana",
+    "Egana há embohape ambue kuerape",
+    "Embohape há emoheñoi jevy"
+   ],
+   "a": [
+    "Techauka há ñembosarai",
+    "Ñembosarai há kuaapyhy",
+    "Eikuaa há eñembokatupyry",
+    "Eñembokatupyry há eñeha'ã ejapo",
+    "Eñeha'ã ha egana",
+    "Egana há embohape ambue kuerape",
+    "Embohape há emoheñoi jevy"
+   ]
+  },
+  "marcos": {
+   "c": {
+    "contato": "Ñeimeporãjevy",
+    "classificacao": "Mohenda jehugaha"
+   },
+   "a": {
+    "reabilitacao": "Ñeimeporãjevy",
+    "contato": "Peteiha ñemboja",
+    "precoce": "Teko ambueva voipyre",
+    "tardia": "Teko ambueva ipahape",
+    "desenvolvimento": "Tete kakuaa porã haguã",
+    "classificacao": "Mohenda jehugaha"
+   }
+  }
+ },
+ "textos": {
+  "pt-br": {
+   "versao": "Versão do modelo",
+   "c": "Congênita",
+   "a": "Adquirida",
+   "dica": "Escolha uma camada, uma etapa ou um marco no desenho para ver a explicação. Com o teclado: Tab chega ao desenho, as setas passam de um item a outro e Enter abre.",
+   "grupo": "{titulo}, versão {versao}: {n} etapas e {m} marcos",
+   "etapa": "Etapa {n} de {total}: {nome}. Fase: {fase}",
+   "marco": "Marco: {nome}",
+   "marco_t": "Marco do percurso",
+   "desenvolvimento": "Na deficiência adquirida, o momento do desenvolvimento motor em que a pessoa está quando adquire a deficiência influencia a adaptação: quanto mais consolidadas as habilidades, mais elas podem ser transferidas para o novo contexto.",
+   "base": "Base de todo o percurso: em qualquer etapa a pessoa pode seguir para o paradesporto de participação.",
+   "nomes_em": "Rótulos em {idioma}; explicação em português.",
+   "anterior": "Anterior",
+   "proximo": "Próximo",
+   "passos": "Percorrer o modelo",
+   "idioma_modelo": "Idioma do modelo"
+  },
+  "en": {
+   "versao": "Model version",
+   "c": "Congenital",
+   "a": "Acquired",
+   "dica": "Choose a layer, a stage or a milestone in the drawing to see the explanation. With the keyboard: Tab reaches the drawing, arrow keys move between items and Enter opens.",
+   "grupo": "{titulo}, {versao} version: {n} stages and {m} milestones",
+   "etapa": "Stage {n} of {total}: {nome}. Phase: {fase}",
+   "marco": "Milestone: {nome}",
+   "marco_t": "Pathway milestone",
+   "desenvolvimento": "In acquired disability, the point of motor development a person has reached when acquiring the disability shapes adaptation: the more consolidated the skills, the more they can be transferred to the new context.",
+   "base": "Foundation of the whole pathway: at any stage a person can move to participation para sport.",
+   "nomes_em": "Labels in {idioma}; explanation in English.",
+   "anterior": "Previous",
+   "proximo": "Next",
+   "passos": "Step through the model",
+   "idioma_modelo": "Model language"
+  },
+  "es": {
+   "versao": "Versión del modelo",
+   "c": "Congénita",
+   "a": "Adquirida",
+   "dica": "Elija una capa, una etapa o un hito en el dibujo para ver la explicación. Con el teclado: Tab llega al dibujo, las flechas pasan de un elemento a otro y Enter abre.",
+   "grupo": "{titulo}, versión {versao}: {n} etapas y {m} hitos",
+   "etapa": "Etapa {n} de {total}: {nome}. Fase: {fase}",
+   "marco": "Hito: {nome}",
+   "marco_t": "Hito del recorrido",
+   "desenvolvimento": "En la discapacidad adquirida, el momento del desarrollo motor en que la persona se encuentra al adquirirla influye en la adaptación: cuanto más consolidadas las habilidades, más pueden transferirse al nuevo contexto.",
+   "base": "Base de todo el recorrido: en cualquier etapa la persona puede pasar a la participación en para-deporte.",
+   "nomes_em": "Rótulos en {idioma}; explicación en español.",
+   "anterior": "Anterior",
+   "proximo": "Siguiente",
+   "passos": "Recorrer el modelo",
+   "idioma_modelo": "Idioma del modelo"
+  }
+ }
+}

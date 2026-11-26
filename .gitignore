@@ -1,0 +1,87 @@
+# =====================================================================
+# Paradesporto Brasil + Acessível — o que NÃO vai para o repositório git
+# Estrutura: backend/ (Python: API, gerador, dados)  frontend/ (fontes + site gerado)
+# =====================================================================
+
+# ---------------------------------------------------------------- segredos
+# tokens do ngrok/APIs e senhas ficam só no .env local (use .env.example como modelo)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.htpasswd
+.htpasswd
+dbConfig*.php
+*credentials*
+*credenciais*
+*secrets*
+*.token
+*token*.txt
+Senhas*
+senhas*
+# arquivo histórico do projeto (pode ter dados pessoais e senhas): nunca versionar
+documentos_historico/
+# painel de cursos do CPB: contém dados pessoais (números de CPF) e não faz parte do site
+Painel_Geral_Cursos_CPB.html
+# evidências do incidente na VPS (quarentena, binários coletados)
+quarentena*/
+
+# ---------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+node_modules/
+*.tar
+*.zip
+.coverage
+htmlcov/
+*.egg-info/
+
+# ---------------------------------------------------------------- sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+~$*
+
+# ---------------------------------------------------------------- Claude Code (configuração pessoal)
+.claude/settings.local.json
+
+# ---------------------------------------------------------------- logs e arquivos de execução
+*.log
+internet_log.txt
+backend/data/*_log.txt
+servidor/endereco-publico.txt
+
+# ---------------------------------------------------------------- dados: caches, backups e páginas brutas (regeráveis)
+# os dados de uso (trabalhos.json, *.csv, mdp.json, producao.json...) continuam versionados
+backend/data/backup/
+backend/data/*_cache.json
+backend/raw/
+
+# ---------------------------------------------------------------- arquivos grandes do frontend
+# PDFs do repositório (~5 GB) e da produção (~0,9 GB): guardar fora do git
+# (armazenamento de arquivos, release ou Git LFS) e copiar para estas pastas no servidor
+frontend/site/repositorio/trabalhos/
+frontend/site/producao/conteudo/
+# vídeos de Libras: a fonte versionada fica em frontend/src/tema/video; o build copia para o site
+frontend/site/video/*.mp4
+
+# ---------------------------------------------------------------- temporário da migração
+# cópia congelada do site antigo, usada só pelo servidor antigo até a troca para o backend
+/site/
+/site_snap/

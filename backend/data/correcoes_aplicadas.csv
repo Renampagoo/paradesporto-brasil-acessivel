@@ -1,0 +1,776 @@
+﻿registro,campo,antes,depois,regra
+6607,registro,HITMAN (teste),removido,registro de teste
+6608,registro,HITMAN (teste),removido,registro de teste
+6609,registro,HITMAN (teste),removido,registro de teste
+1788,isbn,978-85-99688-14-26,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1789,isbn,978-85-99688-14-15,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1792,isbn,978-85-99688-14-11,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1833,isbn,978-85-99688-14-50,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1849,isbn,978-85-99688-14-39,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1858,isbn,978-85-99688-14-47,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1868,isbn,978-85-99688-14-48,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1873,isbn,978-85-99688-14-24,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1916,isbn,978-85-99688-14-5,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1917,isbn,978-85-99688-14-25,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1919,isbn,978-85-99688-14-60,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1931,isbn,978-85-99688-14-6,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1934,isbn,978-85-99688-14-23,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1935,isbn,978-85-99688-14-27,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1951,isbn,978-85-99688-14-49,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1955,isbn,978-85-99688-14-35,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1957,isbn,978-85-99688-14-53,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1958,isbn,978-85-99688-14-56,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1969,isbn,978-85-99688-14-44,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1972,isbn,978-85-99688-14-13,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1974,isbn,978-85-99688-14-37,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+1975,isbn,978-85-99688-14-58,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2002,isbn,978-85-99688-14-14,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2005,isbn,978-85-99688-14-34,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2006,isbn,978-85-99688-14-29,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2016,isbn,978-85-99688-14-52,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2027,isbn,978-85-99688-14-30,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2028,isbn,978-85-99688-14-16,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2030,isbn,978-85-99688-14-17,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2032,isbn,978-85-99688-14-12,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2037,isbn,978-85-99688-14-7,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2052,isbn,978-85-99688-14-38,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2063,isbn,978-85-99688-14-41,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2073,isbn,978-85-99688-14-28,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2075,isbn,978-85-99688-14-36,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2076,isbn,978-85-99688-14-61,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2077,isbn,978-85-99688-14-55,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2080,isbn,978-85-99688-14-33,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2112,isbn,978-85-99688-14-22,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2113,isbn,978-85-99688-14-9,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2119,isbn,978-85-99688-14-59,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2120,isbn,978-85-99688-14-54,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2125,isbn,978-85-99688-14-57,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2126,isbn,978-85-99688-14-18,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2128,isbn,978-85-99688-14-42,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2129,isbn,978-85-99688-14-10,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2152,isbn,978-85-99688-14-46,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2153,isbn,978-85-99688-14-8,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2167,isbn,978-85-99688-14-43,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2171,isbn,978-85-99688-14-20,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2178,isbn,978-85-99688-14-31,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2179,isbn,978-85-99688-14-32,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2184,isbn,978-85-99688-14-19,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2188,isbn,978-85-99688-14-21,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2195,isbn,978-85-99688-14-40,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2202,isbn,978-85-99688-14-51,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+2386,isbn,978-85-99688-14-45,978-85-99688-14-4,ISBN do livro (capítulo tinha número a mais)
+4281,isbn,978-65-00-63082-5,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4282,isbn,978-65-00-63082-6,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4283,isbn,978-65-00-63082-7,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4284,isbn,978-65-00-63082-8,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4285,isbn,978-65-00-63082-9,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4286,isbn,978-65-00-63082-10,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4287,isbn,978-65-00-63082-11,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4288,isbn,978-65-00-63082-12,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4289,isbn,978-65-00-63082-13,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4290,isbn,978-65-00-63082-14,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4291,isbn,978-65-00-63082-15,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4292,isbn,978-65-00-63082-16,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4293,isbn,978-65-00-63082-17,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4294,isbn,978-65-00-63082-18,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4295,isbn,978-65-00-63082-19,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4296,isbn,978-65-00-63082-20,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4297,isbn,978-65-00-63082-21,978-65-00-63082-4,ISBN do livro (capítulo tinha número a mais)
+4299,isbn,978-65-01-20757-6,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4300,isbn,978-65-01-20757-7,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4301,isbn,978-65-01-20757-8,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4302,isbn,978-65-01-20757-9,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4303,isbn,978-65-01-20757-10,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4304,isbn,978-65-01-20757-11,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4305,isbn,978-65-01-20757-12,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4306,isbn,978-65-01-20757-13,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4307,isbn,978-65-01-20757-14,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+4308,isbn,978-65-01-20757-15,978-65-01-20757-5,ISBN do livro (capítulo tinha número a mais)
+5688,cidade_pais,,Bauru,texto no campo ISBN movido para cidade
+5688,isbn,Bauru,,texto no campo ISBN movido para cidade
+593,url,www.tandfonline.com/doi/abs/10.1080/08924562.2014.858994,https://www.tandfonline.com/doi/abs/10.1080/08924562.2014.858994,link sem https:// ou com espaço
+781,url,seer.ufrgs.br/index.php/Movimento/article/view/56441/37392,https://seer.ufrgs.br/index.php/Movimento/article/view/56441/37392,link sem https:// ou com espaço
+1634,url,doi.org/10.37885/230212078,https://doi.org/10.37885/230212078,link sem https:// ou com espaço
+1776,url,10.51360/zh4.240101,https://doi.org/10.51360/zh4.240101,link sem https:// ou com espaço
+1783,url,10.1080/09638288.2024.2380785,https://doi.org/10.1080/09638288.2024.2380785,link sem https:// ou com espaço
+1784,url,10.1089/jicm.2024.0151,https://doi.org/10.1089/jicm.2024.0151,link sem https:// ou com espaço
+3385,url,https://www.researchgate.net/publication/367559738_Effects_of_Virtual_Reality Based_Exercise_on_Physical_Fitness_in_People_with_Intellectual_Disability_A_Systematic_Review_of_Randomized_Controlled_Trials,https://www.researchgate.net/publication/367559738_Effects_of_Virtual_Reality-Based_Exercise_on_Physical_Fitness_in_People_with_Intellectual_Disability_A_Systematic_Review_of_Randomized_Controlled_Trials,link sem https:// ou com espaço
+174,paginas,31p,31 p.,formato de páginas
+264,paginas,"254-261,",254-261,formato de páginas
+1450,paginas,"584–591,",584–591,formato de páginas
+1782,paginas,"S136-S145,",S136-S145,formato de páginas
+1786,paginas,p.49-56,49-56,formato de páginas
+4248,paginas,18–32.,18–32,formato de páginas
+4486,paginas,55f,55 f.,formato de páginas
+4922,paginas,157p,157 p.,formato de páginas
+4924,paginas,9p,9 p.,formato de páginas
+4929,paginas,47f,47 f.,formato de páginas
+4933,paginas,81f,81 f.,formato de páginas
+5035,paginas,126f,126 f.,formato de páginas
+5036,paginas,60f,60 f.,formato de páginas
+5038,paginas,125f,125 f.,formato de páginas
+5368,paginas,25-34.,25-34,formato de páginas
+5429,paginas,131-132.,131-132,formato de páginas
+5763,paginas,43f,43 f.,formato de páginas
+5787,paginas,193f,193 f.,formato de páginas
+5790,paginas,49f,49 f.,formato de páginas
+5791,paginas,82f,82 f.,formato de páginas
+6346,paginas,247–260.,247–260,formato de páginas
+6395,paginas,250-254.,250-254,formato de páginas
+autor 4353,nome,AIDAR F.J.,"AIDAR, F.J.",formato do nome de autor
+autor 2068,nome,"ALEXE, D..I","ALEXE, D.I.",formato do nome de autor
+autor 11948,nome,"ALMEIDA E SOUSA, A.I.C","ALMEIDA E SOUSA, A.I.C.",formato do nome de autor
+autor 1510,nome,ALMEIDA JG,"ALMEIDA, J.G.",formato do nome de autor
+autor 11074,nome,"ALMEIDA, L..F","ALMEIDA, L.F.",formato do nome de autor
+autor 13328,nome,"ALVES, F.R..F.","ALVES, F.R.F.",formato do nome de autor
+autor 13199,nome,"ALVES, L.A.V","ALVES, L.A.V.",formato do nome de autor
+autor 5693,nome,"AMORIM, M.L.C","AMORIM, M.L.C.",formato do nome de autor
+autor 13143,nome,"AMORIM, T..P.","AMORIM, T.P.",formato do nome de autor
+autor 7130,nome,ANDERSON L.S.,"ANDERSON, L.S.",formato do nome de autor
+autor 6550,nome,ANDREWS B,"ANDREWS, B.",formato do nome de autor
+autor 9767,nome,ARAI S,"ARAI, S.",formato do nome de autor
+autor 12719,nome,"ARAUJO, A.R.A","ARAUJO, A.R.A.",formato do nome de autor
+autor 10234,nome,"ARGENTIN, R. ET AL","ARGENTIN, R.ETAL",formato do nome de autor
+autor 8494,nome,ARIAS-CORONEL F,"ARIAS-CORONEL, F.",formato do nome de autor
+autor 4264,nome,AUBERT S,"AUBERT, S.",formato do nome de autor
+autor 4686,nome,"BARBOSA, H.S.P","BARBOSA, H.S.P.",formato do nome de autor
+autor 6554,nome,BARON MV,"BARON, M.V.",formato do nome de autor
+autor 12237,nome,"BARREIRA, C.R.A","BARREIRA, C.R.A.",formato do nome de autor
+autor 12720,nome,"BARRETO, F.S. ET AL.","BARRETO, F.S.ETAL.",formato do nome de autor
+autor 12479,nome,BASÍLIO A,"BASÍLIO, A.",formato do nome de autor
+autor 11730,nome,"BATISTA, F.L. ET AL.","BATISTA, F.L.ETAL.",formato do nome de autor
+autor 12229,nome,"BECEGATO, J.M","BECEGATO, J.M.",formato do nome de autor
+autor 12691,nome,"BEGOSSI, T,D.","BEGOSSI, T.D.",formato do nome de autor
+autor 10583,nome,"BERNARDI,M.","BERNARDI, M.",formato do nome de autor
+autor 8632,nome,BERNETTI A,"BERNETTI, A.",formato do nome de autor
+autor 4458,nome,"BERTONE, A. M.","BERTONE, A.M.",formato do nome de autor
+autor 5408,nome,"BEZERRA, F,F.","BEZERRA, F.F.",formato do nome de autor
+autor 11935,nome,BIESEN D.V.,"BIESEN, D.V.",formato do nome de autor
+autor 10619,nome,"BISWAS, B.S","BISWAS, B.S.",formato do nome de autor
+autor 6873,nome,BLAGROVE R,"BLAGROVE, R.",formato do nome de autor
+autor 4967,nome,"BORGES, R.J..M.","BORGES, R.J.M.",formato do nome de autor
+autor 9975,nome,BRACCIALLI LMP,"BRACCIALLI, L.M.P.",formato do nome de autor
+autor 5614,nome,"BRAGA, F..C.","BRAGA, F.C.",formato do nome de autor
+autor 6874,nome,BRAGANÇA JR,"BRAGANÇA, J.R.",formato do nome de autor
+autor 10534,nome,"BRANCHER, J.A. ET AL.","BRANCHER, J.A.ETAL.",formato do nome de autor
+autor 6555,nome,BRANDENBURG C,"BRANDENBURG, C.",formato do nome de autor
+autor 12488,nome,BRANDOLIN F,"BRANDOLIN, F.",formato do nome de autor
+autor 9044,nome,BUDGETT R,"BUDGETT, R.",formato do nome de autor
+autor 6074,nome,"BURATTI,J.R.","BURATTI, J.R.",formato do nome de autor
+autor 11086,nome,"BURNS, J","BURNS, J.",formato do nome de autor
+autor 4544,nome,"CABANELAS, L..A","CABANELAS, L.A.",formato do nome de autor
+autor 5917,nome,"CALEGARI,D.R.","CALEGARI, D.R.",formato do nome de autor
+autor 5784,nome,"CAMPEÃO, M.S","CAMPEÃO, M.S.",formato do nome de autor
+autor 4916,nome,"CAMPEÃO,M.S.","CAMPEÃO, M.S.",formato do nome de autor
+autor 5197,nome,"CAMPOS, L.F.C.C","CAMPOS, L.F.C.C.",formato do nome de autor
+autor 5891,nome,"CARRETTA, R.Y.D","CARRETTA, R.Y.D.",formato do nome de autor
+autor 11562,nome,"CASTRO, G","CASTRO, G.",formato do nome de autor
+autor 12492,nome,CHAE K,"CHAE, K.",formato do nome de autor
+autor 1192,nome,"CHAN, D.K","CHAN, D.K.",formato do nome de autor
+autor 923,nome,"CHAN, K,M.","CHAN, K.M.",formato do nome de autor
+autor 12844,nome,CHANDAN K.S.,"CHANDAN, K.S.",formato do nome de autor
+autor 8282,nome,"CHAVES, J.S","CHAVES, J.S.",formato do nome de autor
+autor 12493,nome,CHOI SH,"CHOI, S.H.",formato do nome de autor
+autor 1050,nome,"CHUA ,J.J.","CHUA, J.J.",formato do nome de autor
+autor 12210,nome,"CIESIELSKI JUNIOR, D. F.","CIESIELSKI JUNIOR, D.F.",formato do nome de autor
+autor 6166,nome,"CLEMENTE, M.C..S.","CLEMENTE, M.C.S.",formato do nome de autor
+autor 13403,nome,"CONDE, E.F..Q.","CONDE, E.F.Q.",formato do nome de autor
+autor 4856,nome,"CORDEIRO, A..C.","CORDEIRO, A.C.",formato do nome de autor
+autor 12369,nome,CORRÊA . L.S.,"CORRÊA ., L.S.",formato do nome de autor
+autor 5694,nome,"CORRÊA, L.S","CORRÊA, L.S.",formato do nome de autor
+autor 13523,nome,CORRÊA. F.H.,"CORRÊA., F.H.",formato do nome de autor
+autor 701,nome,"COSTA ,L.T.","COSTA, L.T.",formato do nome de autor
+autor 6553,nome,COSTA BE,"COSTA, B.E.",formato do nome de autor
+autor 5199,nome,COSTA E SILVA A.A.,"COSTA E SILVA, A.A.",formato do nome de autor
+autor 977,nome,"COSTA, T,A.","COSTA, T.A.",formato do nome de autor
+autor 5455,nome,"COSTA, T.M","COSTA, T.M.",formato do nome de autor
+autor 12957,nome,"CRISTO JUNIOR, C.H.N. ET AL.","CRISTO JUNIOR, C.H.N.ETAL.",formato do nome de autor
+autor 1932,nome,CURRIE KD,"CURRIE, K.D.",formato do nome de autor
+autor 10461,nome,DA SILVA EB,"DA SILVA, E.B.",formato do nome de autor
+autor 10458,nome,DA SILVA LM,"DA SILVA, L.M.",formato do nome de autor
+autor 10460,nome,DA SILVA PL,"DA SILVA, P.L.",formato do nome de autor
+autor 9930,nome,"DANÇA, H","DANÇA, H.",formato do nome de autor
+autor 12478,nome,DANTAS B,"DANTAS, B.",formato do nome de autor
+autor 12215,nome,"DANTAS, K.B. ET AL.","DANTAS, K.B.ETAL.",formato do nome de autor
+autor 4691,nome,"DANTAS, P.M.S","DANTAS, P.M.S.",formato do nome de autor
+autor 10459,nome,DE MORAES LS,"DE MORAES, L.S.",formato do nome de autor
+autor 12484,nome,DE OLIVEIRA NETO L,"DE OLIVEIRA NETO, L.",formato do nome de autor
+autor 486,nome,"DE SÁ,C.K.","DE SÁ, C.K.",formato do nome de autor
+autor 12843,nome,DEBASIS B.,"DEBASIS, B.",formato do nome de autor
+autor 11862,nome,"DEMIREL, D","DEMIREL, D.",formato do nome de autor
+autor 11752,nome,"DENARDIN, V","DENARDIN, V.",formato do nome de autor
+autor 12866,nome,"DIONÍSIO, W.A.S","DIONÍSIO, W.A.S.",formato do nome de autor
+autor 6557,nome,DOMINGUEZ LM,"DOMINGUEZ, L.M.",formato do nome de autor
+autor 12486,nome,DUARTE T,"DUARTE, T.",formato do nome de autor
+autor 12686,nome,"DUCKETT, P. S.","DUCKETT, P.S.",formato do nome de autor
+autor 9039,nome,ENDERICKS T,"ENDERICKS, T.",formato do nome de autor
+autor 8495,nome,ESTELA-ZAPE JL,"ESTELA-ZAPE, J.L.",formato do nome de autor
+autor 13662,nome,EVELYN B. R.,"EVELYN, B.R.",formato do nome de autor
+autor 8192,nome,"EVSEEV, SP","EVSEEV, S.P.",formato do nome de autor
+autor 4164,nome,"FABIANO, A.L.G.L.B","FABIANO, A.L.G.L.B.",formato do nome de autor
+autor 4836,nome,"FERREIRA, A.P..L.","FERREIRA, A.P.L.",formato do nome de autor
+autor 5232,nome,"FILHO, C.W.O","FILHO, C.W.O.",formato do nome de autor
+autor 321,nome,"FILHO,J.F.","FILHO, J.F.",formato do nome de autor
+autor 1069,nome,"FILIPKOWSKA ,A.","FILIPKOWSKA, A.",formato do nome de autor
+autor 11049,nome,"FILUS, J.F. ET AL.","FILUS, J.F.ETAL.",formato do nome de autor
+autor 9972,nome,"FIORINI, M.L.S","FIORINI, M.L.S.",formato do nome de autor
+autor 10514,nome,"FISCHER, G. ET AL.","FISCHER, G.ETAL.",formato do nome de autor
+autor 1505,nome,FLESNER PI,"FLESNER, P.I.",formato do nome de autor
+autor 1779,nome,"FONSECA , A.V.","FONSECA, A.V.",formato do nome de autor
+autor 11110,nome,"FONSECA, A,M.","FONSECA, A.M.",formato do nome de autor
+autor 12342,nome,FOUNDATION WS,"FOUNDATION, W.S.",formato do nome de autor
+autor 1513,nome,FREITAS VA,"FREITAS, V.A.",formato do nome de autor
+autor 5537,nome,"FUMES, N.L.F","FUMES, N.L.F.",formato do nome de autor
+autor 12981,nome,"GALLEGO, A.A.M. ET AL.","GALLEGO, A.A.M.ETAL.",formato do nome de autor
+autor 9421,nome,"GAMONALES,J.M.","GAMONALES, J.M.",formato do nome de autor
+autor 2266,nome,"GARCIA,G.D.","GARCIA, G.D.",formato do nome de autor
+autor 12228,nome,"GASPAR, R.C","GASPAR, R.C.",formato do nome de autor
+autor 6551,nome,GIBBONS R,"GIBBONS, R.",formato do nome de autor
+autor 1504,nome,GLIGA F,"GLIGA, F.",formato do nome de autor
+autor 807,nome,"GOMES, M.S..P","GOMES, M.S.P.",formato do nome de autor
+autor 516,nome,"GONDO, F..LB.","GONDO, F.LB.",formato do nome de autor
+autor 11277,nome,"GOOSEY-TOLFREY, V..L","GOOSEY-TOLFREY, V.L.",formato do nome de autor
+autor 12485,nome,GORLA JI,"GORLA, J.I.",formato do nome de autor
+autor 547,nome,"GORLA, J..I","GORLA, J.I.",formato do nome de autor
+autor 12871,nome,GOULART AM,"GOULART, A.M.",formato do nome de autor
+autor 4027,nome,"GREVE, S","GREVE, S.",formato do nome de autor
+autor 1725,nome,GUAN Z,"GUAN, Z.",formato do nome de autor
+autor 4328,nome,"GUILHERME, J.R.G","GUILHERME, J.R.G.",formato do nome de autor
+autor 9743,nome,GÜRSEL F.,"GÜRSEL, F.",formato do nome de autor
+autor 9790,nome,HARIKAE K,"HARIKAE, K.",formato do nome de autor
+autor 9760,nome,HAYAKAWA T,"HAYAKAWA, T.",formato do nome de autor
+autor 744,nome,"HELLER, T","HELLER, T.",formato do nome de autor
+autor 10247,nome,"HENRIQUEZ, M. ET AL","HENRIQUEZ, M.ETAL",formato do nome de autor
+autor 9045,nome,HEYMANN D,"HEYMANN, D.",formato do nome de autor
+autor 9776,nome,HIRANO S,"HIRANO, S.",formato do nome de autor
+autor 11969,nome,"HORTON,S.","HORTON, S.",formato do nome de autor
+autor 521,nome,"HOUDIJK, J.H..P","HOUDIJK, J.H.P.",formato do nome de autor
+autor 356,nome,"HOVANETZ , A.N.","HOVANETZ, A.N.",formato do nome de autor
+autor 4504,nome,"HOWE, P.D","HOWE, P.D.",formato do nome de autor
+autor 6872,nome,HUNT A,"HUNT, A.",formato do nome de autor
+autor 4648,nome,"IGLESIAS,X.","IGLESIAS, X.",formato do nome de autor
+autor 9038,nome,IKENOUE C,"IKENOUE, C.",formato do nome de autor
+autor 11,nome,"INBAR,O.","INBAR, O.",formato do nome de autor
+autor 9765,nome,INOKUCHI M,"INOKUCHI, M.",formato do nome de autor
+autor 12477,nome,JANCY M,"JANCY, M.",formato do nome de autor
+autor 6952,nome,"JANSE VAN RENSBURG, D.C","JANSE VAN RENSBURG, D.C.",formato do nome de autor
+autor 12483,nome,JÚNIOR D,"JÚNIOR, D.",formato do nome de autor
+autor 12482,nome,JUNIOR JPD J,"JUNIOR, J.P.D.J.",formato do nome de autor
+autor 12809,nome,"KAEWPRAPAN, W","KAEWPRAPAN, W.",formato do nome de autor
+autor 9757,nome,KAKU K,"KAKU, K.",formato do nome de autor
+autor 9766,nome,KAKUTA T,"KAKUTA, T.",formato do nome de autor
+autor 9778,nome,KAMATA M,"KAMATA, M.",formato do nome de autor
+autor 12491,nome,KANG S,"KANG, S.",formato do nome de autor
+autor 9419,nome,"KAVANAGH,H.","KAVANAGH, H.",formato do nome de autor
+autor 9774,nome,KAWANA A,"KAWANA, A.",formato do nome de autor
+autor 4015,nome,"KELLY, C","KELLY, C.",formato do nome de autor
+autor 9796,nome,KIKUCHI M,"KIKUCHI, M.",formato do nome de autor
+autor 6575,nome,KIM KS,"KIM, K.S.",formato do nome de autor
+autor 12489,nome,KIM T,"KIM, T.",formato do nome de autor
+autor 4512,nome,"KIM, K.T","KIM, K.T.",formato do nome de autor
+autor 9756,nome,KINOSHI T,"KINOSHI, T.",formato do nome de autor
+autor 9791,nome,KISHI K,"KISHI, K.",formato do nome de autor
+autor 9759,nome,KITAMURA N,"KITAMURA, N.",formato do nome de autor
+autor 3041,nome,KNECHTLE B,"KNECHTLE, B.",formato do nome de autor
+autor 6556,nome,KOEPP J,"KOEPP, J.",formato do nome de autor
+autor 9780,nome,KOHNO M,"KOHNO, M.",formato do nome de autor
+autor 9751,nome,KOIDO Y,"KOIDO, Y.",formato do nome de autor
+autor 9775,nome,KOSHINAGA T,"KOSHINAGA, T.",formato do nome de autor
+autor 6886,nome,KOSHIYAMA K,"KOSHIYAMA, K.",formato do nome de autor
+autor 692,nome,"KOSMOL , A.","KOSMOL, A.",formato do nome de autor
+autor 6568,nome,"KUMAKURA, RS","KUMAKURA, R.S.",formato do nome de autor
+autor 9042,nome,KUMAR CK,"KUMAR, C.K.",formato do nome de autor
+autor 9761,nome,KURODA Y,"KURODA, Y.",formato do nome de autor
+autor 9762,nome,KUROKI Y,"KUROKI, Y.",formato do nome de autor
+autor 2591,nome,"LAFASAKIS, M","LAFASAKIS, M.",formato do nome de autor
+autor 9043,nome,LAXMINARAYAN R,"LAXMINARAYAN, R.",formato do nome de autor
+autor 12490,nome,LEE J,"LEE, J.",formato do nome de autor
+autor 6574,nome,LEE YH,"LEE, Y.H.",formato do nome de autor
+autor 5909,nome,LEIMKUEHLER P.,"LEIMKUEHLER, P.",formato do nome de autor
+autor 4515,nome,"LIMA, L,F.","LIMA, L.F.",formato do nome de autor
+autor 11155,nome,"LOPES,J.T.","LOPES, J.T.",formato do nome de autor
+autor 12977,nome,"LOURENÇO, C.C.V. ET AL.","LOURENÇO, C.C.V.ETAL.",formato do nome de autor
+autor 12480,nome,LUCAS T,"LUCAS, T.",formato do nome de autor
+autor 12076,nome,"LUZ, M. ET AL.","LUZ, M.ETAL.",formato do nome de autor
+autor 8068,nome,"M,A.","M, A.",formato do nome de autor
+autor 10850,nome,"MACEDO, Y.C. ET AL.","MACEDO, Y.C.ETAL.",formato do nome de autor
+autor 5404,nome,"MAGNO E SILVA, M.P","MAGNO E SILVA, M.P.",formato do nome de autor
+autor 9976,nome,MANZINI EJ,"MANZINI, E.J.",formato do nome de autor
+autor 9758,nome,MATSUDA K,"MATSUDA, K.",formato do nome de autor
+autor 9769,nome,MATSUURA H,"MATSUURA, H.",formato do nome de autor
+autor 11525,nome,"MAUERBERG-DECASTRO, E","MAUERBERG-DECASTRO, E.",formato do nome de autor
+autor 7129,nome,MAYER W.E.,"MAYER, W.E.",formato do nome de autor
+autor 12258,nome,"MAZO, J.Z","MAZO, J.Z.",formato do nome de autor
+autor 9035,nome,MCCLOSKEY B,"MCCLOSKEY, B.",formato do nome de autor
+autor 5539,nome,"MEDEIROS,R.M.V.","MEDEIROS, R.M.V.",formato do nome de autor
+autor 10204,nome,"MELLO, A.S. ET AL.","MELLO, A.S.ETAL.",formato do nome de autor
+autor 10677,nome,"MELLO, M,T.","MELLO, M.T.",formato do nome de autor
+autor 1335,nome,"MELNICK, M.E","MELNICK, M.E.",formato do nome de autor
+autor 11111,nome,"MENDES, A..R","MENDES, A.R.",formato do nome de autor
+autor 5454,nome,"MENDONÇA,T.C.F.","MENDONÇA, T.C.F.",formato do nome de autor
+autor 10439,nome,MENEGALDO PH,"MENEGALDO, P.H.",formato do nome de autor
+autor 12239,nome,MENEZES. R.P.,"MENEZES., R.P.",formato do nome de autor
+autor 4464,nome,MIKIĆ. B.,"MIKIĆ., B.",formato do nome de autor
+autor 3200,nome,"MILANESE, C","MILANESE, C.",formato do nome de autor
+autor 5006,nome,"MIRANDA,A.","MIRANDA, A.",formato do nome de autor
+autor 9792,nome,MIZUNO H,"MIZUNO, H.",formato do nome de autor
+autor 6657,nome,MOCHALOVA E,"MOCHALOVA, E.",formato do nome de autor
+autor 10665,nome,MOLIK B,"MOLIK, B.",formato do nome de autor
+autor 12709,nome,"MONTENEGRO,S.P.","MONTENEGRO, S.P.",formato do nome de autor
+autor 4445,nome,"MONTERO-LÓPEZ, M. P.","MONTERO-LÓPEZ, M.P.",formato do nome de autor
+autor 10440,nome,MORAES E SILVA M,"MORAES E SILVA, M.",formato do nome de autor
+autor 13192,nome,"MORAES, T. ET AL.","MORAES, T.ETAL.",formato do nome de autor
+autor 9786,nome,MORISAKI H,"MORISAKI, H.",formato do nome de autor
+autor 9041,nome,MOTA P,"MOTA, P.",formato do nome de autor
+autor 3325,nome,"MOURA, A.K","MOURA, A.K.",formato do nome de autor
+autor 9040,nome,MULLEN L,"MULLEN, L.",formato do nome de autor
+autor 9795,nome,NAGAYAMA M,"NAGAYAMA, M.",formato do nome de autor
+autor 9793,nome,NAKAJIMA H,"NAKAJIMA, H.",formato do nome de autor
+autor 9782,nome,NAKASE H,"NAKASE, H.",formato do nome de autor
+autor 4649,nome,NAZARETH V.L.,"NAZARETH, V.L.",formato do nome de autor
+autor 5489,nome,"NAZARETH,V.L.","NAZARETH, V.L.",formato do nome de autor
+autor 2516,nome,"NDAYISENGA, J","NDAYISENGA, J.",formato do nome de autor
+autor 6867,nome,NEVIN J,"NEVIN, J.",formato do nome de autor
+autor 6656,nome,NIKITINA M,"NIKITINA, M.",formato do nome de autor
+autor 3040,nome,NIKOLAIDIS PT,"NIKOLAIDIS, P.T.",formato do nome de autor
+autor 12922,nome,"NÓBREGA DOS SANTOS, M.A.G","NÓBREGA DOS SANTOS, M.A.G.",formato do nome de autor
+autor 9770,nome,NOZAWA M,"NOZAWA, M.",formato do nome de autor
+autor 11094,nome,"NUNES, T.V.M","NUNES, T.V.M.",formato do nome de autor
+autor 9764,nome,ODA J,"ODA, J.",formato do nome de autor
+autor 9773,nome,OKUDERA H,"OKUDERA, H.",formato do nome de autor
+autor 9753,nome,OKUMURA T,"OKUMURA, T.",formato do nome de autor
+autor 4329,nome,OLIVEIRA EP,"OLIVEIRA, E.P.",formato do nome de autor
+autor 5480,nome,"OLIVEIRA, H.B.S","OLIVEIRA, H.B.S.",formato do nome de autor
+autor 4806,nome,"OLIVEIRA, J.R..V.","OLIVEIRA, J.R.V.",formato do nome de autor
+autor 4166,nome,"OLIVEIRA, M.J.M.J","OLIVEIRA, M.J.M.J.",formato do nome de autor
+autor 4906,nome,"OLIVEIRA, R.B.D","OLIVEIRA, R.B.D.",formato do nome de autor
+autor 4822,nome,"OLIVEIRA,S.A.F.","OLIVEIRA, S.A.F.",formato do nome de autor
+autor 9771,nome,OSAMURA T,"OSAMURA, T.",formato do nome de autor
+autor 11526,nome,"OSBORN,E R.","OSBORN, ER.",formato do nome de autor
+autor 9785,nome,OTAKE H,"OTAKE, H.",formato do nome de autor
+autor 9789,nome,OTSUKA K,"OTSUKA, K.",formato do nome de autor
+autor 9787,nome,OZAWA A,"OZAWA, A.",formato do nome de autor
+autor 5490,nome,PATATAS J.M.,"PATATAS, J.M.",formato do nome de autor
+autor 6870,nome,PATTERSON S,"PATTERSON, S.",formato do nome de autor
+autor 2032,nome,"PAULSON,T.","PAULSON, T.",formato do nome de autor
+autor 8493,nome,PAYÁN-SALCEDO HA,"PAYÁN-SALCEDO, H.A.",formato do nome de autor
+autor 5193,nome,"PENA, L.G.S","PENA, L.G.S.",formato do nome de autor
+autor 6237,nome,"PEREIRA, F..Q.S.","PEREIRA, F.Q.S.",formato do nome de autor
+autor 12231,nome,"PEREIRA, M.C","PEREIRA, M.C.",formato do nome de autor
+autor 1873,nome,"PHILLIPS, A.A","PHILLIPS, A.A.",formato do nome de autor
+autor 4777,nome,PICOLOM J.G.B.D.,"PICOLOM, J.G.B.D.",formato do nome de autor
+autor 7227,nome,PIETRZAK M,"PIETRZAK, M.",formato do nome de autor
+autor 6871,nome,PRICE M,"PRICE, M.",formato do nome de autor
+autor 1339,nome,"QUITTMANN,O.J.","QUITTMANN, O.J.",formato do nome de autor
+autor 8630,nome,RANIERI M,"RANIERI, M.",formato do nome de autor
+autor 6472,nome,"RAVACHE,","RAVACHE, ",formato do nome de autor
+autor 9977,nome,REGANHAN WG,"REGANHAN, W.G.",formato do nome de autor
+autor 5583,nome,"RÊGO, J..T.P.","RÊGO, J.T.P.",formato do nome de autor
+autor 10812,nome,"REINA, R. ET AL.","REINA, R.ETAL.",formato do nome de autor
+autor 6658,nome,RODCHENKOV G,"RODCHENKOV, G.",formato do nome de autor
+autor 13203,nome,"RODRIGUES, C.L.S","RODRIGUES, C.L.S.",formato do nome de autor
+autor 10438,nome,ROJO JR,"ROJO, J.R.",formato do nome de autor
+autor 4444,nome,"ROMERO-COLLAZOS, J. F.","ROMERO-COLLAZOS, J.F.",formato do nome de autor
+autor 13377,nome,"ROSSATO,M.","ROSSATO, M.",formato do nome de autor
+autor 9036,nome,SAITO T,"SAITO, T.",formato do nome de autor
+autor 13180,nome,SAKUGAWA. R.L.,"SAKUGAWA., R.L.",formato do nome de autor
+autor 9750,nome,SAKURAI A,"SAKURAI, A.",formato do nome de autor
+autor 12260,nome,"SANTIAGO, A.L.P. ET AL.","SANTIAGO, A.L.P.ETAL.",formato do nome de autor
+autor 10591,nome,SANTO H.A.M.E.,"SANTO, H.A.M.E.",formato do nome de autor
+autor 4330,nome,SANTOS EKO.,"SANTOS, E.K.O.",formato do nome de autor
+autor 4626,nome,"SANTOS SILVA, D","SANTOS SILVA, D.",formato do nome de autor
+autor 5403,nome,"SANTOS, L.G.F","SANTOS, L.G.F.",formato do nome de autor
+autor 4466,nome,ŠARIĆ. E.,"ŠARIĆ., E.",formato do nome de autor
+autor 5282,nome,"SARKIS,M.F.","SARKIS, M.F.",formato do nome de autor
+autor 9763,nome,SASAKI J,"SASAKI, J.",formato do nome de autor
+autor 9768,nome,SATO N,"SATO, N.",formato do nome de autor
+autor 603,nome,"SCHWINGEL, P.A","SCHWINGEL, P.A.",formato do nome de autor
+autor 8496,nome,SERNA-OROZCO MF,"SERNA-OROZCO, M.F.",formato do nome de autor
+autor 12487,nome,SERON BB,"SERON, B.B.",formato do nome de autor
+autor 3841,nome,"SGAMBAT,I E.","SGAMBAT, IE.",formato do nome de autor
+autor 12062,nome,"SHAW, K.A. ET AL.","SHAW, K.A.ETAL.",formato do nome de autor
+autor 9037,nome,SHIMADA S,"SHIMADA, S.",formato do nome de autor
+autor 9798,nome,SHIMAZU T,"SHIMAZU, T.",formato do nome de autor
+autor 12061,nome,"SILVA, B. ET AL.","SILVA, B.ETAL.",formato do nome de autor
+autor 9884,nome,"SILVA, M.C.S. C.","SILVA, M.C.S.C.",formato do nome de autor
+autor 12722,nome,"SILVA, M.R.F","SILVA, M.R.F.",formato do nome de autor
+autor 5692,nome,"SILVA, R.D.S","SILVA, R.D.S.",formato do nome de autor
+autor 3042,nome,SIMÕES HG,"SIMÕES, H.G.",formato do nome de autor
+autor 7226,nome,ŚLIWOWSKI R,"ŚLIWOWSKI, R.",formato do nome de autor
+autor 6868,nome,SMITH P,"SMITH, P.",formato do nome de autor
+autor 12494,nome,SONG YG,"SONG, Y.G.",formato do nome de autor
+autor 4851,nome,"SOUTO,E.","SOUTO, E.",formato do nome de autor
+autor 548,nome,"SOUZA , A.N.","SOUZA, A.N.",formato do nome de autor
+autor 315,nome,"SOUZA , T.R.N.","SOUZA, T.R.N.",formato do nome de autor
+autor 12481,nome,SOUZA DANTAS F,"SOUZA DANTAS, F.",formato do nome de autor
+autor 8283,nome,"SOUZA FILHO, B.A.B","SOUZA FILHO, B.A.B.",formato do nome de autor
+autor 10858,nome,"SOUZA, A.C.S ET AL.","SOUZA, A.C.SETAL.",formato do nome de autor
+autor 10237,nome,"SOUZA,L.","SOUZA, L.",formato do nome de autor
+autor 12730,nome,SPORT COACH UK,"SPORT COACH, U.K.",formato do nome de autor
+autor 10036,nome,"STEN, O","STEN, O.",formato do nome de autor
+autor 6573,nome,STOMPHORST J,"STOMPHORST, J.",formato do nome de autor
+autor 9783,nome,SUEHIRO E,"SUEHIRO, E.",formato do nome de autor
+autor 9777,nome,SUGAWARA E,"SUGAWARA, E.",formato do nome de autor
+autor 12718,nome,"SUGUMAR, C","SUGUMAR, C.",formato do nome de autor
+autor 6885,nome,SUZUKI K,"SUZUKI, K.",formato do nome de autor
+autor 9781,nome,SUZUKI M,"SUZUKI, M.",formato do nome de autor
+autor 12731,nome,"TAIRA, D.H. ET AL.","TAIRA, D.H.ETAL.",formato do nome de autor
+autor 9779,nome,TAJIRI Y,"TAJIRI, Y.",formato do nome de autor
+autor 9788,nome,TAKAHASHI S,"TAKAHASHI, S.",formato do nome de autor
+autor 9752,nome,TANABE S,"TANABE, S.",formato do nome de autor
+autor 9755,nome,TANAKA H,"TANAKA, H.",formato do nome de autor
+autor 12721,nome,"TEIXEIRA, A.C.B","TEIXEIRA, A.C.B.",formato do nome de autor
+autor 12176,nome,TEODORO CM,"TEODORO, C.M.",formato do nome de autor
+autor 581,nome,"THOMAS, N..B","THOMAS, N.B.",formato do nome de autor
+autor 4266,nome,THÖNI G,"THÖNI, G.",formato do nome de autor
+autor 4523,nome,"TOPARLAR, Y","TOPARLAR, Y.",formato do nome de autor
+autor 8284,nome,"TRITANY, E.F","TRITANY, E.F.",formato do nome de autor
+autor 5623,nome,"TÚLIO, P","TÚLIO, P.",formato do nome de autor
+autor 9794,nome,UETA H,"UETA, H.",formato do nome de autor
+autor 11945,nome,"VALANDEWIJCK, Y","VALANDEWIJCK, Y.",formato do nome de autor
+autor 4267,nome,VANHELST J.,"VANHELST, J.",formato do nome de autor
+autor 10045,nome,"VANLANDEWIJCK, Y","VANLANDEWIJCK, Y.",formato do nome de autor
+autor 2687,nome,"VANLANDEWIJCK, Y,C.","VANLANDEWIJCK, Y.C.",formato do nome de autor
+autor 8631,nome,VARRASSI G,"VARRASSI, G.",formato do nome de autor
+autor 1618,nome,"VENTURA , A.F.","VENTURA, A.F.",formato do nome de autor
+autor 4265,nome,VERDOT C,"VERDOT, C.",formato do nome de autor
+autor 13218,nome,"VIEIRA, F.S.F","VIEIRA, F.S.F.",formato do nome de autor
+autor 6869,nome,WALDRON M,"WALDRON, M.",formato do nome de autor
+autor 6884,nome,WATANABE T,"WATANABE, T.",formato do nome de autor
+autor 1933,nome,WEST CR,"WEST, C.R.",formato do nome de autor
+autor 6552,nome,WHEELER G,"WHEELER, G.",formato do nome de autor
+autor 7224,nome,WIECZOREK A,"WIECZOREK, A.",formato do nome de autor
+autor 7223,nome,WIECZOREK J,"WIECZOREK, J.",formato do nome de autor
+autor 9754,nome,YAMASAWA F,"YAMASAWA, F.",formato do nome de autor
+autor 9784,nome,YAMASE H,"YAMASE, H.",formato do nome de autor
+autor 9772,nome,YAMASHITA K,"YAMASHITA, K.",formato do nome de autor
+autor 9797,nome,YOKOTA H,"YOKOTA, H.",formato do nome de autor
+autor 6887,nome,YOSHIMURA M,"YOSHIMURA, M.",formato do nome de autor
+autor 9799,nome,YUKIOKA T,"YUKIOKA, T.",formato do nome de autor
+autor 9046,nome,ZUMLA A,"ZUMLA, A.",formato do nome de autor
+autor 4353,cadastro,"AIDAR, F.J.","unido ao autor 1638 (AIDAR, F.J.)",autor cadastrado em dobro
+autor 1510,cadastro,"ALMEIDA, J.G.","unido ao autor 5475 (ALMEIDA, J.G.)",autor cadastrado em dobro
+autor 13328,cadastro,"ALVES, F.R.F.","unido ao autor 1686 (ALVES, F.R.F.)",autor cadastrado em dobro
+autor 5693,cadastro,"AMORIM, M.L.C.","unido ao autor 4865 (AMORIM, M.L.C.)",autor cadastrado em dobro
+autor 13143,cadastro,"AMORIM, T.P.","unido ao autor 6414 (AMORIM, T.P.)",autor cadastrado em dobro
+autor 4438,cadastro,"ARROYO-JOFRE, P.","unido ao autor 1719 (ARROYO JOFRE, P.)",autor cadastrado em dobro
+autor 4264,cadastro,"AUBERT, S.","unido ao autor 7523 (AUBERT, S.)",autor cadastrado em dobro
+autor 4686,cadastro,"BARBOSA, H.S.P.","unido ao autor 4971 (BARBOSA, H.S.P.)",autor cadastrado em dobro
+autor 12691,cadastro,"BEGOSSI, T.D.","unido ao autor 1997 (BEGOSSI, T.D.)",autor cadastrado em dobro
+autor 10583,cadastro,"BERNARDI, M.","unido ao autor 1025 (BERNARDI, M.)",autor cadastrado em dobro
+autor 8632,cadastro,"BERNETTI, A.","unido ao autor 7413 (BERNETTI, A.)",autor cadastrado em dobro
+autor 5949,cadastro,"BEZERRA, F.F.","unido ao autor 5408 (BEZERRA, F.F.)",autor cadastrado em dobro
+autor 11935,cadastro,"BIESEN, D.V.","unido ao autor 12019 (BIESEN, D.V.)",autor cadastrado em dobro
+autor 4967,cadastro,"BORGES, R.J.M.","unido ao autor 5060 (BORGES, R.J.M.)",autor cadastrado em dobro
+autor 13363,cadastro,"BRAGA, F.C.","unido ao autor 5614 (BRAGA, F.C.)",autor cadastrado em dobro
+autor 6874,cadastro,"BRAGANÇA, J.R.","unido ao autor 1775 (BRAGANÇA, J.R.)",autor cadastrado em dobro
+autor 12488,cadastro,"BRANDOLIN, F.","unido ao autor 5476 (BRANDOLIN, F.)",autor cadastrado em dobro
+autor 6235,cadastro,"BREDARIOL, B .","unido ao autor 1005 (BREDARIOL, B.)",autor cadastrado em dobro
+autor 9044,cadastro,"BUDGETT, R.","unido ao autor 3149 (BUDGETT, R.)",autor cadastrado em dobro
+autor 6074,cadastro,"BURATTI, J.R.","unido ao autor 2896 (BURATTI, J.R.)",autor cadastrado em dobro
+autor 11086,cadastro,"BURNS, J.","unido ao autor 1768 (BURNS, J.)",autor cadastrado em dobro
+autor 5917,cadastro,"CALEGARI, D.R.","unido ao autor 4 (CALEGARI, D.R.)",autor cadastrado em dobro
+autor 4916,cadastro,"CAMPEÃO, M.S.","unido ao autor 4779 (CAMPEÃO, M.S.)",autor cadastrado em dobro
+autor 5784,cadastro,"CAMPEÃO, M.S.","unido ao autor 4779 (CAMPEÃO, M.S.)",autor cadastrado em dobro
+autor 5197,cadastro,"CAMPOS, L.F.C.C.","unido ao autor 654 (CAMPOS, L.F.C.C.)",autor cadastrado em dobro
+autor 9398,cadastro,"CHALAPUD NARVÁEZ, L.M.","unido ao autor 8652 (CHALAPUD-NARVÁEZ, L.M.)",autor cadastrado em dobro
+autor 8929,cadastro,"CHEN, Y-T.","unido ao autor 2242 (CHEN, Y.T.)",autor cadastrado em dobro
+autor 12493,cadastro,"CHOI, S.H.","unido ao autor 3980 (CHOI, S.H.)",autor cadastrado em dobro
+autor 1050,cadastro,"CHUA, J.J.","unido ao autor 644 (CHUA, J.J.)",autor cadastrado em dobro
+autor 12210,cadastro,"CIESIELSKI JUNIOR, D.F.","unido ao autor 2462 (CIESIELSKI JUNIOR, D.F.)",autor cadastrado em dobro
+autor 13403,cadastro,"CONDE, E.F.Q.","unido ao autor 5021 (CONDE, E.F.Q.)",autor cadastrado em dobro
+autor 4856,cadastro,"CORDEIRO, A.C.","unido ao autor 5415 (CORDEIRO, A.C.)",autor cadastrado em dobro
+autor 5694,cadastro,"CORRÊA, L.S.","unido ao autor 7060 (CORRÊA, L.S.)",autor cadastrado em dobro
+autor 12369,cadastro,"CORRÊA ., L.S.","unido ao autor 7060 (CORRÊA, L.S.)",autor cadastrado em dobro
+autor 13523,cadastro,"CORRÊA., F.H.","unido ao autor 10404 (CORRÊA, F.H.)",autor cadastrado em dobro
+autor 701,cadastro,"COSTA, L.T.","unido ao autor 833 (COSTA, L.T.)",autor cadastrado em dobro
+autor 5199,cadastro,"COSTA E SILVA, A.A.","unido ao autor 1313 (COSTA E SILVA, A.A.)",autor cadastrado em dobro
+autor 978,cadastro,"COSTA, T.A.","unido ao autor 977 (COSTA, T.A.)",autor cadastrado em dobro
+autor 5455,cadastro,"COSTA, T.M.","unido ao autor 4759 (COSTA, T.M.)",autor cadastrado em dobro
+autor 6582,cadastro,"CURRIE, K.D.","unido ao autor 1932 (CURRIE, K.D.)",autor cadastrado em dobro
+autor 12478,cadastro,"DANTAS, B.","unido ao autor 5818 (DANTAS, B.)",autor cadastrado em dobro
+autor 4691,cadastro,"DANTAS, P.M.S.","unido ao autor 4768 (DANTAS, P.M.S.)",autor cadastrado em dobro
+autor 12484,cadastro,"DE OLIVEIRA NETO, L.","unido ao autor 3073 (DE OLIVEIRA NETO, L.)",autor cadastrado em dobro
+autor 11752,cadastro,"DENARDIN, V.","unido ao autor 842 (DENARDIN, V.)",autor cadastrado em dobro
+autor 7194,cadastro,"DJOBOVA, S,","unido ao autor 3078 (DJOBOVA, S.)",autor cadastrado em dobro
+autor 12486,cadastro,"DUARTE, T.","unido ao autor 1462 (DUARTE, T.)",autor cadastrado em dobro
+autor 4436,cadastro,"DURÁN-AGÜERO, S.","unido ao autor 1718 (DURÁN AGÜERO, S.)",autor cadastrado em dobro
+autor 9039,cadastro,"ENDERICKS, T.","unido ao autor 9901 (ENDERICKS, T.)",autor cadastrado em dobro
+autor 8192,cadastro,"EVSEEV, S.P.","unido ao autor 7858 (EVSEEV, S.P.)",autor cadastrado em dobro
+autor 5232,cadastro,"FILHO, C.W.O.","unido ao autor 4924 (FILHO, C.W.O.)",autor cadastrado em dobro
+autor 321,cadastro,"FILHO, J.F.","unido ao autor 450 (FILHO, J.F.)",autor cadastrado em dobro
+autor 9972,cadastro,"FIORINI, M.L.S.","unido ao autor 9971 (FIORINI, M.L.S.)",autor cadastrado em dobro
+autor 12151,cadastro,"FLIESS DOUER, O.","unido ao autor 1105 (FLIESS-DOUER, O.)",autor cadastrado em dobro
+autor 5537,cadastro,"FUMES, N.L.F.","unido ao autor 3417 (FUMES, N.L.F.)",autor cadastrado em dobro
+autor 6642,cadastro,"GALLI, N,","unido ao autor 2298 (GALLI, N.)",autor cadastrado em dobro
+autor 9421,cadastro,"GAMONALES, J.M.","unido ao autor 3735 (GAMONALES, J.M.)",autor cadastrado em dobro
+autor 807,cadastro,"GOMES, M.S.P.","unido ao autor 4835 (GOMES, M.S.P.)",autor cadastrado em dobro
+autor 7379,cadastro,"GÓMEZ, M-A.","unido ao autor 1480 (GÓMEZ, M.Á.)",autor cadastrado em dobro
+autor 11277,cadastro,"GOOSEY-TOLFREY, V.L.","unido ao autor 306 (GOOSEY-TOLFREY, V.L.)",autor cadastrado em dobro
+autor 547,cadastro,"GORLA, J.I.","unido ao autor 6 (GORLA, J.I.)",autor cadastrado em dobro
+autor 12485,cadastro,"GORLA, J.I.","unido ao autor 6 (GORLA, J.I.)",autor cadastrado em dobro
+autor 4027,cadastro,"GREVE, S.","unido ao autor 4024 (GREVE, S.)",autor cadastrado em dobro
+autor 2091,cadastro,"GUAN, Z.","unido ao autor 1725 (GUAN, Z.)",autor cadastrado em dobro
+autor 6639,cadastro,"HAMMER, C,","unido ao autor 2296 (HAMMER, C.)",autor cadastrado em dobro
+autor 1793,cadastro,"HELLER, T.","unido ao autor 744 (HELLER, T.)",autor cadastrado em dobro
+autor 2074,cadastro,"HERRERA VALENZUELA, T.","unido ao autor 1721 (HERRERA-VALENZUELA, T.)",autor cadastrado em dobro
+autor 9915,cadastro,"HEYMANN, D.","unido ao autor 9045 (HEYMANN, D.)",autor cadastrado em dobro
+autor 11969,cadastro,"HORTON, S.","unido ao autor 11926 (HORTON, S.)",autor cadastrado em dobro
+autor 710,cadastro,"HOUDIJK, J.H.P.","unido ao autor 521 (HOUDIJK, J.H.P.)",autor cadastrado em dobro
+autor 4504,cadastro,"HOWE, P.D.","unido ao autor 388 (HOWE, P.D.)",autor cadastrado em dobro
+autor 4648,cadastro,"IGLESIAS, X.","unido ao autor 5189 (IGLESIAS, X.)",autor cadastrado em dobro
+autor 9038,cadastro,"IKENOUE, C.","unido ao autor 8386 (IKENOUE, C.)",autor cadastrado em dobro
+autor 9312,cadastro,"JAN, Y-K.","unido ao autor 8207 (JAN, Y.K.)",autor cadastrado em dobro
+autor 7632,cadastro,"JANSE VAN RENSBURG, D.C.","unido ao autor 6952 (JANSE VAN RENSBURG, D.C.)",autor cadastrado em dobro
+autor 12483,cadastro,"JÚNIOR, D.","unido ao autor 5111 (JUNIOR, D.)",autor cadastrado em dobro
+autor 9419,cadastro,"KAVANAGH, H.","unido ao autor 4268 (KAVANAGH, H.)",autor cadastrado em dobro
+autor 6575,cadastro,"KIM, K.S.","unido ao autor 2610 (KIM, K.S.)",autor cadastrado em dobro
+autor 12489,cadastro,"KIM, T.","unido ao autor 3826 (KIM, T.)",autor cadastrado em dobro
+autor 9404,cadastro,"KIM, K.T.","unido ao autor 4512 (KIM, K.T.)",autor cadastrado em dobro
+autor 9082,cadastro,"KIM, S-Y.","unido ao autor 468 (KIM, S.Y.)",autor cadastrado em dobro
+autor 9756,cadastro,"KINOSHI, T.","unido ao autor 7787 (KINOSHI, T.)",autor cadastrado em dobro
+autor 3041,cadastro,"KNECHTLE, B.","unido ao autor 1166 (KNECHTLE, B.)",autor cadastrado em dobro
+autor 692,cadastro,"KOSMOL, A.","unido ao autor 1068 (KOSMOL, A.)",autor cadastrado em dobro
+autor 6568,cadastro,"KUMAKURA, R.S.","unido ao autor 4732 (KUMAKURA, R.S.)",autor cadastrado em dobro
+autor 2591,cadastro,"LAFASAKIS, M.","unido ao autor 2038 (LAFASAKIS, M.)",autor cadastrado em dobro
+autor 9397,cadastro,"LASSO QUILINDO, C.A.","unido ao autor 8651 (LASSO-QUILINDO, C.A.)",autor cadastrado em dobro
+autor 12490,cadastro,"LEE, J.","unido ao autor 10260 (LEE, J.)",autor cadastrado em dobro
+autor 6574,cadastro,"LEE, Y.H.","unido ao autor 2609 (LEE, Y.H.)",autor cadastrado em dobro
+autor 10283,cadastro,"LIMA TRIGO, E.","unido ao autor 6341 (LIMA-TRIGO, E.)",autor cadastrado em dobro
+autor 4515,cadastro,"LIMA, L.F.","unido ao autor 4940 (LIMA, L.F.)",autor cadastrado em dobro
+autor 11385,cadastro,"LOPES, J.T.","unido ao autor 11155 (LOPES, J.T.)",autor cadastrado em dobro
+autor 3742,cadastro,"MAGALHÃES-NETO, A.M.","unido ao autor 10332 (MAGALHÃES NETO, A.M.)",autor cadastrado em dobro
+autor 5404,cadastro,"MAGNO E SILVA, M.P.","unido ao autor 1312 (MAGNO E SILVA, M.P.)",autor cadastrado em dobro
+autor 9976,cadastro,"MANZINI, E.J.","unido ao autor 6830 (MANZINI, E.J.)",autor cadastrado em dobro
+autor 11525,cadastro,"MAUERBERG-DECASTRO, E.","unido ao autor 212 (MAUERBERG-DECASTRO, E.)",autor cadastrado em dobro
+autor 12258,cadastro,"MAZO, J.Z.","unido ao autor 662 (MAZO, J.Z.)",autor cadastrado em dobro
+autor 9035,cadastro,"MCCLOSKEY, B.","unido ao autor 1357 (MCCLOSKEY, B.)",autor cadastrado em dobro
+autor 5539,cadastro,"MEDEIROS, R.M.V.","unido ao autor 4767 (MEDEIROS, R.M.V.)",autor cadastrado em dobro
+autor 10677,cadastro,"MELLO, M.T.","unido ao autor 218 (MELLO, M.T.)",autor cadastrado em dobro
+autor 5454,cadastro,"MENDONÇA, T.C.F.","unido ao autor 5339 (MENDONÇA, T.C.F.)",autor cadastrado em dobro
+autor 10711,cadastro,"MENEGALDO, P.H.","unido ao autor 10439 (MENEGALDO, P.H.)",autor cadastrado em dobro
+autor 12239,cadastro,"MENEZES., R.P.","unido ao autor 1236 (MENEZES, R.P.)",autor cadastrado em dobro
+autor 12166,cadastro,"MEZIANI, M,","unido ao autor 2162 (MEZIANI, M.)",autor cadastrado em dobro
+autor 3200,cadastro,"MILANESE, C.","unido ao autor 1459 (MILANESE, C.)",autor cadastrado em dobro
+autor 10665,cadastro,"MOLIK, B.","unido ao autor 690 (MOLIK, B.)",autor cadastrado em dobro
+autor 12819,cadastro,"MONTENEGRO, S.P.","unido ao autor 12709 (MONTENEGRO, S.P.)",autor cadastrado em dobro
+autor 10440,cadastro,"MORAES E SILVA, M.","unido ao autor 12353 (MORAES E SILVA, M.)",autor cadastrado em dobro
+autor 13407,cadastro,"MOTA, P.","unido ao autor 9041 (MOTA, P.)",autor cadastrado em dobro
+autor 9704,cadastro,"MULLEN, L.","unido ao autor 9040 (MULLEN, L.)",autor cadastrado em dobro
+autor 9660,cadastro,"MUÑOZ-HINRICHSEN, F.","unido ao autor 2075 (MUÑOZ HINRICHSEN, F.)",autor cadastrado em dobro
+autor 4649,cadastro,"NAZARETH, V.L.","unido ao autor 5192 (NAZARETH, V.L.)",autor cadastrado em dobro
+autor 5489,cadastro,"NAZARETH, V.L.","unido ao autor 5192 (NAZARETH, V.L.)",autor cadastrado em dobro
+autor 12753,cadastro,"NEVIN, J.","unido ao autor 6867 (NEVIN, J.)",autor cadastrado em dobro
+autor 6644,cadastro,"NEWTON, M,","unido ao autor 2300 (NEWTON, M.)",autor cadastrado em dobro
+autor 3040,cadastro,"NIKOLAIDIS, P.T.","unido ao autor 3618 (NIKOLAIDIS, P.T.)",autor cadastrado em dobro
+autor 9200,cadastro,"O’SULLIVAN, D.M.","unido ao autor 1635 (O'SULLIVAN, D.M.)",autor cadastrado em dobro
+autor 5480,cadastro,"OLIVEIRA, H.B.S.","unido ao autor 4880 (OLIVEIRA, H.B.S.)",autor cadastrado em dobro
+autor 4806,cadastro,"OLIVEIRA, J.R.V.","unido ao autor 5442 (OLIVEIRA, J.R.V.)",autor cadastrado em dobro
+autor 9830,cadastro,"PADULLÉS RIU, J.M.","unido ao autor 8979 (PADULLÉS RIU, J-M.)",autor cadastrado em dobro
+autor 5490,cadastro,"PATATAS, J.M.","unido ao autor 2275 (PATATAS, J.M.)",autor cadastrado em dobro
+autor 5193,cadastro,"PENA, L.G.S.","unido ao autor 656 (PENA, L.G.S.)",autor cadastrado em dobro
+autor 6237,cadastro,"PEREIRA, F.Q.S.","unido ao autor 5030 (PEREIRA, F.Q.S.)",autor cadastrado em dobro
+autor 12231,cadastro,"PEREIRA, M.C.","unido ao autor 5365 (PEREIRA, M.C.)",autor cadastrado em dobro
+autor 1873,cadastro,"PHILLIPS, A.A.","unido ao autor 6583 (PHILLIPS, A.A.)",autor cadastrado em dobro
+autor 6640,cadastro,"PODLOG, L,","unido ao autor 2297 (PODLOG, L.)",autor cadastrado em dobro
+autor 6871,cadastro,"PRICE, M.","unido ao autor 4503 (PRICE, M.)",autor cadastrado em dobro
+autor 1339,cadastro,"QUITTMANN, O.J.","unido ao autor 10103 (QUITTMANN, O.J.)",autor cadastrado em dobro
+autor 12672,cadastro,"RACINAIS, S,","unido ao autor 2665 (RACINAIS, S.)",autor cadastrado em dobro
+autor 8630,cadastro,"RANIERI, M.","unido ao autor 7416 (RANIERI, M.)",autor cadastrado em dobro
+autor 5583,cadastro,"RÊGO, J.T.P.","unido ao autor 4765 (RÊGO, J.T.P.)",autor cadastrado em dobro
+autor 13377,cadastro,"ROSSATO, M.","unido ao autor 2637 (ROSSATO, M.)",autor cadastrado em dobro
+autor 10686,cadastro,"ROSSI - ANDRION, P.","unido ao autor 10220 (ROSSI-ANDRION, P.)",autor cadastrado em dobro
+autor 9036,cadastro,"SAITO, T.","unido ao autor 3291 (SAITO, T.)",autor cadastrado em dobro
+autor 13180,cadastro,"SAKUGAWA., R.L.","unido ao autor 2636 (SAKUGAWA, R.L.)",autor cadastrado em dobro
+autor 9763,cadastro,"SASAKI, J.","unido ao autor 7512 (SASAKI, J.)",autor cadastrado em dobro
+autor 603,cadastro,"SCHWINGEL, P.A.","unido ao autor 487 (SCHWINGEL, P.A.)",autor cadastrado em dobro
+autor 12487,cadastro,"SERON, B.B.","unido ao autor 2491 (SERON, B.B.)",autor cadastrado em dobro
+autor 9037,cadastro,"SHIMADA, S.","unido ao autor 8387 (SHIMADA, S.)",autor cadastrado em dobro
+autor 11356,cadastro,"SILK, M.L,","unido ao autor 1008 (SILK, M.L.)",autor cadastrado em dobro
+autor 4987,cadastro,"SILVA, A .","unido ao autor 766 (SILVA, A.)",autor cadastrado em dobro
+autor 7385,cadastro,"SIT, C.H-P.","unido ao autor 8211 (SIT, C.H.P.)",autor cadastrado em dobro
+autor 12494,cadastro,"SONG, Y.G.","unido ao autor 3981 (SONG, Y.G.)",autor cadastrado em dobro
+autor 10456,cadastro,"SOUZA FILHO, B.A.B.","unido ao autor 8283 (SOUZA FILHO, B.A.B.)",autor cadastrado em dobro
+autor 10036,cadastro,"STEN, O.","unido ao autor 3393 (STEN, O.)",autor cadastrado em dobro
+autor 6573,cadastro,"STOMPHORST, J.","unido ao autor 1251 (STOMPHORST, J.)",autor cadastrado em dobro
+autor 9872,cadastro,"STRITTMATTER, A.M.","unido ao autor 9485 (STRITTMATTER, A-M.)",autor cadastrado em dobro
+autor 12718,cadastro,"SUGUMAR, C.","unido ao autor 11870 (SUGUMAR, C.)",autor cadastrado em dobro
+autor 6885,cadastro,"SUZUKI, K.","unido ao autor 2989 (SUZUKI, K.)",autor cadastrado em dobro
+autor 9755,cadastro,"TANAKA, H.","unido ao autor 7785 (TANAKA, H.)",autor cadastrado em dobro
+autor 581,cadastro,"THOMAS, N.B.","unido ao autor 257 (THOMAS, N.B.)",autor cadastrado em dobro
+autor 4523,cadastro,"TOPARLAR, Y.","unido ao autor 2615 (TOPARLAR, Y.)",autor cadastrado em dobro
+autor 10457,cadastro,"TRITANY, É.F.","unido ao autor 8284 (TRITANY, E.F.)",autor cadastrado em dobro
+autor 2455,cadastro,"TUAKLI‐WOSORNU, Y.A.","unido ao autor 6956 (TUAKLI-WOSORNU, Y.A.)",autor cadastrado em dobro
+autor 3671,cadastro,"VAEZMOUSAVI, M.","unido ao autor 3209 (VAEZ MOUSAVI, M.)",autor cadastrado em dobro
+autor 3230,cadastro,"VAN DIJK, J.W.","unido ao autor 8696 (VAN DIJK, J-W.)",autor cadastrado em dobro
+autor 10045,cadastro,"VANLANDEWIJCK, Y.","unido ao autor 8345 (VANLANDEWIJCK, Y.)",autor cadastrado em dobro
+autor 2687,cadastro,"VANLANDEWIJCK, Y.C.","unido ao autor 162 (VANLANDEWIJCK, Y.C.)",autor cadastrado em dobro
+autor 4437,cadastro,"VARAS-STANDEN, C.","unido ao autor 2073 (VARAS STANDEN, C.)",autor cadastrado em dobro
+autor 3635,cadastro,"VIEIRA SOUZA, L.M.","unido ao autor 3700 (VIEIRA-SOUZA, L.M.)",autor cadastrado em dobro
+autor 9351,cadastro,"VITON, J-M.","unido ao autor 2400 (VITON, J.M.)",autor cadastrado em dobro
+autor 6641,cadastro,"WADEY, R,","unido ao autor 2079 (WADEY, R.)",autor cadastrado em dobro
+autor 6884,cadastro,"WATANABE, T.","unido ao autor 3861 (WATANABE, T.)",autor cadastrado em dobro
+autor 1933,cadastro,"WEST, C.R.","unido ao autor 696 (WEST, C.R.)",autor cadastrado em dobro
+autor 6552,cadastro,"WHEELER, G.","unido ao autor 4387 (WHEELER, G.)",autor cadastrado em dobro
+autor 7223,cadastro,"WIECZOREK, J.","unido ao autor 4077 (WIECZOREK, J.)",autor cadastrado em dobro
+autor 9797,cadastro,"YOKOTA, H.","unido ao autor 7789 (YOKOTA, H.)",autor cadastrado em dobro
+autor 6887,cadastro,"YOSHIMURA, M.","unido ao autor 2716 (YOSHIMURA, M.)",autor cadastrado em dobro
+autor 9916,cadastro,"ZUMLA, A.","unido ao autor 9046 (ZUMLA, A.)",autor cadastrado em dobro
+273,autores,"BIRKAN, B. | YILMAZ, I. | KONUKMAN, F. | BIRKAN, B. | ÖZEN, A. | YANARDAG, M. | C̣AMURSOY, İ.","BIRKAN, B. | YILMAZ, I. | KONUKMAN, F. | ÖZEN, A. | YANARDAG, M. | C̣AMURSOY, İ.",autor repetido
+865,autores,"VITA, G.L. | LA FORESTA, S. | RUSSO, M. | VITA, G.L. | MESSINA, S. | LUNETTA, C. | MAZZEO, A.","VITA, G.L. | LA FORESTA, S. | RUSSO, M. | MESSINA, S. | LUNETTA, C. | MAZZEO, A.",autor repetido
+952,autores,"PUCE, L. | MARINELLI, L. | PIERANTOZZI, E. | MORI, L. | PALLECCHI, I. | BONIFAZI, M. | BOVE, M. | FRANCHINI, E. | TROMPETTO, C. | PUCE, L. | MARINELLI, L. | PIERANTOZZI, E. | MORI, L. | PALLECCHI, I. | BONIFAZI, M. | BOVE, M. | FRANCHINI, E. | TROMPETTO, C.","PUCE, L. | MARINELLI, L. | PIERANTOZZI, E. | MORI, L. | PALLECCHI, I. | BONIFAZI, M. | BOVE, M. | FRANCHINI, E. | TROMPETTO, C.",autor repetido
+1150,autores,"VIDAURRETA, L. | VIDAURRETA, L.","VIDAURRETA, L.",autor repetido
+1234,autores,"KASAMATSU, A. | OTA, M. | SHIMADA, T. | FUKUSUMI, M. | YAMAGISHI, T. | SAMUEL, A. | NAKASHITA, M. | UKAI, T. | KUROSAWA, K. | URAKAWA, M. | TAKAHASHI, K. | TSUKADA, K. | FUTAMI, A. | INOUE, H. | OMORI, S. | KOBAYASHI, M. | KOMIYA, H. | SHIMADA, T. | TABATA, S. | YAHATA, Y. | KAMIYA, H. | YOSHIMATSU, F. | SUNAGAWA, T. | SAITO, T.","KASAMATSU, A. | OTA, M. | SHIMADA, T. | FUKUSUMI, M. | YAMAGISHI, T. | SAMUEL, A. | NAKASHITA, M. | UKAI, T. | KUROSAWA, K. | URAKAWA, M. | TAKAHASHI, K. | TSUKADA, K. | FUTAMI, A. | INOUE, H. | OMORI, S. | KOBAYASHI, M. | KOMIYA, H. | TABATA, S. | YAHATA, Y. | KAMIYA, H. | YOSHIMATSU, F. | SUNAGAWA, T. | SAITO, T.",autor repetido
+1280,autores,"HOGARTH, L.W. | OH, Y.T. | OSBOROUGH, C. | OSBOROUGH, C. | FORMOSA, D. | HUNTER, A. | ALCOCK, A. | BURKETT, B. | PAYTON, C.J.","HOGARTH, L.W. | OH, Y.T. | OSBOROUGH, C. | FORMOSA, D. | HUNTER, A. | ALCOCK, A. | BURKETT, B. | PAYTON, C.J.",autor repetido
+1433,autores,"YANAGAWA, M. | LORENZO, J.C. | FUKUSUMI, M. | SHIMADA, T. | KASAMATSU, A. | OTA, M. | NAKASHITA, M. | KOBAYASHI, M. | YAMAGISHI, T. | SAMUEL, A. | UKAI, T. | KUROSAWA, K. | URAKAWA, M. | TAKAHASHI, K. | TSUKADA, K. | FUTAMI, A. | INOUE, H. | OMORI, S. | KOMIYA, H. | SHIMADA, T. | TABATA, S. | YAHATA, Y. | KAMIYA, H. | SUNAGAWA, T. | SAITO, T. | BIAUKULA, V. | METCALF, T. | SAULO, D. | MATSUI, T. | OLOWOKURE, B.","YANAGAWA, M. | LORENZO, J.C. | FUKUSUMI, M. | SHIMADA, T. | KASAMATSU, A. | OTA, M. | NAKASHITA, M. | KOBAYASHI, M. | YAMAGISHI, T. | SAMUEL, A. | UKAI, T. | KUROSAWA, K. | URAKAWA, M. | TAKAHASHI, K. | TSUKADA, K. | FUTAMI, A. | INOUE, H. | OMORI, S. | KOMIYA, H. | TABATA, S. | YAHATA, Y. | KAMIYA, H. | SUNAGAWA, T. | SAITO, T. | BIAUKULA, V. | METCALF, T. | SAULO, D. | MATSUI, T. | OLOWOKURE, B.",autor repetido
+2667,autores,"REIS JUNIOR, A.F. | REIS JUNIOR, A.F.","REIS JUNIOR, A.F.",autor repetido
+2706,autores,"VIEIRA, S.P. | VIEIRA, S.P. | VIANA, A.S. | AMORIM, T.P. | SANTOS, J.C.S.D.F.M.O. | GUERRA, I.","VIEIRA, S.P. | VIANA, A.S. | AMORIM, T.P. | SANTOS, J.C.S.D.F.M.O. | GUERRA, I.",autor repetido
+2820,autores,"PEREIRA, H.M. | SARDELA, V.F. | PADILHA, M.C. | MIROTTI, L. | CASILLI, A. | OLIVEIRA, F.A. | ALBUQUERQUE CAVALCANTI, G. | RODRIGUES, L.M. | ARAUJO, A.L. | LEVY, R.S. | TEIXEIRA, P.A. | OLIVEIRA, F.A. | DUARTE, A.C. | CARNEIRO, A.C. | EVARISTO, J.A. | SANTOS, G.R. | COSTA, G.C. | LIMA CASTRO, F. | NOGUEIRA, F.C. | SCALCO, F.B. | PIZZATTI, L. | AQUINO NETO, F.R.","PEREIRA, H.M. | SARDELA, V.F. | PADILHA, M.C. | MIROTTI, L. | CASILLI, A. | OLIVEIRA, F.A. | ALBUQUERQUE CAVALCANTI, G. | RODRIGUES, L.M. | ARAUJO, A.L. | LEVY, R.S. | TEIXEIRA, P.A. | DUARTE, A.C. | CARNEIRO, A.C. | EVARISTO, J.A. | SANTOS, G.R. | COSTA, G.C. | LIMA CASTRO, F. | NOGUEIRA, F.C. | SCALCO, F.B. | PIZZATTI, L. | AQUINO NETO, F.R.",autor repetido
+5031,autores,"COLLOTTA, M. | FREDDI, P. | FREDDI, P. | FRIALDI, F. | SOLAZZI, L.","COLLOTTA, M. | FREDDI, P. | FRIALDI, F. | SOLAZZI, L.",autor repetido
+5292,autores,"SILVÉRIO, M.S. | SILVÉRIO, M.S. | CRUZ, L.C.","SILVÉRIO, M.S. | CRUZ, L.C.",autor repetido
+6483,autores,"OLIVEIRA, J.R.V. | GOMES, T.V.B. | LAHR, S.L.N. | LÔBO, I.L.B. | MENDES, M.M. | MENDES, M.M.","OLIVEIRA, J.R.V. | GOMES, T.V.B. | LAHR, S.L.N. | LÔBO, I.L.B. | MENDES, M.M.",autor repetido
+131,palavras_chave_ids,"[81, 191]","[81, 191, 74, 253]",palavras-chave somadas da duplicata nº 1511
+1511,registro,A PESSOA PORTADORA DE DEFICIÊNCIA FÍSICA E O LAZER,unido ao nº 131,duplicata
+4825,paginas,,98-106,completado com a duplicata nº 306
+4825,palavras_chave_ids,"[117, 227]","[117, 227, 255]",palavras-chave somadas da duplicata nº 306
+306,registro,ORIENTAÇÃO ESPORTIVA DE ATLETAS PERTENCENTES ÀS MODALIDADES DE REMO E NATAÇÃO AD,unido ao nº 4825,duplicata
+399,cidade_pais,,Natal,completado com a duplicata nº 2029
+399,autores,"VINAGRE, N.A.C.","VINAGRE, N.A.C. | NIKLAS, A. | DILLMANN, A. | RUSSOMANO, T.",lista de autores mais completa da duplicata nº 2029
+399,palavras_chave_ids,"[24, 110, 123]","[24, 110, 123, 26]",palavras-chave somadas da duplicata nº 2029
+2029,registro,CARDIOPULMONARY EXERCISE TEST ON A TREADMILL FOR A PARALYMPIC ALPINE SKIING ATHL,unido ao nº 399,duplicata
+426,registro,DEVELOPING A PHYSICAL ACTIVITY LEGACY FROM THE LONDON 2012 OLYMPIC AND PARALYMPI,unido ao nº 4756,duplicata
+477,palavras_chave_ids,"[24, 260]","[24, 260, 259]",palavras-chave somadas da duplicata nº 2797
+2797,registro,"RUGBY EM CADEIRA DE RODAS: ASPECTOS RELACIONADOS À CARACTERIZAÇÃO, CONTROLE E AV",unido ao nº 477,duplicata
+482,registro,DANÇA E DEFICIÊNCIA: UMA REVISÃO BIBLIOGRÁFICA EM TESES E DISSERTAÇÕES NACIONAIS,unido ao nº 4221,duplicata
+4742,paginas,,111-123,completado com a duplicata nº 863
+863,registro,THE GLOBAL REALITY OF THE PARALYMPIC MOVEMENT: CHALLENGES AND OPPORTUNITIES IN D,unido ao nº 4742,duplicata
+1580,autores,"GARCÍA-FRESNEDA, A.","GARCÍA-FRESNEDA, A. | CARMONA, G. | PADULLÉS, X. | NUELL, S. | PADULLÉS, J.M. | CADEFAU, J.A. | ITURRICASTILLO, A.",lista de autores mais completa da duplicata nº 1016
+1016,registro,INITIAL MAXIMUM PUSH-RIM PROPULSION AND SPRINT PERFORMANCE IN ELITE WHEELCHAIR R,unido ao nº 1580,duplicata
+1572,palavras_chave_ids,"[98, 99, 100, 117]","[98, 99, 100, 117, 166]",palavras-chave somadas da duplicata nº 3421
+3421,registro,ESPORTE ADAPTADO E INCLUSÃO NA EDUCAÇÃO FÍSICA ESCOLAR: CADERNO DIDÁTICO,unido ao nº 1572,duplicata
+1597,autores,"SMETANA, R.M.","SMETANA, R.M. | KAPLAN, D.T. | MAGILL, R.T. | DENTON, A.H. | AHMED, O.H. | BROSHEK, D.K.",lista de autores mais completa da duplicata nº 3456
+1597,palavras_chave_ids,"[21, 117, 227]","[21, 117, 227, 194]",palavras-chave somadas da duplicata nº 3456
+3456,registro,SPORT-RELATED CONCUSSION IN PARA ATHLETES : A SCOPING REVIEW OF CONCUSSION INCID,unido ao nº 1597,duplicata
+2722,url,,https://docplayer.com.br/21711152-Anais-do-ii-congresso-paraolimpico-brasileiro-e-i-congresso-paraolimpico-internacional.html,completado com a duplicata nº 1645
+2722,arquivo,,trabalhos/4181d57e4ce966bf8d042b4ab171c341d01a9.pdf,completado com a duplicata nº 1645
+1645,registro,ANAIS DO II CONGRESSO PARAOLÍMPICO BRASILEIRO E I CONGRESSO PARAOLÍMPICO INTERNA,unido ao nº 2722,duplicata
+4808,paginas,,150,completado com a duplicata nº 1927
+4808,palavras_chave_ids,"[10, 59, 207]","[10, 59, 207, 193]",palavras-chave somadas da duplicata nº 1927
+1927,registro,ANTROPOMETRIA E COMPOSIÇÃO CORPORAL EM ATLETAS MULHERES COM LESÃO MEDULAR: UMA R,unido ao nº 4808,duplicata
+4116,palavras_chave_ids,"[22, 82, 169]","[22, 82, 169, 113]",palavras-chave somadas da duplicata nº 1961
+1961,registro,ATLETISMO PARALÍMPICO NA ESCOLA ESPECIALIZADA PRIMAVERA: INÍCIO E EVOLUÇÃO,unido ao nº 4116,duplicata
+1962,registro,METODOLOGIA DE TREINAMENTO DE INICIAÇÃO AO ATLETISMO PARA DEFICIENTES INTELECTUA,unido ao nº 4117,duplicata
+4119,cidade_pais,,Florianópolis,completado com a duplicata nº 2235
+4119,autores,"SABADIN, E.B.R.","SABADIN, E.B.R. | LIMA, F.P.L.",lista de autores mais completa da duplicata nº 2235
+4119,palavras_chave_ids,"[120, 227]","[120, 227, 166]",palavras-chave somadas da duplicata nº 2235
+2235,registro,OFERTA DE ESPORTE PARALÍMPICO EM CONTRATURNO ESCOLAR,unido ao nº 4119,duplicata
+2238,registro,EFEITOS DE DIFERENTES INTENSIDADES DE EXERCÍCIO FÍSICO AGUDO SOBRE AS RESPOSTAS ,unido ao nº 2237,duplicata
+2719,url,,https://congressoparadesportivo.cpb.org.br/publicacoes/anais_congresso_paradesportivo_internacional_2012.pdf,completado com a duplicata nº 2356
+2719,arquivo,,trabalhos/746dce488e88e6c926690c8bd77cf191ea0a.pdf,completado com a duplicata nº 2356
+2356,registro,ANAIS DO III CONGRESSO PARALÍMPICO BRASILEIRO E II CONGRESSO PARADESPORTIVO INTE,unido ao nº 2719,duplicata
+3019,registro,PEDAGOGIA DO PARADESPORTO,unido ao nº 2717,duplicata
+3388,palavras_chave_ids,"[16, 70, 166]","[16, 70, 166, 3, 13]",palavras-chave somadas da duplicata nº 3146
+3146,registro,“WOT” DO WE KNOW AND DO ABOUT PHYSICAL ACTIVITY OF CHILDREN AND ADOLESCENTS WITH,unido ao nº 3388,duplicata
+3414,arquivo,,trabalhos/3042dd63bffeaa8947e058da6481555683b08.pdf,completado com a duplicata nº 4383
+3414,palavras_chave_ids,"[179, 262]","[179, 262, 69]",palavras-chave somadas da duplicata nº 4383
+4383,registro,VIDAS EM JOGO: REFLEXÕES SOBRE O IMPACTO DAS OLIMPÍADAS E PARALIMPÍADAS PARA A S,unido ao nº 3414,duplicata
+6214,autores,"WILLWACHER, S.","WILLWACHER, S. | POTTHAST, W. | MÜLLER, R. | BRÜGGEMANN, G.P.",lista de autores mais completa da duplicata nº 4131
+6214,palavras_chave_ids,"[21, 53, 82]","[21, 53, 82, 37, 120]",palavras-chave somadas da duplicata nº 4131
+4131,registro,SHOT PUT KINEMATICS OF WORLD CLASS ATHLETES WITH AN INTELLECTUAL DISABILITY,unido ao nº 6214,duplicata
+4686,cidade_pais,,São Carlos,completado com a duplicata nº 4439
+4686,palavras_chave_ids,"[128, 129, 130, 242]","[128, 129, 130, 242, 166]",palavras-chave somadas da duplicata nº 4439
+4439,registro,TUTORIA : ESTRATÉGIAS DE ENSINO PARA INCLUSÃO DE ALUNOS COM DEFICIÊNCIA EM AULAS,unido ao nº 4686,duplicata
+4518,paginas,,17,completado com a duplicata nº 6329
+4518,cidade_pais,,Curitiba,completado com a duplicata nº 6329
+4518,palavras_chave_ids,"[2, 146, 212]","[2, 146, 212, 57]",palavras-chave somadas da duplicata nº 6329
+6329,registro,A ATUAÇÃO DO COMITÊ PARALÍMPICO BRASILEIRO ENQUANTO ORGANIZAÇÃO DA SOCIEDADE CIV,unido ao nº 4518,duplicata
+4864,palavras_chave_ids,"[155, 156, 169]","[155, 156, 169, 81]",palavras-chave somadas da duplicata nº 4558
+4558,registro,PROTOCOLO AVALIATIVO DE INICIAÇÃO ESPORTIVA EM CADEIRA DE RODAS: UMA ALTERNATIVA,unido ao nº 4864,duplicata
+4828,cidade_pais,,Rio de Janeiro,completado com a duplicata nº 5740
+5740,registro,EXPERIÊNCIAS NO ESPORTE PARALÍMPICO: UM PASSO A FAVOR DA INCLUSÃO,unido ao nº 4828,duplicata
+5167,palavras_chave_ids,"[51, 84, 186, 233]","[51, 84, 186, 233, 169]",palavras-chave somadas da duplicata nº 5605
+5605,registro,O PROCESSO DE ENSINO DO JUDÔ PARA PESSOAS COM DEFICIÊNCIA VISUAL,unido ao nº 5167,duplicata
+5770,paginas,,7,completado com a duplicata nº 5335
+5770,palavras_chave_ids,"[1, 162, 166, 179]","[1, 162, 166, 179, 227]",palavras-chave somadas da duplicata nº 5335
+5335,registro,THE PARALYMPIC GAMES: ENABLING SPORTS AND EMPOWERING DISABILITY,unido ao nº 5770,duplicata
+6319,palavras_chave_ids,"[39, 231, 287]","[39, 231, 287, 24]",palavras-chave somadas da duplicata nº 5530
+5530,registro,O USO DA VISÃO COMPUTACIONAL NA COMUNICAÇÃO DE ATLETAS DE BOCHA PARALÍMPICA COM ,unido ao nº 6319,duplicata
+5609,registro,O CONTRIBUTO DO JUDÔ NA PROMOÇÃO DA SAÚDE BIOPISICOSSOCIAL E NA INCLUSÃO ESPORTI,unido ao nº 6312,duplicata
+5928,palavras_chave_ids,"[50, 227, 297]","[50, 227, 297, 21, 159]",palavras-chave somadas da duplicata nº 6024
+6024,registro,LIVRO-REPORTAGEM: CINCO ATLETAS PARALÍMPICOS E SUAS HISTÓRIAS DE VIDA,unido ao nº 5928,duplicata
+58,volume,,92 (9),Crossref (DOI 10.1177/0145482X9809200913)
+99,volume,,33 (2),Crossref (DOI 10.1097/00005768-200102000-00001)
+276,volume,,2 (2010),Crossref (DOI 10.2478/v10101-010-0015-9)
+336,volume,,10 (2),Crossref (DOI 10.1515/IJDHD.2011.020)
+339,isbn,,9781444334685,Crossref (DOI 10.1002/9781444344905)
+340,isbn,,9781444334043,Crossref (DOI 10.1002/9781444328356)
+513,volume,,8 (5),Crossref (DOI 10.3109/17483107.2013.769123)
+515,volume,,16 (3),Crossref (DOI 10.1080/17430437.2013.779856)
+593,volume,,27 (1),Crossref (DOI 10.1080/08924562.2014.858994)
+715,volume,,41-42,Crossref (DOI 10.1016/j.ridd.2015.05.005)
+716,volume,,39 (3),Crossref (DOI 10.1177/0309364614523979)
+743,volume,,48 (1),Crossref (DOI 10.1515/hukin-2015-0089)
+925,volume,,19 (3),Crossref (DOI 10.1007/s12283-016-0200-3)
+1079,volume,,2019,Crossref (DOI 10.1155/2019/6798140)
+1081,volume,,32 (4),Crossref (DOI 10.1007/s10882-019-09712-1)
+1477,volume,,28 (6),Crossref (DOI 10.1080/23750472.2021.1944820)
+1478,volume,,128 (4),Crossref (DOI 10.1177/00315125211014865)
+1489,volume,,24 (10),Crossref (DOI 10.1080/14763141.2022.2067074)
+3064,paginas,,254-258,Crossref (DOI 10.1590/s1517-86922007000400009)
+4011,paginas,,e001218,Crossref (DOI 10.1136/bmjsem-2021-001218)
+4107,paginas,,3552-3561,Crossref (DOI 10.1080/09638288.2020.1725655)
+4110,paginas,,96-114,Crossref (DOI 10.3138/tric.43.1.a05)
+4139,paginas,,7441,Crossref (DOI 10.3390/ijerph18147441)
+4150,paginas,,e0257810,Crossref (DOI 10.1371/journal.pone.0257810)
+4152,paginas,,12040,Crossref (DOI 10.3390/ijerph182212040)
+4153,paginas,,e27067,Crossref (DOI 10.22456/1982-8918.114664)
+4158,paginas,,12780,Crossref (DOI 10.3390/ijerph182312780)
+4173,paginas,,e14013,Crossref (DOI 10.7717/peerj.14013)
+4319,paginas,,101135,Crossref (DOI 10.1016/j.ctcp.2020.101135)
+4323,paginas,,623-630,Crossref (DOI 10.1080/15325024.2020.1777762)
+4325,paginas,,103643,Crossref (DOI 10.1016/j.ridd.2020.103643)
+4327,paginas,,164-177,Crossref (DOI 10.1111/jar.12795)
+4329,paginas,,e039953,Crossref (DOI 10.1136/bmjopen-2020-039953)
+4333,paginas,,8232,Crossref (DOI 10.3390/ijerph17218232)
+4334,paginas,,1-11,Crossref (DOI 10.1080/24748668.2020.1833640)
+4335,paginas,,9175,Crossref (DOI 10.3390/ijerph17249175)
+4336,paginas,,69,Crossref (DOI 10.3390/ijerph18010069)
+4365,paginas,,e0244257,Crossref (DOI 10.1371/journal.pone.0244257)
+4366,paginas,,e0251171,Crossref (DOI 10.1371/journal.pone.0251171)
+4368,paginas,,6491,Crossref (DOI 10.3390/ijerph18126491)
+4389,paginas,,110992,Crossref (DOI 10.1016/j.nut.2020.110992)
+4394,paginas,,9-15,Crossref (DOI 10.29359/bjhpa.13.1.02)
+4395,paginas,,101091,Crossref (DOI 10.1016/j.dhjo.2021.101091)
+4401,paginas,,150-158,Crossref (DOI 10.1080/02640414.2021.1911425)
+4469,paginas,,100850,Crossref (DOI 10.1016/j.dhjo.2019.100850)
+4470,paginas,,100828,Crossref (DOI 10.1016/j.dhjo.2019.100828)
+4480,paginas,,329-345,Crossref (DOI 10.1080/19406940.2023.2206410)
+4504,paginas,,101847,Crossref (DOI 10.1016/j.nicl.2019.101847)
+4531,paginas,,e339985505,Crossref (DOI 10.33448/rsd-v9i8.5505)
+4551,paginas,,102144,Crossref (DOI 10.1016/j.nicl.2019.102144)
+4567,paginas,,101639,Crossref (DOI 10.1016/j.psychsport.2019.101639)
+4737,paginas,,53-64,Crossref (DOI 10.2478/pcssr-2022-0023)
+4847,paginas,,575-586,Crossref (DOI 10.1123/mc.2021-0019)
+4866,paginas,,304-323,Crossref (DOI 10.1177/17479541221134338)
+4965,paginas,,349-353,Crossref (DOI 10.33233/fb.v10i5.1568)
+4966,paginas,,116-122,Crossref (DOI 10.1515/ffp-2016-0013)
+5011,isbn,,9781119097204,Crossref (DOI 10.1002/9781119097198.ch9)
+5087,paginas,,e0220649,Crossref (DOI 10.1371/journal.pone.0220649)
+5101,paginas,,7791,Crossref (DOI 10.3390/ijerph19137791)
+5102,paginas,,7879,Crossref (DOI 10.3390/ijerph19137879)
+5197,paginas,,375-389,Crossref (DOI 10.1044/2021_AJSLP-21-00179)
+5204,paginas,,e0214537,Crossref (DOI 10.1371/journal.pone.0214537)
+5207,paginas,,110-116,Crossref (DOI 10.1080/1937156X.2020.1718037)
+5209,paginas,,1615-1625,Crossref (DOI 10.1080/09638288.2019.1668972)
+5215,paginas,,166-172,Crossref (DOI 10.1177/105382590102400307)
+5218,paginas,,106-113,Crossref (DOI 10.1123/rsj.32.2.106)
+5234,paginas,,327-329,Crossref (DOI 10.4278/0890-1171-19.5.327)
+5444,paginas,,10099-10109,Crossref (DOI 10.1007/s11356-022-22660-2)
+5465,paginas,,274-284,Crossref (DOI 10.1177/17479541211022706)
+5682,paginas,,e0140470,Crossref (DOI 10.1371/journal.pone.0140470)
+5732,isbn,,9783662607510,Crossref (DOI 10.1007/978-3-662-60752-7)
+5748,isbn,,9789464230598,Crossref (DOI 10.33612/diss.146256706)
+5895,isbn,,9781003140290,Crossref (DOI 10.4324/9781003140290-7)
+5987,isbn,,9781137435200,Crossref (DOI 10.1057/978-1-137-43522-4)
+6027,paginas,,e0187237,Crossref (DOI 10.1371/journal.pone.0187237)
+6176,isbn,,9783030104320,Crossref (DOI 10.1007/978-3-030-10433-7_46)

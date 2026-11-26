@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <!-- Proposta: Repositório (estilo da imagem do Início, sem pessoas, fundo branco) -->
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+  <g transform="translate(-92 30)">
+
+  <!-- rede saindo dos livros (atrás da estante) -->
+  <g stroke="#0b2f08" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="640" y1="300" x2="560" y2="170"/>
+    <line x1="560" y1="170" x2="700" y2="120"/>
+    <line x1="700" y1="120" x2="760" y2="250"/>
+    <line x1="700" y1="120" x2="860" y2="100"/>
+    <line x1="860" y1="100" x2="880" y2="230"/>
+    <line x1="860" y1="100" x2="1010" y2="140"/>
+    <line x1="1010" y1="140" x2="960" y2="270"/>
+    <line x1="1010" y1="140" x2="1090" y2="210"/>
+  </g>
+
+  <!-- estante: laterais e prateleira -->
+  <g stroke="#0b2f08" stroke-width="7" stroke-linejoin="round">
+    <rect x="530" y="240" width="22" height="480" rx="6" fill="#23704F"/>
+    <rect x="1048" y="240" width="22" height="480" rx="6" fill="#23704F"/>
+    <rect x="510" y="690" width="580" height="34" rx="8" fill="#23704F"/>
+  </g>
+
+  <!-- livros -->
+  <g stroke="#0b2f08" stroke-width="7" stroke-linejoin="round">
+    <rect x="566" y="420" width="58" height="270" rx="6" fill="#004aad"/>
+    <rect x="624" y="300" width="64" height="390" rx="6" fill="#339b74"/>
+    <rect x="688" y="370" width="52" height="320" rx="6" fill="#004aad"/>
+    <rect x="740" y="250" width="66" height="440" rx="6" fill="#004aad"/>
+    <rect x="806" y="340" width="56" height="350" rx="6" fill="#339b74"/>
+    <rect x="862" y="230" width="64" height="460" rx="6" fill="#004aad"/>
+    <!-- livro inclinado -->
+    <rect x="944" y="300" width="58" height="380" rx="6" fill="#339b74" transform="rotate(9 973 690)"/>
+  </g>
+  <!-- faixas nas lombadas -->
+  <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".9">
+    <line x1="580" y1="450" x2="610" y2="450"/><line x1="580" y1="660" x2="610" y2="660"/>
+    <line x1="700" y1="400" x2="728" y2="400"/><line x1="700" y1="660" x2="728" y2="660"/>
+    <line x1="820" y1="370" x2="848" y2="370"/><line x1="820" y1="660" x2="848" y2="660"/>
+  </g>
+  <!-- pictogramas: bola de goalball (com guizos/sulcos) e bola de bocha -->
+  <g stroke="#0b2f08" stroke-width="5">
+    <circle cx="656" cy="420" r="20" fill="#FFFFFF"/>
+    <path d="M638 412 Q656 404 674 412 M638 428 Q656 436 674 428" fill="none" stroke-linecap="round"/>
+    <circle cx="894" cy="330" r="20" fill="#ec501b"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <line x1="752" y1="290" x2="794" y2="290"/><line x1="752" y1="650" x2="794" y2="650"/>
+    <line x1="876" y1="650" x2="912" y2="650"/>
+  </g>
+
+  <!-- lupa encostada à direita -->
+  <g stroke="#0b2f08" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="1168" y1="556" x2="1262" y2="700" stroke-width="30"/>
+    <line x1="1168" y1="556" x2="1262" y2="700" stroke="#ec501b" stroke-width="16"/>
+    <circle cx="1120" cy="480" r="92" fill="#FFFFFF" stroke-width="14"/>
+    <path d="M1066 452 A62 62 0 0 1 1110 420" fill="none" stroke="#004aad" stroke-width="9"/>
+  </g>
+
+  <!-- nós da rede -->
+  <g stroke="#E1EAF6" stroke-width="3">
+    <circle cx="560" cy="170" r="12" fill="#ec501b"/>
+    <circle cx="700" cy="120" r="13" fill="#004aad"/>
+    <circle cx="860" cy="100" r="13" fill="#339b74"/>
+    <circle cx="1010" cy="140" r="12" fill="#004aad"/>
+    <circle cx="1090" cy="210" r="11" fill="#ec501b"/>
+    <circle cx="640" cy="300" r="9" fill="#339b74"/>
+    <circle cx="760" cy="250" r="9" fill="#ec501b"/>
+    <circle cx="880" cy="230" r="9" fill="#004aad"/>
+    <circle cx="960" cy="270" r="9" fill="#339b74"/>
+  </g>
+  <g fill="#ffdf00">
+    <circle cx="620" cy="140" r="6"/><circle cx="790" cy="160" r="6"/><circle cx="950" cy="105" r="5"/><circle cx="1130" cy="290" r="6"/>
+  </g>
+  </g>
+</svg>

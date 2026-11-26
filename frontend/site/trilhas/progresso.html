@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="frontend/src/trilhas/montar.py">
+<title>Meu progresso — Trilhas — Paradesporto Brasil + Acessível</title>
+<link rel="icon" href="../img/head/paradesporto-icon.png" type="image/png">
+<link rel="stylesheet" href="../vendor/fonts/anton.css">
+<link rel="stylesheet" href="../vendor/fonts/arimo.css">
+<link rel="stylesheet" href="../css/pd.css?v=6b04d0aa">
+<link rel="stylesheet" href="trilhas.css">
+<script src="../offline/pd.js" defer></script>
+<script src="trilhas.js" defer></script>
+</head>
+<body data-suf="" data-root="../" data-arquivo="trilhas/progresso.html">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="wrap">
+    <div class="topo__linha">
+      <a class="topo__logo" href="index.html"><img src="../img/marca/AF_PARADESPORTO_Logo_Opcionalal_Colorida_Branco.png" alt="Paradesporto Brasil + Acessível — início das Trilhas" width="1096" height="175"></a>
+      <div class="topo__dir">
+        <nav class="topo__acoes" aria-label="Acesso"><ul>
+          <li><a class="botao botao--claro botao--mini" href="../login.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Login</a></li>
+          <li><a class="botao botao--mini botao--trilhas" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9.5h13V10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 19.5v-5h4v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Site<span class="sr-only"> — voltar ao portal Paradesporto</span></a></li>
+        </ul></nav>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menu das Trilhas"><button type="button" class="menu__botao" aria-expanded="true" aria-controls="menuLista" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>Menu</button><ul id="menuLista"><li><a href="index.html">Início</a></li><li><a href="conhecendo-o-paradesporto.html">Trilha piloto</a></li><li><a href="progresso.html" aria-current="page">Meu progresso</a></li><li><a href="metodologia.html">Como construímos</a></li><li><a href="validacao.html">Avalie a proposta</a></li></ul></nav>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1">
+<div class="faixa faixa--laranja heroi"><div class="wrap">
+  <nav class="trilha" aria-label="Você está em"><ol><li><a href="index.html">Trilhas</a></li><li><span aria-current="page">Meu progresso</span></li></ol></nav>
+  <h1>Meu progresso</h1>
+  <p class="lead">Missões concluídas, nível, pontos e conquistas na trilha “Conhecendo o Paradesporto”.</p>
+</div></div>
+
+<section class="faixa faixa--papel" aria-labelledby="hResumo"><div class="wrap">
+  <h2 id="hResumo">Resumo</h2>
+  <div class="tg-painel">
+    <div class="tg-kpi"><span class="tg-kpi__r">Nível</span><span class="tg-kpi__v" id="kNivel">Iniciante</span><span id="kNivelDesc"></span></div>
+    <div class="tg-kpi"><span class="tg-kpi__r">Pontos</span><span class="tg-kpi__v" id="kPontos">0</span></div>
+    <div class="tg-kpi"><span class="tg-kpi__r">Missões concluídas</span><span class="tg-kpi__v"><span id="kMissoes">0</span>/5</span></div>
+    <div class="tg-kpi"><span class="tg-kpi__r">Medalhas</span><span class="tg-kpi__v"><span id="kMedalhas">0</span>/5</span></div>
+  </div>
+  <p class="mt-1 mb-0"><strong>Trilha concluída:</strong> <span id="kPct">0</span>%</p>
+  <div class="tg-barra" role="progressbar" aria-label="Progresso na trilha" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="kBarra"><span style="width:0%"></span></div>
+  <h3 class="mt-2">Missões</h3>
+  <ol class="tg-etapas" id="etapas" data-link="conhecendo-o-paradesporto.html"></ol>
+</div></section>
+
+<section class="faixa faixa--branco" aria-labelledby="hNiv"><div class="wrap">
+  <h2 id="hNiv">Níveis de progressão</h2>
+  <p>O nível depende das competências que você demonstra, não da ordem das missões nem só dos pontos.</p>
+  <ol class="tg-etapas" id="niveisLista">
+    <li class="tg-etapa"><span class="tg-etapa__n">INICIANTE</span><div>Conhecimentos fundamentais. Ponto de partida.</div><span class="tg-etapa__st"></span></li>
+    <li class="tg-etapa"><span class="tg-etapa__n">INTERMEDIÁRIO</span><div>Interpretação e análise: missão Conhecer + uma missão de análise (Compreender ou Analisar).</div><span class="tg-etapa__st"></span></li>
+    <li class="tg-etapa"><span class="tg-etapa__n">AVANÇADO</span><div>Aplicação e tomada de decisão: requisitos do intermediário + uma missão de aplicação (Aplicar ou Desenvolver).</div><span class="tg-etapa__st"></span></li>
+  </ol>
+</div></section>
+
+<section class="faixa faixa--papel" aria-labelledby="hConq"><div class="wrap">
+  <h2 id="hConq">Conquistas</h2>
+  <p>As medalhas reconhecem o que você aprendeu, não a velocidade.</p>
+  <ul class="tg-medalhas" id="medalhas"></ul>
+  <article class="cartao tg-certificado mt-2" id="certificado" aria-labelledby="hCert" hidden>
+    <p class="pilula pilula--verde">Comprovante de conclusão · piloto</p>
+    <h3 id="hCert" tabindex="-1">Conhecedor do Paradesporto</h3>
+    <p><span id="certNome">Participante</span> concluiu a trilha <strong>Conhecendo o Paradesporto</strong> com <strong><span id="certPontos">0</span> pontos</strong> em <span id="certData"></span>.</p>
+    <p class="tg-aviso" id="certFrase"></p>
+    <p class="tg-aviso">Documento ilustrativo. O certificado oficial depende de cadastro e validação institucional.</p>
+    <button type="button" class="botao" onclick="window.print()">Imprimir comprovante</button>
+  </article>
+  <p class="tg-aviso mt-2">Nesta versão piloto, o progresso fica guardado apenas neste navegador. Na versão final, quem tiver cadastro poderá salvar o progresso e emitir certificado. <button type="button" class="botao botao--claro botao--mini" id="btnZerar">Recomeçar a trilha</button></p>
+</div></section>
+<div class="tg-toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+</main>
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape__grade">
+      <div><a class="rodape__logo" href="../index.html"><img src="../img/marca/AF_PARADESPORTO_Logo_Principal_Colorida_Branco.png?v=2f839b86" alt="Paradesporto Brasil + Acessível — página inicial" width="691" height="535"></a></div>
+      <div><span class="rodape__rotulo">Realização</span>
+        <div class="rodape__logos"><img src="../img/marca/logo-educa-branco.png?v=e6fa74bd" alt="Educação Física UNIFESP" width="260" height="260" class="alto"><img src="../img/marca/Unifesp_oficial_negativo.png?v=de15ebef" alt="UNIFESP — Universidade Federal de São Paulo" width="595" height="345"></div></div>
+      <div><span class="rodape__rotulo">Apoio</span>
+        <div class="rodape__logos"><img src="../img/marca/capes_branco.png?v=15e0c792" alt="CAPES — Coordenação de Aperfeiçoamento de Pessoal de Nível Superior" width="764" height="140"><img src="../img/marca/fapesp_branco.svg?v=2f48f25f" alt="FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo" width="1287" height="283"><img src="../img/marca/ministerio_gov_branco.png?v=f6fbc186" alt="Ministério do Esporte — Governo do Brasil, do lado do povo brasileiro" width="960" height="227" class="largo"></div></div>
+      <div><span class="rodape__rotulo">Redes e contato</span><ul><li><a href="https://www.instagram.com/paradesporto_br/" target="_blank" rel="noopener">Instagram @paradesporto_br<svg class="icone-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (abre em nova aba)</span></a></li><li><a href="https://www.youtube.com/@paradesportoacessivel" target="_blank" rel="noopener">YouTube<svg class="icone-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (abre em nova aba)</span></a></li><li><a href="https://creators.spotify.com/pod/profile/paradesporto/" target="_blank" rel="noopener">Podcast<svg class="icone-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (abre em nova aba)</span></a></li><li><a href="mailto:paradesporto.acessivel@gmail.com">paradesporto.acessivel@gmail.com</a></li></ul></div>
+    </div>
+    <div class="rodape__base"><p class="mb-0">Versão offline gerada em 22/11/2026 a partir de <a href="https://paradesporto.unifesp.br/" target="_blank" rel="noopener">paradesporto.unifesp.br<svg class="icone-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (abre em nova aba)</span></a>.</p></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+  <!-- Gamificação: controle de jogo, troféu e peças do Modelo (paleta 2026) -->
+  <!-- controle -->
+  <path d="M120 120 C120 96 140 84 162 84 H262 C284 84 304 96 304 120 L318 186 C322 208 300 222 282 206 L254 180 H170 L142 206 C124 222 102 208 106 186 Z" fill="#0b2f08"/>
+  <rect x="146" y="118" width="40" height="12" rx="4" fill="#f0f1f6"/>
+  <rect x="160" y="104" width="12" height="40" rx="4" fill="#f0f1f6"/>
+  <circle cx="252" cy="112" r="10" fill="#ffdf00"/>
+  <circle cx="274" cy="130" r="10" fill="#ec501b"/>
+  <circle cx="230" cy="130" r="10" fill="#339b74"/>
+  <circle cx="252" cy="148" r="10" fill="#004aad"/>
+  <!-- troféu -->
+  <path d="M350 92 H408 V112 C408 136 394 150 379 152 C364 150 350 136 350 112 Z" fill="#ffdf00"/>
+  <path d="M350 98 H336 C336 118 344 126 352 128 M408 98 H422 C422 118 414 126 406 128" fill="none" stroke="#ffdf00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="372" y="152" width="14" height="22" fill="#6b8158"/>
+  <rect x="358" y="174" width="42" height="12" rx="4" fill="#0b2f08"/>
+  <!-- estrelas e peças -->
+  <rect x="60" y="150" width="30" height="30" rx="6" fill="#339b74"/>
+  <rect x="96" y="164" width="22" height="22" rx="5" fill="#004aad"/>
+</svg>

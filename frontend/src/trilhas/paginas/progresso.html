@@ -1,0 +1,45 @@
+<div class="faixa faixa--laranja heroi"><div class="wrap">
+  <nav class="trilha" aria-label="Você está em"><ol><li><a href="index.html">Trilhas</a></li><li><span aria-current="page">Meu progresso</span></li></ol></nav>
+  <h1>Meu progresso</h1>
+  <p class="lead">Missões concluídas, nível, pontos e conquistas na trilha “Conhecendo o Paradesporto”.</p>
+</div></div>
+
+<section class="faixa faixa--papel" aria-labelledby="hResumo"><div class="wrap">
+  <h2 id="hResumo">Resumo</h2>
+  <div class="tg-painel">
+    <div class="tg-kpi"><span class="tg-kpi__r">Nível</span><span class="tg-kpi__v" id="kNivel">Iniciante</span><span id="kNivelDesc"></span></div>
+    <div class="tg-kpi"><span class="tg-kpi__r">Pontos</span><span class="tg-kpi__v" id="kPontos">0</span></div>
+    <div class="tg-kpi"><span class="tg-kpi__r">Missões concluídas</span><span class="tg-kpi__v"><span id="kMissoes">0</span>/5</span></div>
+    <div class="tg-kpi"><span class="tg-kpi__r">Medalhas</span><span class="tg-kpi__v"><span id="kMedalhas">0</span>/5</span></div>
+  </div>
+  <p class="mt-1 mb-0"><strong>Trilha concluída:</strong> <span id="kPct">0</span>%</p>
+  <div class="tg-barra" role="progressbar" aria-label="Progresso na trilha" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="kBarra"><span style="width:0%"></span></div>
+  <h3 class="mt-2">Missões</h3>
+  <ol class="tg-etapas" id="etapas" data-link="conhecendo-o-paradesporto.html"></ol>
+</div></section>
+
+<section class="faixa faixa--branco" aria-labelledby="hNiv"><div class="wrap">
+  <h2 id="hNiv">Níveis de progressão</h2>
+  <p>O nível depende das competências que você demonstra, não da ordem das missões nem só dos pontos.</p>
+  <ol class="tg-etapas" id="niveisLista">
+    <li class="tg-etapa"><span class="tg-etapa__n">INICIANTE</span><div>Conhecimentos fundamentais. Ponto de partida.</div><span class="tg-etapa__st"></span></li>
+    <li class="tg-etapa"><span class="tg-etapa__n">INTERMEDIÁRIO</span><div>Interpretação e análise: missão Conhecer + uma missão de análise (Compreender ou Analisar).</div><span class="tg-etapa__st"></span></li>
+    <li class="tg-etapa"><span class="tg-etapa__n">AVANÇADO</span><div>Aplicação e tomada de decisão: requisitos do intermediário + uma missão de aplicação (Aplicar ou Desenvolver).</div><span class="tg-etapa__st"></span></li>
+  </ol>
+</div></section>
+
+<section class="faixa faixa--papel" aria-labelledby="hConq"><div class="wrap">
+  <h2 id="hConq">Conquistas</h2>
+  <p>As medalhas reconhecem o que você aprendeu, não a velocidade.</p>
+  <ul class="tg-medalhas" id="medalhas"></ul>
+  <article class="cartao tg-certificado mt-2" id="certificado" aria-labelledby="hCert" hidden>
+    <p class="pilula pilula--verde">Comprovante de conclusão · piloto</p>
+    <h3 id="hCert" tabindex="-1">Conhecedor do Paradesporto</h3>
+    <p><span id="certNome">Participante</span> concluiu a trilha <strong>Conhecendo o Paradesporto</strong> com <strong><span id="certPontos">0</span> pontos</strong> em <span id="certData"></span>.</p>
+    <p class="tg-aviso" id="certFrase"></p>
+    <p class="tg-aviso">Documento ilustrativo. O certificado oficial depende de cadastro e validação institucional.</p>
+    <button type="button" class="botao" onclick="window.print()">Imprimir comprovante</button>
+  </article>
+  <p class="tg-aviso mt-2">Nesta versão piloto, o progresso fica guardado apenas neste navegador. Na versão final, quem tiver cadastro poderá salvar o progresso e emitir certificado. <button type="button" class="botao botao--claro botao--mini" id="btnZerar">Recomeçar a trilha</button></p>
+</div></section>
+<div class="tg-toast" id="toast" role="status" aria-live="polite" hidden></div>

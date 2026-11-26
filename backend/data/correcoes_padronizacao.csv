@@ -1,0 +1,90 @@
+﻿registro,campo,antes,depois,fonte,motivo
+406,autores,NG G.Y.F.,"NG, G.Y.F.",padronização local,vírgula entre sobrenome e iniciais
+1223,autores,"VAN DIJK, J-W.","VAN DIJK, J.-W.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+1428,autores,"ANDRADE, A,G.P.","ANDRADE, A.G.P.",padronização local,vírgula no lugar de ponto nas iniciais
+1686,autores,"YAMAKI, K,","YAMAKI, K.",padronização local,vírgula no lugar de ponto nas iniciais
+1740,autores,"KALISZEWSKA, E,","KALISZEWSKA, E.",padronização local,vírgula no lugar de ponto nas iniciais
+1788,autores,"PATATAS, J.M., GORLA, J.I.","PATATAS, J.M. | GORLA, J.I.",padronização local,"dois ou mais autores num só nome, separados (nomes já existentes na base)"
+1821,autores,"SANTOS,, A.C.A.","SANTOS, A.C.A.",padronização local,vírgula duplicada
+1942,autores,"QUEIROZ,, J.S.","QUEIROZ, J.S.",padronização local,vírgula duplicada
+2814,autores,"FORBER-PRATT, A,J,","FORBER-PRATT, A.J.",padronização local,vírgula no lugar de ponto nas iniciais
+2814,autores,"HALL, M,","HALL, M.",padronização local,vírgula no lugar de ponto nas iniciais
+2814,autores,"GREVISKES, L,","GREVISKES, L.",padronização local,vírgula no lugar de ponto nas iniciais
+3093,autores,"LAKOUSSAN, S-B.","LAKOUSSAN, S.-B.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3098,autores,"LUI, C-W.","LUI, C.-W.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3098,autores,"LUI, H-K.","LUI, H.-K.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3113,autores,"WONG, S.H-S.","WONG, S.H.-S.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3113,autores,"SUM, R.K-W.","SUM, R.K.-W.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3118,autores,"YOO, B-K.","YOO, B.-K.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3135,autores,"KIROVA, A-M.","KIROVA, A.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3139,autores,"TSAI, M-C.","TSAI, M.-C.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3194,autores,"AN, K-O.","AN, K.-O.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3194,autores,"CHOI, M-J.","CHOI, M.-J.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3194,autores,"KIM, S-S.","KIM, S.-S.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3194,autores,"KANG, B-R.","KANG, B.-R.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3194,autores,"BAE, Y-H.","BAE, Y.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3195,autores,"KIM, M-C.","KIM, M.-C.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3206,autores,"FERLAND, P-M.","FERLAND, P.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3210,autores,"HUANG, C-H.","HUANG, C.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3270,autores,"ZHANG, J-Y.","ZHANG, J.-Y.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3270,autores,"ZHANG, Y-M.","ZHANG, Y.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3270,autores,"LI, Y-F.","LI, Y.-F.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3270,autores,"WANG, H-Y.","WANG, H.-Y.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3439,autores,"ALOUANE, R-S.","ALOUANE, R.-S.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3440,autores,"TSAI, C-H.K.","TSAI, C.-H.K.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3528,autores,"MOURY, P-H.","MOURY, P.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3531,autores,"VAN DIJK, J-W.","VAN DIJK, J.-W.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3547,autores,"LITTLE, J-A.","LITTLE, J.-A.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3548,autores,"AN, J-S.","AN, J.-S.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3549,autores,"BOUCHARD, J-P.","BOUCHARD, J.-P.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3552,autores,"VAN DIJK, J-W.","VAN DIJK, J.-W.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3562,autores,"BOER, P-H.","BOER, P.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3562,autores,"ZHOU, J-X.","ZHOU, J.-X.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3579,autores,"BOER, P-H.","BOER, P.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3581,autores,"ZINSOU, B-E.","ZINSOU, B.-E.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3599,autores,"GÉNOLINI, J-P.","GÉNOLINI, J.-P.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3620,autores,"LIANG, X-L.","LIANG, X.-L.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3620,autores,"ZHONG, J-G.","ZHONG, J.-G.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3620,autores,"XIANG, M-Q.","XIANG, M.-Q.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3620,autores,"HOU, X-H.","HOU, X.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3628,autores,"PADULLÉS RIU, J-M.","PADULLÉS RIU, J.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3678,autores,"CHOI, B-A.","CHOI, B.-A.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3716,autores,"PARK, C-H.","PARK, C.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3716,autores,"AN, Y-J.","AN, Y.-J.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3756,autores,"HA, M-S.","HA, M.-S.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3759,autores,"TALAGHIR, L-G.","TALAGHIR, L.-G.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3759,autores,"BENTEA, C-C.","BENTEA, C.-C.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3760,autores,"PARK, S-H.","PARK, S.-H.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3760,autores,"LIM, S-T.","LIM, S.-T.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3782,autores,"ELBE, A-M.","ELBE, A.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3788,autores,"LAVALLIÈRE, J-M.","LAVALLIÈRE, J.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3828,autores,"STRITTMATTER, A-M.","STRITTMATTER, A.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3841,autores,"SCHUT, P-O.","SCHUT, P.-O.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3847,autores,"STRITTMATTER, A-M.","STRITTMATTER, A.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3938,autores,"PADULLÉS RIU, J-M.","PADULLÉS RIU, J.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+3956,autores,"STRITTMATTER, A-M.","STRITTMATTER, A.-M.",padronização local,iniciais com hífen no padrão ABNT (J.-W.)
+4201,autores,"MELLO, A.S.ETAL.","MELLO, A.S.",padronização local,'et al.' colado ao nome removido
+4237,autores,"ARGENTIN, R.ETAL","ARGENTIN, R.",padronização local,'et al.' colado ao nome removido
+4246,autores,"HENRIQUEZ, M.ETAL","HENRIQUEZ, M.",padronização local,'et al.' colado ao nome removido
+4345,paginas,n/a,,padronização local,'n/a' não é página: campo esvaziado
+4411,autores,"FISCHER, G.ETAL.","FISCHER, G.",padronização local,'et al.' colado ao nome removido
+4423,autores,"BRANCHER, J.A.ETAL.","BRANCHER, J.A.",padronização local,'et al.' colado ao nome removido
+4584,autores,"REINA, R.ETAL.","REINA, R.",padronização local,'et al.' colado ao nome removido
+4638,autores,"MACEDO, Y.C.ETAL.","MACEDO, Y.C.",padronização local,'et al.' colado ao nome removido
+4656,autores,"SOUZA, A.C.SETAL.","SOUZA, A.C.S.",padronização local,'et al.' colado ao nome removido
+4816,autores,"FILUS, J.F.ETAL.","FILUS, J.F.",padronização local,'et al.' colado ao nome removido
+5236,autores,"BATISTA, F.L.ETAL.","BATISTA, F.L.",padronização local,'et al.' colado ao nome removido
+5439,autores,"SILVA, B.ETAL.","SILVA, B.",padronização local,'et al.' colado ao nome removido
+5440,autores,"SHAW, K.A.ETAL.","SHAW, K.A.",padronização local,'et al.' colado ao nome removido
+5450,autores,"LUZ, M.ETAL.","LUZ, M.",padronização local,'et al.' colado ao nome removido
+5536,autores,"DANTAS, K.B.ETAL.","DANTAS, K.B.",padronização local,'et al.' colado ao nome removido
+5559,autores,"SANTIAGO, A.L.P.ETAL.","SANTIAGO, A.L.P.",padronização local,'et al.' colado ao nome removido
+5944,autores,"BARRETO, F.S.ETAL.","BARRETO, F.S.",padronização local,'et al.' colado ao nome removido
+5959,autores,"TAIRA, D.H.ETAL.","TAIRA, D.H.",padronização local,'et al.' colado ao nome removido
+6166,autores,"CRISTO JUNIOR, C.H.N.ETAL.","CRISTO JUNIOR, C.H.N.",padronização local,'et al.' colado ao nome removido
+6192,autores,"LOURENÇO, C.C.V.ETAL.","LOURENÇO, C.C.V.",padronização local,'et al.' colado ao nome removido
+6194,autores,"GALLEGO, A.A.M.ETAL.","GALLEGO, A.A.M.",padronização local,'et al.' colado ao nome removido
+6281,autores,"VIANA, A,S,. VIEIRA, S.P.","VIANA, A.S. | VIEIRA, S.P.",padronização local,"dois ou mais autores num só nome, separados (nomes já existentes na base)"
+6327,autores,"MORAES, T.ETAL.","MORAES, T.",padronização local,'et al.' colado ao nome removido
+6512,autores,"DETANICO, D,. KONS, R.L.","DETANICO, D. | KONS, R.L.",padronização local,"dois ou mais autores num só nome, separados (nomes já existentes na base)"
+6547,autores,"LINS, P,A,S,. FOGÃO, A.J.","LINS, P.A.S. | FOGÃO, A.J.",padronização local,"dois ou mais autores num só nome, separados (nomes já existentes na base)"

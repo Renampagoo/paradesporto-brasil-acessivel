@@ -1,0 +1,179 @@
+{
+ "pt-br": {
+  "html_lang": "pt-br",
+  "titulo_site": "Paradesporto + Acessível",
+  "idioma_atual": "Português (Brasil)",
+  "menu_idiomas": {
+   "en": "English",
+   "es": "Español",
+   "pt-br": "Português (Brasil)"
+  },
+  "botao_contato": "Contato",
+  "botao_voltar_cabecalho": "Voltar",
+  "botao_voltar_rodape": "Voltar",
+  "rodape_realizacao": "Realização",
+  "rodape_apoio": "Apoio",
+  "logo_alt": "Logo do projeto tem 3 conceitos e representação. Do lado esquerdo a Acessibilidade, através do símbolo universal da ONU em laranja. No centro o Paradesporto com uma roda de cadeira de rodas, uma bola de goalball e um atleta lançando um dardo na cor azul, e do lado direito a interação virtual através de um celular com uma arroba ao centro na cor verde",
+  "logo_unifesp_alt": "Logo Unifesp",
+  "rodape_alts": [
+   "O logotipo tem como elemento principal, Atena, a deusa da sabedoria, de pé em plano frontal segurando um escudo com Discóbolo de Mirón (símbolo da educação física) estampado na frente, representando a educação física. Esse conceito simboliza que a atividade física, o exercício físico e a cultura corporal devem sempre ser empunhados e suportados pelo conhecimento. Há também, uma cobra representando o reconhecimento da educação física como área da saúde. Logo abaixo, possui o nome do curso, da instituição e o ano de início de nosso curso de Educação Física.",
+   "Logo Unifesp",
+   "Nome do Ministério do Esporte com a marca do Governo Federal. As cores foram inspiradas na bandeira brasileira, unidas ao vermelho e preto para representar a diversidade. Na peça gráfica, "
+  ],
+  "repo_buscar_por": "Buscar por  Todas",
+  "repo_pesquisar_placeholder": "Pesquisar",
+  "repo_btn_material": "Participe do Projeto! Mande-nos seu trabalho clicando aqui.",
+  "repo_cards": {
+   "palavra-chave": "Palavra chave",
+   "titulo": "Título da Obra",
+   "autor": "Galeria de Autores",
+   "tipos-de-trabalhos": "Produção"
+  },
+  "trabalho_rotulos": {
+   "titulo": "Título:",
+   "autores": "Autor(es):",
+   "publicado_por": "Publicado Por:",
+   "isbn": "ISBN:",
+   "ano": "Ano de Publicação:",
+   "volume": "Volume:",
+   "paginas": "Páginas:",
+   "cidade_pais": "Cidade ou País:",
+   "url": "URL:",
+   "arquivo": "Arquivo:"
+  },
+  "trabalho_info_publicado": "Revista / Editora / Instituição",
+  "producao_modal_titulo": "Escolha uma opção",
+  "producao_modal_opcoes": [
+   "PDF",
+   "ePUB",
+   "MP3"
+  ],
+  "menu_paginas": {
+   "index": "",
+   "projeto": "PROJETO",
+   "contato": "CONTATO",
+   "accessercise": "ACCESSERCISE",
+   "producao": "PRODUÇÃO",
+   "congresso": "",
+   "repositorio": "REPOSITÓRIO"
+  }
+ },
+ "en": {
+  "html_lang": "en",
+  "titulo_site": "Brazil parasport + accessible",
+  "idioma_atual": "English",
+  "menu_idiomas": {
+   "en": "English",
+   "es": "Español",
+   "pt-br": "Português (Brasil)"
+  },
+  "botao_contato": "Contact",
+  "botao_voltar_cabecalho": "Go back",
+  "botao_voltar_rodape": "Go back",
+  "rodape_realizacao": "Realization",
+  "rodape_apoio": "Support",
+  "logo_alt": "The design logo has 3 concepts and representations. On the left side, Accessibility, through the universal symbol of the UN in orange. In the center, the Para sport with a wheelchair wheel, a ball of goalball, and an athlete throwing a javelin in blue color, and on the right side, the virtual interaction through a cell phone with an at sign in the center in green",
+  "logo_unifesp_alt": "Logo Unifesp",
+  "rodape_alts": [
+   "The logo has as its main element Athena, the goddess of wisdom, standing in a frontal plane holding a shield with Mirón Discobolus (symbol of physical education) stamped on the front, representing physical education. This concept symbolizes that physical activity, physical exercise, and body culture should always be wielded and supported by knowledge. A snake also represents the recognition of physical education as a health area. Below it, there is the name of the course, the institution, and the year when our Physical Education course started.",
+   "Logo Unifesp",
+   "Name of the Ministry of Sports with the brand of the Federal Government. The colors were inspired by the Brazilian flag, together with red and black, to represent diversity. In the graphic piece, "
+  ],
+  "repo_buscar_por": "Search for  All",
+  "repo_pesquisar_placeholder": "Search",
+  "repo_btn_material": "Take part in the project! Please send us your work by clicking here.",
+  "repo_cards": {
+   "palavra-chave": "Keyword",
+   "titulo": "Title of Work",
+   "autor": "Authors Gallery",
+   "tipos-de-trabalhos": "Production"
+  },
+  "trabalho_rotulos": {
+   "titulo": "Title:",
+   "autores": "Author(s):",
+   "publicado_por": "Published By:",
+   "isbn": "ISBN:",
+   "ano": "Publication Year:",
+   "volume": "Volume:",
+   "paginas": "Pages:",
+   "cidade_pais": "City or Country:",
+   "url": "URL:",
+   "arquivo": "File:"
+  },
+  "trabalho_info_publicado": "Journal / Publishing company / Institution",
+  "producao_modal_titulo": "Escolha uma opção",
+  "producao_modal_opcoes": [
+   "PDF",
+   "ePUB",
+   "MP3"
+  ],
+  "menu_paginas": {
+   "index": "",
+   "projeto": "PROJECT",
+   "contato": "CONTACT",
+   "accessercise": "ACCESSERCISE",
+   "producao": "PRODUCTION",
+   "congresso": "",
+   "repositorio": "REPOSITORY"
+  }
+ },
+ "es": {
+  "html_lang": "es",
+  "titulo_site": "Para deporte Brasil + Accesible",
+  "idioma_atual": "Español",
+  "menu_idiomas": {
+   "en": "English",
+   "es": "Español",
+   "pt-br": "Português (Brasil)"
+  },
+  "botao_contato": "Contacto",
+  "botao_voltar_cabecalho": "Volver",
+  "botao_voltar_rodape": "Volver",
+  "rodape_realizacao": "Realización",
+  "rodape_apoio": "Apoyo",
+  "logo_alt": "El diseño del logotipo tiene 3 conceptos y representaciones. En el lateral izquierdo, Accesibilidad, a través del símbolo universal de la ONU en color naranja. En el centro, el Para deporto con una rueda de silla de ruedas, un ballon de goalball y un atleta lanzando un javalina en color azul,y del lado derecho, la interacción virtual a través de un celular con una arroba en el centro en verde",
+  "logo_unifesp_alt": "Logo Unifesp",
+  "rodape_alts": [
+   "El elemento principal del logotipo es Atenea, la diosa de la sabiduría, de pie en un plano frontal sosteniendo un escudo con el Mirón Discobolus (símbolo de la educación física) estampado en la parte delantera, que representa la educación física. Este concepto simboliza que la actividad física, el ejercicio físico y la cultura corporal deben estar siempre esgrimidos y apoyados por el conocimiento. También hay una serpiente que representa el reconocimiento de la educación física como área de salud. Justo debajo, tiene el nombre del curso, la institución y el año de inicio de nuestro curso de Educación Física.",
+   "Logo Unifesp",
+   "Nombre del Ministerio de Deportes con la marca del Gobierno Federal. Los colores se inspiraron en la bandera brasileña, junto con el rojo y el negro para representar la diversidad. En la pieza gráfica destaca "
+  ],
+  "repo_buscar_por": "Búsqueda por  Todo",
+  "repo_pesquisar_placeholder": "Buscar",
+  "repo_btn_material": "¡Participe en el proyecto! Envíenos su trabajo haciendo clic aquí.",
+  "repo_cards": {
+   "palavra-chave": "Palabra clave",
+   "titulo": "Título de Trabajo",
+   "autor": "Galería de Autores",
+   "tipos-de-trabalhos": "Producción"
+  },
+  "trabalho_rotulos": {
+   "titulo": "Título:",
+   "autores": "Autor(es):",
+   "publicado_por": "Publicado Por:",
+   "isbn": "ISBN:",
+   "ano": "Año de publicación:",
+   "volume": "Volumen:",
+   "paginas": "Páginas:",
+   "cidade_pais": "Ciudad o País:",
+   "url": "URL:",
+   "arquivo": "Archivo:"
+  },
+  "trabalho_info_publicado": "Revista / Compañia de publicidad / Instituição",
+  "producao_modal_titulo": "Escolha uma opção",
+  "producao_modal_opcoes": [
+   "PDF",
+   "ePUB",
+   "MP3"
+  ],
+  "menu_paginas": {
+   "index": "",
+   "projeto": "PROYECTO",
+   "contato": "CONTACTO",
+   "accessercise": "ACCESSERCISE",
+   "producao": "PRODUCCIÓN",
+   "congresso": "",
+   "repositorio": "REPOSITORIO"
+  }
+ }
+}

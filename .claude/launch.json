@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gemeo-offline",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-P", "servidor/servidor.py", "--porta", "8765", "--host", "127.0.0.1"],
+      "port": 8765
+    },
+    {
+      "name": "backend",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-P", "backend/run.py", "--porta", "8766", "--host", "127.0.0.1"],
+      "port": 8766
+    }
+  ]
+}

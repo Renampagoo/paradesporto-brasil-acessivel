@@ -1,0 +1,69 @@
+{
+  "_fonte": "Transcrição dos banners do Modelo de Desenvolvimento Paradesportivo (site/congresso/img/banner/*-c.jpg e *-a.jpg), feita em 20/11/2026 para servir de alternativa em texto às imagens.",
+  "pt-br": {
+    "titulo": "Modelo de Desenvolvimento Paradesportivo",
+    "resumo": "Um percurso em etapas, do primeiro contato com o esporte à excelência paradesportiva, sobre a base do paradesporto de participação. Há uma versão para deficiência congênita e outra para deficiência adquirida.",
+    "base": "Paradesporto de participação",
+    "fases": ["Letramento motor", "Iniciação paradesportiva", "Excelência paradesportiva"],
+    "trajetorias": [
+      {
+        "id": "c",
+        "nome": "Congênita",
+        "rotulo": "Deficiência congênita",
+        "etapas": ["Estimulação inicial", "Experimentar e brincar", "Brincar e aprender", "Aprender e treinar", "Treinar e competir", "Competir e vencer", "Vencer e inspirar", "Inspirar e reinventar"],
+        "marcos": ["Primeiro contato", "Classificação paradesportiva"]
+      },
+      {
+        "id": "a",
+        "nome": "Adquirida",
+        "rotulo": "Deficiência adquirida",
+        "etapas": ["Experimentar e brincar", "Brincar e aprender", "Aprender e treinar", "Treinar e competir", "Competir e vencer", "Vencer e inspirar", "Inspirar e reinventar"],
+        "marcos": ["Reabilitação", "Primeiro contato", "Deficiência precoce ou tardia", "Desenvolvimento motor", "Classificação paradesportiva"]
+      }
+    ]
+  },
+  "en": {
+    "titulo": "Para Sports Development Model",
+    "resumo": "A step-by-step pathway, from first involvement in sport to para sports excellence, built on participation para sport. There is one version for congenital disability and another for acquired disability.",
+    "base": "Participation para sport",
+    "fases": ["Motor literacy", "Para sports initiation", "Para sports excellence"],
+    "trajetorias": [
+      {
+        "id": "c",
+        "nome": "Congenital",
+        "rotulo": "Congenital disability",
+        "etapas": ["Initial encouragement", "Experiment and play", "Play and learn", "Learn and train", "Train and compete", "Compete and win", "Win and inspire", "Inspire and reinvent"],
+        "marcos": ["First involvement", "Para sport classification"]
+      },
+      {
+        "id": "a",
+        "nome": "Acquired",
+        "rotulo": "Acquired disability",
+        "etapas": ["Experiment and play", "Play and learn", "Learn and train", "Train and compete", "Compete and win", "Win and inspire", "Inspire and reinvent"],
+        "marcos": ["Rehabilitation", "First involvement", "Early or late disability", "Motor development", "Para sport classification"]
+      }
+    ]
+  },
+  "es": {
+    "titulo": "Modelo de Desarrollo Para-Deportivo",
+    "resumo": "Un recorrido por etapas, desde el primer contacto con el deporte hasta la excelencia para-deportiva, sobre la base de la participación en para-deporte. Hay una versión para discapacidad congénita y otra para discapacidad adquirida.",
+    "base": "Participación en para-deporte",
+    "fases": ["Alfabetización motriz", "Iniciación para-deportiva", "Excelencia para-deportiva"],
+    "trajetorias": [
+      {
+        "id": "c",
+        "nome": "Congénita",
+        "rotulo": "Discapacidad congénita",
+        "etapas": ["Estimulación inicial", "Experimentar y jugar", "Jugar y aprender", "Aprender y entrenar", "Entrenar y competir", "Competir y ganar", "Ganar e inspirar", "Inspirar y reinventar"],
+        "marcos": ["Primer contacto", "Clasificación para-deportiva"]
+      },
+      {
+        "id": "a",
+        "nome": "Adquirida",
+        "rotulo": "Discapacidad adquirida",
+        "etapas": ["Experimentar y jugar", "Jugar y aprender", "Aprender y entrenar", "Entrenar y competir", "Competir y ganar", "Ganar e inspirar", "Inspirar y reinventar"],
+        "marcos": ["Rehabilitación", "Primer contacto", "Discapacidad precoz o tardía", "Desarrollo motor", "Clasificación para-deportiva"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,549 @@
+[
+ {
+  "chave": "index",
+  "url_original": "https://paradesporto.unifesp.br/index.php",
+  "template": "home",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "css/css-head-foot.css",
+   "css/css-home.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_contato",
+  "container_principal": "container",
+  "componentes": [
+   "card",
+   "card-body",
+   "card-img-top",
+   "cardHome",
+   "col-12",
+   "col-sm-auto",
+   "row-cols-1",
+   "row-cols-md-5"
+  ],
+  "formularios": []
+ },
+ {
+  "chave": "projeto",
+  "url_original": "https://paradesporto.unifesp.br/projeto.php",
+  "template": "interna",
+  "titulo_html": "Projeto",
+  "titulo_barra": "PROJETO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "css/css-head-foot.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "col-form-label",
+   "col-sm-10",
+   "col-sm-2",
+   "form-check",
+   "form-check-label"
+  ],
+  "formularios": []
+ },
+ {
+  "chave": "contato",
+  "url_original": "https://paradesporto.unifesp.br/contato.php",
+  "template": "interna",
+  "titulo_html": "Contato",
+  "titulo_barra": "CONTATO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "css/css-head-foot.css",
+   "css/css-contato.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js",
+   "js/js-contato.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btn-success",
+   "col-12",
+   "col-lg-9",
+   "col-md-11",
+   "col-sm-12",
+   "col-sm-5",
+   "col-sm-6",
+   "col-sm-7",
+   "col-xl-7",
+   "form-check",
+   "form-check-inline",
+   "form-check-input",
+   "form-check-label",
+   "form-control",
+   "form-label",
+   "form-select"
+  ],
+  "formularios": [
+   {
+    "action": "",
+    "method": "post"
+   }
+  ]
+ },
+ {
+  "chave": "accessercise",
+  "url_original": "https://paradesporto.unifesp.br/accessercise.php",
+  "template": "interna",
+  "titulo_html": "Accessercise",
+  "titulo_barra": "ACCESSERCISE",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "css/css-head-foot.css",
+   "css/css-home.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container my-5",
+  "componentes": [
+   "col-12",
+   "col-md-4",
+   "col-md-8"
+  ],
+  "formularios": []
+ },
+ {
+  "chave": "producao",
+  "url_original": "https://paradesporto.unifesp.br/producao/",
+  "template": "interna",
+  "titulo_html": "Produção",
+  "titulo_barra": "PRODUÇÃO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../js/rybena.js?positionPlayer=left&positionBar=right",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "modal fade",
+  "componentes": [
+   "btn-close",
+   "col-4",
+   "modal-body",
+   "modal-content",
+   "modal-dialog",
+   "modal-header",
+   "modal-sm",
+   "modal-title"
+  ],
+  "formularios": []
+ },
+ {
+  "chave": "congresso",
+  "url_original": "https://paradesporto.unifesp.br/congresso/banner.php",
+  "template": "interna",
+  "titulo_html": "CONGRESSO 2024 - DEV",
+  "titulo_barra": "",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://fonts.googleapis.com/css?family=Ubuntu",
+   "https://fonts.googleapis.com/css?family=Anton",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_contato",
+  "container_principal": "container",
+  "componentes": [],
+  "formularios": []
+ },
+ {
+  "chave": "repositorio",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/",
+  "template": "repositorio",
+  "titulo_html": "Repositório",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btnMaterial",
+   "btnVerde",
+   "card",
+   "card-body",
+   "cardColor",
+   "col-6",
+   "col-lg-10",
+   "col-md-11",
+   "col-md-12",
+   "col-md-3",
+   "col-sm-12",
+   "col-xl-8"
+  ],
+  "formularios": []
+ },
+ {
+  "chave": "repo-titulo",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/titulo.php",
+  "template": "repositorio",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btn-lg",
+   "btn-md",
+   "btnAzul",
+   "btnLaranja",
+   "col-lg-10",
+   "col-md-11",
+   "col-md-auto",
+   "col-sm-12",
+   "col-xl-8",
+   "form-control"
+  ],
+  "formularios": [
+   {
+    "action": "titulo.php",
+    "method": "get"
+   },
+   {
+    "action": "trabalho.php",
+    "method": "get"
+   },
+   {
+    "action": "trabalho.php",
+    "method": "get"
+   }
+  ]
+ },
+ {
+  "chave": "repo-autor",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/autor.php",
+  "template": "repositorio",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btn-lg",
+   "btnAzul",
+   "btnLaranja",
+   "col-lg-10",
+   "col-md-11",
+   "col-md-auto",
+   "col-sm-12",
+   "col-xl-8",
+   "form-control"
+  ],
+  "formularios": [
+   {
+    "action": "",
+    "method": "get"
+   }
+  ]
+ },
+ {
+  "chave": "repo-palavra-chave",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/palavra-chave.php",
+  "template": "repositorio",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btn-lg",
+   "btnAzul",
+   "btnLaranja",
+   "col-lg-10",
+   "col-md-11",
+   "col-md-auto",
+   "col-sm-12",
+   "col-xl-8",
+   "form-control"
+  ],
+  "formularios": [
+   {
+    "action": "",
+    "method": "get"
+   }
+  ]
+ },
+ {
+  "chave": "repo-tipos",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/tipos-de-trabalhos.php",
+  "template": "repositorio",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css",
+   "css/css-accordion.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "accordion",
+   "accordion-body",
+   "accordion-button",
+   "accordion-collapse",
+   "accordion-flush",
+   "accordion-header",
+   "accordion-item",
+   "btn",
+   "btn-lg",
+   "btn-md",
+   "btnAzul",
+   "btnLaranja",
+   "col-lg-10",
+   "col-md-11",
+   "col-md-auto",
+   "col-sm-12",
+   "col-xl-8",
+   "form-control"
+  ],
+  "formularios": [
+   {
+    "action": "",
+    "method": "get"
+   },
+   {
+    "action": "trabalho.php",
+    "method": "get"
+   },
+   {
+    "action": "trabalho.php",
+    "method": "get"
+   }
+  ]
+ },
+ {
+  "chave": "repo-material",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/material.php",
+  "template": "repositorio",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css",
+   "css/css-material.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js",
+   "js/js-material.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btn-close",
+   "btn-success",
+   "col-1",
+   "col-11",
+   "col-12",
+   "col-lg-9",
+   "col-md-11",
+   "col-md-12",
+   "col-md-4",
+   "col-md-6",
+   "col-md-8",
+   "col-md-9",
+   "col-sm-12",
+   "col-sm-8",
+   "col-xl-7",
+   "form-control",
+   "form-label",
+   "form-select"
+  ],
+  "formularios": [
+   {
+    "action": "",
+    "method": "post"
+   }
+  ]
+ },
+ {
+  "chave": "repo-trabalho",
+  "url_original": "https://paradesporto.unifesp.br/repositorio/trabalho.php?ct={id}",
+  "template": "repositorio",
+  "titulo_html": "Paradesporto + Acessível",
+  "titulo_barra": "REPOSITÓRIO",
+  "css": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+   "https://fonts.googleapis.com/css?family=Arimo",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+   "../css/css-head-foot.css",
+   "css/css.css"
+  ],
+  "js": [
+   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+   "../admin/js/sweetalert.min.js",
+   "js/rybena.js?positionPlayer=left&positionBar=right",
+   "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+   "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+   "js/js.js"
+  ],
+  "cabecalho": "botao_voltar",
+  "container_principal": "container",
+  "componentes": [
+   "btn",
+   "btn-lg",
+   "btnLaranja",
+   "col-form-label",
+   "col-lg-10",
+   "col-md-11",
+   "col-sm-10",
+   "col-sm-12",
+   "col-sm-2",
+   "col-xl-8",
+   "form-check",
+   "form-check-label"
+  ],
+  "formularios": []
+ }
+]

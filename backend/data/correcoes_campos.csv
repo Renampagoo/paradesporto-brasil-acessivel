@@ -1,0 +1,230 @@
+﻿registro,campo,antes,depois,fonte,motivo
+958,paginas,,1756,OpenAlex https://openalex.org/W2891874520,páginas
+1476,volume,,20 (3),OpenAlex https://openalex.org/W3176757360,volume da revista
+1669,volume,,30 (2),OpenAlex https://openalex.org/W47956995,volume da revista
+1670,volume,,31 (3),OpenAlex https://openalex.org/W153999775,volume da revista
+2822,volume,,234,OpenAlex https://openalex.org/W2741593578,volume da revista
+2947,volume,,1 (31),OpenAlex https://openalex.org/W2940720154,volume da revista
+3009,volume,,48 (2),OpenAlex https://openalex.org/W2187922124,volume da revista
+3033,volume,,1 (1),OpenAlex https://openalex.org/W2210702298,volume da revista
+3066,paginas,,299-305,OpenAlex https://openalex.org/W2164189362,páginas
+3067,volume,,6,OpenAlex https://openalex.org/W2522215058,volume da revista
+3067,paginas,,294-296,OpenAlex https://openalex.org/W2522215058,páginas
+3073,paginas,,41,OpenAlex https://openalex.org/W135469791,páginas
+3076,paginas,,97-105,OpenAlex https://openalex.org/W83207498,páginas
+3100,paginas,,122,OpenAlex https://openalex.org/W4387017403,páginas
+3112,paginas,,11064,OpenAlex https://openalex.org/W4383621675,páginas
+3131,paginas,,49,OpenAlex https://openalex.org/W4388656522,páginas
+3133,paginas,,32,OpenAlex https://openalex.org/W4382811037,páginas
+3141,paginas,,e66,OpenAlex https://openalex.org/W3217093891,páginas
+3155,paginas,,1266654,OpenAlex https://openalex.org/W4389482899,páginas
+3194,paginas,,1-11,Crossref https://doi.org/10.1155/2023/6652703,páginas
+3200,paginas,,e20230008,OpenAlex https://openalex.org/W4389299580,páginas
+3229,paginas,,1001435,OpenAlex https://openalex.org/W4319322240,páginas
+3232,paginas,,3369,Crossref https://doi.org/10.3390/su15043369,páginas
+3245,paginas,,1258542,OpenAlex https://openalex.org/W4387730492,páginas
+3253,paginas,,1281865,OpenAlex https://openalex.org/W4388424869,páginas
+3261,paginas,,1188224,OpenAlex https://openalex.org/W4380632138,páginas
+3272,paginas,,1290964,OpenAlex https://openalex.org/W4388294365,páginas
+3285,paginas,,1246828,OpenAlex https://openalex.org/W4388701953,páginas
+3288,paginas,,1256853,OpenAlex https://openalex.org/W4387533190,páginas
+3306,paginas,,1868,OpenAlex https://openalex.org/W4384931131,páginas
+3310,paginas,,1213655,OpenAlex https://openalex.org/W4387899608,páginas
+3317,paginas,,1305117,OpenAlex https://openalex.org/W4389053465,páginas
+3318,paginas,,1166139,OpenAlex https://openalex.org/W4383534286,páginas
+3332,paginas,,1046318,OpenAlex https://openalex.org/W4366210447,páginas
+3342,paginas,,1099399,OpenAlex https://openalex.org/W4361279190,páginas
+3353,paginas,,1150130,OpenAlex https://openalex.org/W4362671890,páginas
+3358,paginas,,1121652,OpenAlex https://openalex.org/W4367054077,páginas
+3393,paginas,,9,OpenAlex https://openalex.org/W4315641448,páginas
+3429,paginas,,7469,Crossref https://doi.org/10.3390/app13137469,páginas
+3436,paginas,,12116,OpenAlex https://openalex.org/W4399043458,páginas
+3450,paginas,,taae088,OpenAlex https://openalex.org/W4400378218,páginas
+3453,paginas,,57,OpenAlex https://openalex.org/W4397400262,páginas
+3461,paginas,,416,OpenAlex https://openalex.org/W4401173604,páginas
+3465,paginas,,109156,Crossref https://doi.org/10.1016/j.envint.2024.109156,páginas
+3474,paginas,,e0310127,Crossref https://doi.org/10.1371/journal.pone.0310127,páginas
+3479,paginas,,e15393,OpenAlex https://openalex.org/W4400009871,páginas
+3486,paginas,,21203,OpenAlex https://openalex.org/W4402460158,páginas
+3507,paginas,,e14671,OpenAlex https://openalex.org/W4399463294,páginas
+3621,paginas,,e13193,OpenAlex https://openalex.org/W4390613256,páginas
+3640,paginas,,1595,Crossref https://doi.org/10.3390/s24051595,páginas
+3643,paginas,,2066,Crossref https://doi.org/10.3390/su16052066,páginas
+3676,paginas,,e13195,OpenAlex https://openalex.org/W4390913460,páginas
+3686,paginas,,1510422,OpenAlex https://openalex.org/W4405347744,páginas
+3689,paginas,,2410560,OpenAlex https://openalex.org/W4403254740,páginas
+3701,paginas,,1470411,OpenAlex https://openalex.org/W4405058542,páginas
+3704,paginas,,1441586,OpenAlex https://openalex.org/W4402463720,páginas
+3705,paginas,,1418130,OpenAlex https://openalex.org/W4402519562,páginas
+3732,volume,,14 (2),Crossref https://doi.org/10.1177/21674795241295293,volume da revista
+3732,paginas,,492-514,Crossref https://doi.org/10.1177/21674795241295293,páginas
+3733,paginas,,1454003,OpenAlex https://openalex.org/W4403268918,páginas
+3737,paginas,,1505630,OpenAlex https://openalex.org/W4406113773,páginas
+3741,paginas,,1419578,OpenAlex https://openalex.org/W4401462967,páginas
+3753,paginas,,1461512,OpenAlex https://openalex.org/W4402807626,páginas
+3756,paginas,,1466848,OpenAlex https://openalex.org/W4403730632,páginas
+3759,paginas,,1477410,OpenAlex https://openalex.org/W4404993087,páginas
+3771,paginas,,1336843,OpenAlex https://openalex.org/W4401231790,páginas
+3774,paginas,,1471094,OpenAlex https://openalex.org/W4405055511,páginas
+3780,paginas,,1362664,OpenAlex https://openalex.org/W4395456682,páginas
+3800,paginas,,e14492,OpenAlex https://openalex.org/W4386796218,páginas
+3822,paginas,,22,Crossref https://doi.org/10.3390/medicina60010022,páginas
+3823,paginas,,1366694,OpenAlex https://openalex.org/W4396574923,páginas
+3826,paginas,,1375359,OpenAlex https://openalex.org/W4395462858,páginas
+3843,paginas,,e14514,OpenAlex https://openalex.org/W4387598502,páginas
+3859,paginas,,117,OpenAlex https://openalex.org/W4389504638,páginas
+3863,paginas,,24,OpenAlex https://openalex.org/W4366602938,páginas
+3874,paginas,,84,OpenAlex https://openalex.org/W4384341540,páginas
+3879,paginas,,28,OpenAlex https://openalex.org/W4400196979,páginas
+3884,paginas,,32,OpenAlex https://openalex.org/W4402886478,páginas
+3907,paginas,,207-230,OpenAlex https://openalex.org/W1544543673,páginas
+3908,volume,,32 (1),OpenAlex https://openalex.org/W2236759804,volume da revista
+3954,paginas,,20831,OpenAlex https://openalex.org/W4402354263,páginas
+4050,paginas,,e021006,OpenAlex https://openalex.org/W3160375678,páginas
+4109,paginas,,1934,OpenAlex https://openalex.org/W2964436609,páginas
+4134,paginas,,233,OpenAlex https://openalex.org/W3138138408,páginas
+4136,paginas,,689555,OpenAlex https://openalex.org/W3193095973,páginas
+4142,paginas,,1159-1172,OpenAlex https://openalex.org/W3175515094,páginas
+4146,paginas,,62,OpenAlex https://openalex.org/W3194723926,páginas
+4157,paginas,,1376-1378,OpenAlex https://openalex.org/W3215246869,páginas
+4165,paginas,,867089,OpenAlex https://openalex.org/W4283736185,páginas
+4166,paginas,,945073,OpenAlex https://openalex.org/W4304165694,páginas
+4167,paginas,,1026769,OpenAlex https://openalex.org/W4296060101,páginas
+4168,paginas,,870692,OpenAlex https://openalex.org/W4223974020,páginas
+4170,paginas,,20556683221122276,OpenAlex https://openalex.org/W4293461747,páginas
+4180,paginas,,883849,OpenAlex https://openalex.org/W4289516835,páginas
+4181,paginas,,967661,OpenAlex https://openalex.org/W4308602242,páginas
+4182,paginas,,833646,OpenAlex https://openalex.org/W4213214863,páginas
+4183,paginas,,53,OpenAlex https://openalex.org/W4220886633,páginas
+4184,paginas,,49,OpenAlex https://openalex.org/W4221087935,páginas
+4194,volume,,103 (2),OpenAlex https://openalex.org/W4362692548,volume da revista
+4194,paginas,,172-180,OpenAlex https://openalex.org/W4362692548,páginas
+4201,paginas,,214-227,OpenAlex https://openalex.org/W2330387674,páginas
+4236,paginas,,9-13,OpenAlex https://openalex.org/W1498223062,páginas
+4247,paginas,,10,OpenAlex https://openalex.org/W3156608861,páginas
+4314,paginas,,51,OpenAlex https://openalex.org/W3016435245,páginas
+4318,paginas,,412,OpenAlex https://openalex.org/W3027284726,páginas
+4320,paginas,,e14435,OpenAlex https://openalex.org/W3036977884,páginas
+4322,paginas,,36,OpenAlex https://openalex.org/W3034754061,páginas
+4340,paginas,,622858,OpenAlex https://openalex.org/W3119759906,páginas
+4341,paginas,,635977,OpenAlex https://openalex.org/W3155134105,páginas
+4345,paginas,,n/a,OpenAlex https://openalex.org/W3193635737,páginas
+4349,paginas,,652441,OpenAlex https://openalex.org/W3155466007,páginas
+4356,paginas,,654157,OpenAlex https://openalex.org/W3154167142,páginas
+4357,paginas,,75,OpenAlex https://openalex.org/W3180494916,páginas
+4358,paginas,,100,OpenAlex https://openalex.org/W3198768315,páginas
+4369,paginas,,e021025,OpenAlex https://openalex.org/W3167674757,páginas
+4375,paginas,,e10210008321,OpenAlex https://openalex.org/W3215803441,páginas
+4379,paginas,,1-59,OpenAlex https://openalex.org/W3131755459,páginas
+4380,paginas,,1-19,OpenAlex https://openalex.org/W3182740246,páginas
+4392,paginas,,625656,OpenAlex https://openalex.org/W3127585423,páginas
+4396,paginas,,6,OpenAlex https://openalex.org/W3153906516,páginas
+4397,paginas,,625677,OpenAlex https://openalex.org/W3154916303,páginas
+4398,paginas,,643233,OpenAlex https://openalex.org/W3158010036,páginas
+4404,paginas,,648648,OpenAlex https://openalex.org/W3161298589,páginas
+4410,paginas,,12459,OpenAlex https://openalex.org/W3172624673,páginas
+4414,paginas,,7,OpenAlex https://openalex.org/W132423535,páginas
+4415,paginas,,21,OpenAlex https://openalex.org/W78896503,páginas
+4424,paginas,,110-116,OpenAlex https://openalex.org/W3208921917,páginas
+4448,paginas,,73,OpenAlex https://openalex.org/W3171813807,páginas
+4483,volume,,66 (12),Crossref https://doi.org/10.1111/jir.12959,volume da revista
+4483,paginas,,1000-1008,Crossref https://doi.org/10.1111/jir.12959,páginas
+4487,paginas,,256,OpenAlex https://openalex.org/W2917635423,páginas
+4488,paginas,,514,OpenAlex https://openalex.org/W2921064590,páginas
+4494,paginas,,1260,OpenAlex https://openalex.org/W2948042417,páginas
+4499,paginas,,1734,OpenAlex https://openalex.org/W166753100,páginas
+4500,paginas,,1727,OpenAlex https://openalex.org/W2961345631,páginas
+4506,paginas,,1055,OpenAlex https://openalex.org/W2964995592,páginas
+4508,paginas,,1214,OpenAlex https://openalex.org/W2972092083,páginas
+4509,paginas,,1054,OpenAlex https://openalex.org/W2966768014,páginas
+4514,paginas,,2169,OpenAlex https://openalex.org/W2977316028,páginas
+4525,paginas,,68,OpenAlex https://openalex.org/W3000327040,páginas
+4526,paginas,,594501,OpenAlex https://openalex.org/W3113289844,páginas
+4535,paginas,,1451,OpenAlex https://openalex.org/W3011866111,páginas
+4557,paginas,,e00014219,OpenAlex https://openalex.org/W3008512311,páginas
+4564,paginas,,581,OpenAlex https://openalex.org/W3014222563,páginas
+4568,paginas,,44,OpenAlex https://openalex.org/W3022958930,páginas
+4679,paginas,,7,OpenAlex https://openalex.org/W77226578,páginas
+4691,volume,,11 (1),OpenAlex https://openalex.org/W4205994477,volume da revista
+4691,paginas,,e50011125342,OpenAlex https://openalex.org/W4205994477,páginas
+4692,paginas,,948439,OpenAlex https://openalex.org/W4297327352,páginas
+4718,paginas,,40-54,OpenAlex https://openalex.org/W2108743249,páginas
+4719,paginas,,119-140,OpenAlex https://openalex.org/W1834105944,páginas
+4723,paginas,,99,OpenAlex https://openalex.org/W4380869576,páginas
+4744,paginas,,50,OpenAlex https://openalex.org/W4283313688,páginas
+4747,paginas,,1636,OpenAlex https://openalex.org/W2900670256,páginas
+4749,paginas,,e28071,OpenAlex https://openalex.org/W4412784424,páginas
+4789,paginas,,40-46,OpenAlex https://openalex.org/W1972553500,páginas
+4864,paginas,,e2030,OpenAlex https://openalex.org/W3110911004,páginas
+4898,paginas,,568,OpenAlex https://openalex.org/W2804151965,páginas
+4954,paginas,,e12299,OpenAlex https://openalex.org/W2808772332,páginas
+4970,paginas,,586960,OpenAlex https://openalex.org/W3094470689,páginas
+4971,paginas,,783505,OpenAlex https://openalex.org/W4200215055,páginas
+4972,paginas,,331,OpenAlex https://openalex.org/W2189841950,páginas
+4973,paginas,,419,OpenAlex https://openalex.org/W2285171386,páginas
+4974,paginas,,409,OpenAlex https://openalex.org/W2255175363,páginas
+4975,paginas,,425,OpenAlex https://openalex.org/W2265458017,páginas
+4976,paginas,,497,OpenAlex https://openalex.org/W2533869196,páginas
+4977,paginas,,1731,OpenAlex https://openalex.org/W2556444789,páginas
+4978,paginas,,950,OpenAlex https://openalex.org/W2803838072,páginas
+4979,paginas,,1712,OpenAlex https://openalex.org/W2889376073,páginas
+4980,paginas,,1279,OpenAlex https://openalex.org/W2949054805,páginas
+4981,paginas,,98,OpenAlex https://openalex.org/W2914731765,páginas
+4982,paginas,,1270,OpenAlex https://openalex.org/W2744850745,páginas
+4983,paginas,,834410,OpenAlex https://openalex.org/W4212785411,páginas
+4984,paginas,,839285,OpenAlex https://openalex.org/W4224131376,páginas
+4985,paginas,,878022,OpenAlex https://openalex.org/W4281671112,páginas
+4994,paginas,,70,OpenAlex https://openalex.org/W2914033199,páginas
+5000,paginas,,214,OpenAlex https://openalex.org/W2795632953,páginas
+5085,paginas,,1179556519872214,OpenAlex https://openalex.org/W2972749626,páginas
+5086,paginas,,V014T14A040,OpenAlex https://openalex.org/W3003000700,páginas
+5094,paginas,,e10220010821,OpenAlex https://openalex.org/W4293439798,páginas
+5095,paginas,,e10220006821,OpenAlex https://openalex.org/W4285146179,páginas
+5096,paginas,,e10220016321,OpenAlex https://openalex.org/W4289538483,páginas
+5202,paginas,,916,OpenAlex https://openalex.org/W3034931711,páginas
+5205,volume,,33 (1),OpenAlex https://openalex.org/W32765531,volume da revista
+5211,paginas,,e33611,OpenAlex https://openalex.org/W3216511474,páginas
+5235,paginas,,55-68,OpenAlex https://openalex.org/W1721934463,páginas
+5448,paginas,,e2805-e2817,OpenAlex https://openalex.org/W4205194127,páginas
+5470,paginas,,taac004,OpenAlex https://openalex.org/W4210429127,páginas
+5485,volume,,2698,OpenAlex https://openalex.org/W3095383377,volume da revista
+5489,volume,,39,OpenAlex https://openalex.org/W2743628975,volume da revista
+5489,paginas,,191-204,OpenAlex https://openalex.org/W2743628975,páginas
+5559,paginas,,18,OpenAlex https://openalex.org/W102277270,páginas
+5560,paginas,,20,OpenAlex https://openalex.org/W297242292,páginas
+5783,paginas,,225-232,OpenAlex https://openalex.org/W2566559166,páginas
+5794,paginas,,35-46,Crossref https://doi.org/10.1145/3357236.3395529,páginas
+5897,paginas,,2010440,OpenAlex https://openalex.org/W4200499384,páginas
+6016,paginas,,243-252,OpenAlex https://openalex.org/W3083166631,páginas
+6026,paginas,,16058,OpenAlex https://openalex.org/W2771008566,páginas
+6119,volume,,8 (2),OpenAlex https://openalex.org/W1605175599,volume da revista
+6123,paginas,,26,OpenAlex https://openalex.org/W2806873582,páginas
+6130,paginas,,77,OpenAlex https://openalex.org/W2886743879,páginas
+6207,paginas,,20,OpenAlex https://openalex.org/W4226172871,páginas
+6210,paginas,,e09023,OpenAlex https://openalex.org/W4220930014,páginas
+6215,paginas,,13,OpenAlex https://openalex.org/W4285730355,páginas
+4702,ano,2028,2018,PDF do próprio trabalho (capa e p. 3: 'Enero 2018'; URL: '2017_12_19_2018'),ano futuro impossível; provável erro de digitação (2028→2018)
+1509,isbn,,9786554560238,PDF do próprio trabalho (trabalhos/4026dfb6bf45674e0af94e5aad6c282c77756.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+1665,isbn,,9786555690231,PDF do próprio trabalho (trabalhos/4471da9aca377031456d1de4a8d1e5d93b505.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+2717,isbn,,9786500630824,PDF do próprio trabalho (trabalhos/4190d303c908a38b2df27eb53650bb88f32f7.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+3018,isbn,,9786553681064,PDF do próprio trabalho (trabalhos/3794d55dfb1f0bcdb7aab9fa3b4fc1845df5f.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+4095,isbn,,9788416668694,PDF do próprio trabalho (trabalhos/4702d6e928a84e3ea2f60e90e7f85b92eb8c8.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+4098,isbn,,9788415305231,PDF do próprio trabalho (trabalhos/4707d731ff813f7ca8dd6bcf39d9975c13615.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+4143,isbn,,9780415476584,PDF do próprio trabalho (trabalhos/3127dbd0a3ee4f1fbf2ffdc6fcf0ec720b875.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9780415476591, 9780203885567, 0203885562, 0415476585, 0415476593"
+4816,isbn,,9788598189291,PDF do próprio trabalho (trabalhos/643dc19b6660027f34d8cc0ec77b6ace634f.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+5061,isbn,,9781138927162,PDF do próprio trabalho (trabalhos/773d723e4ad77bcc6b54310afb85cbd6d06f.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9781138927186, 9781315682761"
+5145,isbn,,9788572166867,PDF do próprio trabalho (trabalhos/937d80697df429f002eebe4ce16ddf5ba606.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+5232,isbn,,9783110526035,PDF do próprio trabalho (trabalhos/4167d9d1f0308ebb30aa7aaa1f1dc44b7c9a7.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9783110526042, 9783110526219"
+5468,isbn,,0203889738,PDF do próprio trabalho (trabalhos/3333d077e8dfe97b8387f395615b785470598.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+5565,isbn,,9780367506094,PDF do próprio trabalho (trabalhos/3806d23ea383e88403e55121a6e1b8af2b682.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9781032070490, 9781003205111"
+5566,isbn,,9781032026473,PDF do próprio trabalho (trabalhos/3816d4b768699034d0191208d05f6e4787be3.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9781032026466, 9781003184430"
+5725,isbn,,9786588397084,PDF do próprio trabalho (trabalhos/3514d937bc87f53afafa5b0f55a29515d2de2.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+5802,isbn,,9781934432372,PDF do próprio trabalho (trabalhos/1881d3ead7b22a14300ea446634c919edb839.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9781934432488"
+5879,isbn,,9788576283195,PDF do próprio trabalho (trabalhos/3395d3d75123b39dfe24068c72137db03423a.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+5913,isbn,,9781137435200,PDF do próprio trabalho (trabalhos/1824d5d5eaf6d73079f962ac0950ccbab302e.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido; outros ISBN no PDF: 9781137435224"
+5971,isbn,,9788593442087,PDF do próprio trabalho (trabalhos/1855d7c7ca60c30f17d85e1ae969bad73895b.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+5984,isbn,,9788593628009,PDF do próprio trabalho (trabalhos/1868da1cb7af002d633253dfd58419d726535.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+6151,isbn,,9786500063196,PDF do próprio trabalho (trabalhos/2507ded10a7c1cc92102da11f1b9b896addf0.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+6237,isbn,,9786589716013,PDF do próprio trabalho (trabalhos/3700d7cb3a8cda7688dca3561648a744b734c.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+856,isbn,,9781138860360,PDF do próprio trabalho (trabalhos/oa_856.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"
+6144,isbn,,9788594891792,PDF do próprio trabalho (trabalhos/oa_6144.pdf),"ISBN impresso no PDF (ficha catalográfica), dígito verificador conferido"

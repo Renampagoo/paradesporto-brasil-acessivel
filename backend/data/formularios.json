@@ -1,0 +1,4956 @@
+{
+ "contato": {
+  "pt-br": {
+   "metodo": "post",
+   "acao": "contato.php",
+   "campos": [
+    {
+     "tag": "input",
+     "nome": "hdnEnviaContato",
+     "id": null,
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "novoContato"
+    },
+    {
+     "tag": "input",
+     "nome": "txtNome",
+     "id": "txtNome",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nome",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtMail",
+     "id": "txtMail",
+     "tipo": "mail",
+     "obrigatorio": true,
+     "rotulo": "E-mail",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "phone",
+     "id": "phone",
+     "tipo": "tel",
+     "obrigatorio": false,
+     "rotulo": "Telefone",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "rdoPcd",
+     "id": "pcdS",
+     "tipo": "radio",
+     "obrigatorio": true,
+     "rotulo": "Sim",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "S"
+    },
+    {
+     "tag": "input",
+     "nome": "rdoPcd",
+     "id": "pcdN",
+     "tipo": "radio",
+     "obrigatorio": true,
+     "rotulo": "Não",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "N"
+    },
+    {
+     "tag": "select",
+     "nome": "cmbPcd",
+     "id": "cmbPcd",
+     "tipo": "select",
+     "obrigatorio": false,
+     "rotulo": "Qual Deficiência?",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "",
+       "texto": "Selecione"
+      },
+      {
+       "valor": "1",
+       "texto": "Deficiência auditiva"
+      },
+      {
+       "valor": "2",
+       "texto": "Deficiência intelectual"
+      },
+      {
+       "valor": "3",
+       "texto": "Deficiência visual"
+      },
+      {
+       "valor": "4",
+       "texto": "Deficiência física"
+      },
+      {
+       "valor": "5",
+       "texto": "Transtorno Global do Desenvolvimento"
+      },
+      {
+       "valor": "6",
+       "texto": "Transtorno do Espectro Autista"
+      },
+      {
+       "valor": "7",
+       "texto": "Altas Habilidades"
+      },
+      {
+       "valor": "8",
+       "texto": "Superdotação"
+      },
+      {
+       "valor": "99",
+       "texto": "Prefiro não declarar"
+      }
+     ]
+    },
+    {
+     "tag": "input",
+     "nome": "txtApoio",
+     "id": "txtApoio",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Você usa algum apoio para navegar na internet ou realizar cursos a distância? Qual?",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtAssunto",
+     "id": "txtAssunto",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Assunto",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "textarea",
+     "nome": "txtMensagem",
+     "id": "txtMensagem",
+     "tipo": "textarea",
+     "obrigatorio": false,
+     "rotulo": "Mensagem",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    }
+   ]
+  },
+  "en": {
+   "metodo": "post",
+   "acao": "contato.php",
+   "campos": [
+    {
+     "tag": "input",
+     "nome": "hdnEnviaContato",
+     "id": null,
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "novoContato"
+    },
+    {
+     "tag": "input",
+     "nome": "txtNome",
+     "id": "txtNome",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Name",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtMail",
+     "id": "txtMail",
+     "tipo": "mail",
+     "obrigatorio": true,
+     "rotulo": "Email",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "phone",
+     "id": "phone",
+     "tipo": "tel",
+     "obrigatorio": false,
+     "rotulo": "Phone",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "rdoPcd",
+     "id": "pcdS",
+     "tipo": "radio",
+     "obrigatorio": true,
+     "rotulo": "Yes",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "S"
+    },
+    {
+     "tag": "input",
+     "nome": "rdoPcd",
+     "id": "pcdN",
+     "tipo": "radio",
+     "obrigatorio": true,
+     "rotulo": "Not",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "N"
+    },
+    {
+     "tag": "select",
+     "nome": "cmbPcd",
+     "id": "cmbPcd",
+     "tipo": "select",
+     "obrigatorio": false,
+     "rotulo": "Which disability?",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "",
+       "texto": "Select"
+      },
+      {
+       "valor": "1",
+       "texto": "Hearing impairment"
+      },
+      {
+       "valor": "2",
+       "texto": "Intellectual disability"
+      },
+      {
+       "valor": "3",
+       "texto": "Visual impairment"
+      },
+      {
+       "valor": "4",
+       "texto": "Physical Impairment"
+      },
+      {
+       "valor": "5",
+       "texto": "Global Development Disorder"
+      },
+      {
+       "valor": "6",
+       "texto": "Autistic Spectrum Disorder"
+      },
+      {
+       "valor": "7",
+       "texto": "High Ability"
+      },
+      {
+       "valor": "8",
+       "texto": "Gifted"
+      },
+      {
+       "valor": "99",
+       "texto": "I prefer not to declare"
+      }
+     ]
+    },
+    {
+     "tag": "input",
+     "nome": "txtApoio",
+     "id": "txtApoio",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Do you use any support to surf the internet or take distance learning courses? Which support?",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtAssunto",
+     "id": "txtAssunto",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Subject",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "textarea",
+     "nome": "txtMensagem",
+     "id": "txtMensagem",
+     "tipo": "textarea",
+     "obrigatorio": false,
+     "rotulo": "Message",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    }
+   ]
+  },
+  "es": {
+   "metodo": "post",
+   "acao": "contato.php",
+   "campos": [
+    {
+     "tag": "input",
+     "nome": "hdnEnviaContato",
+     "id": null,
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "novoContato"
+    },
+    {
+     "tag": "input",
+     "nome": "txtNome",
+     "id": "txtNome",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nombre",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtMail",
+     "id": "txtMail",
+     "tipo": "mail",
+     "obrigatorio": true,
+     "rotulo": "Correo electrónico",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "phone",
+     "id": "phone",
+     "tipo": "tel",
+     "obrigatorio": false,
+     "rotulo": "Teléfono",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "rdoPcd",
+     "id": "pcdS",
+     "tipo": "radio",
+     "obrigatorio": true,
+     "rotulo": "Sí",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "S"
+    },
+    {
+     "tag": "input",
+     "nome": "rdoPcd",
+     "id": "pcdN",
+     "tipo": "radio",
+     "obrigatorio": true,
+     "rotulo": "No",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "N"
+    },
+    {
+     "tag": "select",
+     "nome": "cmbPcd",
+     "id": "cmbPcd",
+     "tipo": "select",
+     "obrigatorio": false,
+     "rotulo": "¿Qué discapacidad?",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "",
+       "texto": "Seleccionar"
+      },
+      {
+       "valor": "1",
+       "texto": "Discapacidad auditiva"
+      },
+      {
+       "valor": "2",
+       "texto": "Discapacidad intelectual"
+      },
+      {
+       "valor": "3",
+       "texto": "Discapacidad visual"
+      },
+      {
+       "valor": "4",
+       "texto": "Discapacidad física"
+      },
+      {
+       "valor": "5",
+       "texto": "Trastorno global del desarrollo"
+      },
+      {
+       "valor": "6",
+       "texto": "Trastorno del espectro autista"
+      },
+      {
+       "valor": "7",
+       "texto": "Altas capacidades"
+      },
+      {
+       "valor": "8",
+       "texto": "Superdotado"
+      },
+      {
+       "valor": "99",
+       "texto": "Prefiero no declarar"
+      }
+     ]
+    },
+    {
+     "tag": "input",
+     "nome": "txtApoio",
+     "id": "txtApoio",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "¿Utiliza algún soporte para navegar por Internet o realizar cursos a distancia? ¿Qué apoyo?",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtAssunto",
+     "id": "txtAssunto",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Tema",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "textarea",
+     "nome": "txtMensagem",
+     "id": "txtMensagem",
+     "tipo": "textarea",
+     "obrigatorio": false,
+     "rotulo": "Mensage",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    }
+   ]
+  }
+ },
+ "material": {
+  "pt-br": {
+   "metodo": "post",
+   "acao": "repositorio/material.php",
+   "campos": [
+    {
+     "tag": "input",
+     "nome": "hdnEnviaMaterial",
+     "id": null,
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "novoMaterial"
+    },
+    {
+     "tag": "input",
+     "nome": "txtNome",
+     "id": "txtNome",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nome",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtMail",
+     "id": "txtMail",
+     "tipo": "mail",
+     "obrigatorio": true,
+     "rotulo": "E-mail",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "phone",
+     "id": "phone",
+     "tipo": "tel",
+     "obrigatorio": true,
+     "rotulo": "Telefone",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtNacio",
+     "id": "txtNacio",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nacionalidade",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "select",
+     "nome": null,
+     "id": "cmbNaoSelec",
+     "tipo": "select",
+     "obrigatorio": false,
+     "rotulo": "Escolher palavras-chaves",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "0",
+       "texto": "Selecione"
+      },
+      {
+       "valor": "1",
+       "texto": "ACESSIBILIDADE"
+      },
+      {
+       "valor": "2",
+       "texto": "ADMINISTRAÇÃO"
+      },
+      {
+       "valor": "3",
+       "texto": "ADOLESCENTE"
+      },
+      {
+       "valor": "5",
+       "texto": "AMPUTAÇÃO"
+      },
+      {
+       "valor": "6",
+       "texto": "ANAIS DE EVENTO"
+      },
+      {
+       "valor": "7",
+       "texto": "ANÁLISE ANTROPOLÓGICA"
+      },
+      {
+       "valor": "9",
+       "texto": "ANSIEDADE"
+      },
+      {
+       "valor": "10",
+       "texto": "ANTROPOMETRIA"
+      },
+      {
+       "valor": "11",
+       "texto": "APOSENTADORIA"
+      },
+      {
+       "valor": "12",
+       "texto": "APRENDIZAGEM MOTORA"
+      },
+      {
+       "valor": "13",
+       "texto": "APTIDÃO FÍSICA"
+      },
+      {
+       "valor": "25",
+       "texto": "ARBITRAGEM"
+      },
+      {
+       "valor": "14",
+       "texto": "ARREMESSO DE PESO"
+      },
+      {
+       "valor": "15",
+       "texto": "ARTES MARCIAIS"
+      },
+      {
+       "valor": "8",
+       "texto": "ASSEDIO"
+      },
+      {
+       "valor": "16",
+       "texto": "ATIVIDADE FÍSICA"
+      },
+      {
+       "valor": "17",
+       "texto": "ATIVIDADE FÍSICA ADAPTADA"
+      },
+      {
+       "valor": "18",
+       "texto": "ATIVIDADE MOTORA"
+      },
+      {
+       "valor": "19",
+       "texto": "ATIVISMO"
+      },
+      {
+       "valor": "20",
+       "texto": "ATLETA GUIA"
+      },
+      {
+       "valor": "21",
+       "texto": "ATLETAS"
+      },
+      {
+       "valor": "22",
+       "texto": "ATLETISMO"
+      },
+      {
+       "valor": "23",
+       "texto": "AUTISMO"
+      },
+      {
+       "valor": "24",
+       "texto": "AVALIAÇÃO"
+      },
+      {
+       "valor": "26",
+       "texto": "AVALIAÇÃO CARDIOVASCULAR"
+      },
+      {
+       "valor": "27",
+       "texto": "AVALIAÇÃO CLÍNICA"
+      },
+      {
+       "valor": "28",
+       "texto": "AVALIAÇÃO FÍSICA"
+      },
+      {
+       "valor": "29",
+       "texto": "AVALIAÇÃO FUNCIONAL"
+      },
+      {
+       "valor": "30",
+       "texto": "AVALIAÇÃO NUTRICIONAL"
+      },
+      {
+       "valor": "31",
+       "texto": "BADMINTON"
+      },
+      {
+       "valor": "4",
+       "texto": "BAIXA VISÃO"
+      },
+      {
+       "valor": "32",
+       "texto": "BALÉ"
+      },
+      {
+       "valor": "33",
+       "texto": "BASQUETE"
+      },
+      {
+       "valor": "34",
+       "texto": "BASQUETE EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "35",
+       "texto": "BEISEBOL"
+      },
+      {
+       "valor": "36",
+       "texto": "BIATLO"
+      },
+      {
+       "valor": "37",
+       "texto": "BIOMECÂNICA"
+      },
+      {
+       "valor": "38",
+       "texto": "BOBSLED"
+      },
+      {
+       "valor": "39",
+       "texto": "BOCHA"
+      },
+      {
+       "valor": "40",
+       "texto": "BOCHA EM GRAMADO"
+      },
+      {
+       "valor": "41",
+       "texto": "BOLSA ATLETA"
+      },
+      {
+       "valor": "42",
+       "texto": "BOXE"
+      },
+      {
+       "valor": "43",
+       "texto": "CADEIRA DE RODAS"
+      },
+      {
+       "valor": "44",
+       "texto": "CANOAGEM"
+      },
+      {
+       "valor": "45",
+       "texto": "CAPACIDADE AERÓBIA"
+      },
+      {
+       "valor": "46",
+       "texto": "CAPACITAÇÃO"
+      },
+      {
+       "valor": "47",
+       "texto": "CAPACITISMO"
+      },
+      {
+       "valor": "48",
+       "texto": "CAPOEIRA"
+      },
+      {
+       "valor": "50",
+       "texto": "CARREIRA"
+      },
+      {
+       "valor": "51",
+       "texto": "CEGO"
+      },
+      {
+       "valor": "52",
+       "texto": "CICLISMO"
+      },
+      {
+       "valor": "53",
+       "texto": "CINEMÁTICA"
+      },
+      {
+       "valor": "54",
+       "texto": "CINESIOLOGIA"
+      },
+      {
+       "valor": "55",
+       "texto": "CLASSIFICAÇÃO"
+      },
+      {
+       "valor": "56",
+       "texto": "CLASSIFICAÇÃO INTERNACIONAL DE FUNCIONALIDADE"
+      },
+      {
+       "valor": "57",
+       "texto": "COMITÊ PARALÍMPICO BRASILEIRO"
+      },
+      {
+       "valor": "58",
+       "texto": "COMITÊ PARALÍMPICO INTERNACIONAL"
+      },
+      {
+       "valor": "59",
+       "texto": "COMPOSIÇÃO CORPORAL"
+      },
+      {
+       "valor": "60",
+       "texto": "COMUNIDADE BRITÂNICA"
+      },
+      {
+       "valor": "61",
+       "texto": "CONTROLE MOTOR"
+      },
+      {
+       "valor": "62",
+       "texto": "CONTROLE POSTURAL"
+      },
+      {
+       "valor": "63",
+       "texto": "COORDENAÇÃO MOTORA"
+      },
+      {
+       "valor": "65",
+       "texto": "CORPO"
+      },
+      {
+       "valor": "66",
+       "texto": "CORRIDA"
+      },
+      {
+       "valor": "68",
+       "texto": "CORRIDA EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "69",
+       "texto": "COVID-19"
+      },
+      {
+       "valor": "49",
+       "texto": "CRESCIMENTO E DESENVOLVIMENTO HUMANO"
+      },
+      {
+       "valor": "70",
+       "texto": "CRIANÇA"
+      },
+      {
+       "valor": "71",
+       "texto": "CRÍQUETE"
+      },
+      {
+       "valor": "72",
+       "texto": "CROSS COUNTRY"
+      },
+      {
+       "valor": "73",
+       "texto": "CROSSFIT"
+      },
+      {
+       "valor": "74",
+       "texto": "CULTURA"
+      },
+      {
+       "valor": "75",
+       "texto": "CURLING"
+      },
+      {
+       "valor": "76",
+       "texto": "DANÇA"
+      },
+      {
+       "valor": "77",
+       "texto": "DANÇA EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "78",
+       "texto": "DANÇA ESPORTIVA"
+      },
+      {
+       "valor": "79",
+       "texto": "DARDO"
+      },
+      {
+       "valor": "80",
+       "texto": "DEFICIÊNCIA AUDITIVA"
+      },
+      {
+       "valor": "81",
+       "texto": "DEFICIÊNCIA FÍSICA"
+      },
+      {
+       "valor": "82",
+       "texto": "DEFICIÊNCIA INTELECTUAL"
+      },
+      {
+       "valor": "84",
+       "texto": "DEFICIÊNCIA VISUAL"
+      },
+      {
+       "valor": "85",
+       "texto": "DEFICIÊNCIAS MÚLTIPLAS"
+      },
+      {
+       "valor": "87",
+       "texto": "DESEMPENHO"
+      },
+      {
+       "valor": "88",
+       "texto": "DESENVOLVIMENTO MOTOR"
+      },
+      {
+       "valor": "89",
+       "texto": "DESIGN"
+      },
+      {
+       "valor": "90",
+       "texto": "DESPORTO ADAPTADO"
+      },
+      {
+       "valor": "91",
+       "texto": "DETERMINANTES SOCIAIS"
+      },
+      {
+       "valor": "92",
+       "texto": "DIA ESCOLAR PARALÍMPICO"
+      },
+      {
+       "valor": "94",
+       "texto": "DIVERSIDADE"
+      },
+      {
+       "valor": "95",
+       "texto": "DOENÇA"
+      },
+      {
+       "valor": "96",
+       "texto": "DOPING"
+      },
+      {
+       "valor": "98",
+       "texto": "EDUCAÇÃO FÍSICA"
+      },
+      {
+       "valor": "99",
+       "texto": "EDUCAÇÃO FÍSICA ADAPTADA"
+      },
+      {
+       "valor": "100",
+       "texto": "EDUCAÇÃO FÍSICA ESCOLAR"
+      },
+      {
+       "valor": "101",
+       "texto": "EDUCAÇÃO FÍSICA INCLUSIVA"
+      },
+      {
+       "valor": "102",
+       "texto": "EDUCAÇÃO PARALÍMPICA"
+      },
+      {
+       "valor": "103",
+       "texto": "ENSINO"
+      },
+      {
+       "valor": "104",
+       "texto": "EPIDEMIOLOGIA"
+      },
+      {
+       "valor": "105",
+       "texto": "EQUIDADE"
+      },
+      {
+       "valor": "106",
+       "texto": "EQUILÍBRIO"
+      },
+      {
+       "valor": "107",
+       "texto": "EQUIPAMENTOS"
+      },
+      {
+       "valor": "108",
+       "texto": "EQUITAÇÃO"
+      },
+      {
+       "valor": "109",
+       "texto": "EQUOTERAPIA"
+      },
+      {
+       "valor": "110",
+       "texto": "ERGOESPIROMETRIA"
+      },
+      {
+       "valor": "111",
+       "texto": "ERGONOMIA"
+      },
+      {
+       "valor": "112",
+       "texto": "ESCALADA"
+      },
+      {
+       "valor": "113",
+       "texto": "ESCOLA"
+      },
+      {
+       "valor": "114",
+       "texto": "ESGRIMA"
+      },
+      {
+       "valor": "115",
+       "texto": "ESGRIMA EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "116",
+       "texto": "ESPIROMETRIA"
+      },
+      {
+       "valor": "117",
+       "texto": "ESPORTE ADAPTADO"
+      },
+      {
+       "valor": "118",
+       "texto": "ESPORTE DE AVENTURA"
+      },
+      {
+       "valor": "120",
+       "texto": "ESPORTE PARALÍMPICO"
+      },
+      {
+       "valor": "122",
+       "texto": "ESQUI"
+      },
+      {
+       "valor": "123",
+       "texto": "ESQUI ALPINO"
+      },
+      {
+       "valor": "124",
+       "texto": "ESQUI CROSS COUNTRY"
+      },
+      {
+       "valor": "125",
+       "texto": "ESQUÍ DE FUNDO"
+      },
+      {
+       "valor": "126",
+       "texto": "ESTIGMA SOCIAL"
+      },
+      {
+       "valor": "127",
+       "texto": "ESTILO DE VIDA"
+      },
+      {
+       "valor": "128",
+       "texto": "ESTRATÉGIA DE ENSINO"
+      },
+      {
+       "valor": "129",
+       "texto": "ESTRATÉGIA DOCENTE"
+      },
+      {
+       "valor": "130",
+       "texto": "ESTRATÉGIAS DE ENSINO"
+      },
+      {
+       "valor": "131",
+       "texto": "ESTRESSE"
+      },
+      {
+       "valor": "132",
+       "texto": "ETNICIDADE"
+      },
+      {
+       "valor": "64",
+       "texto": "EVENTO ESPORTIVO"
+      },
+      {
+       "valor": "133",
+       "texto": "EXPERIÊNCIAS"
+      },
+      {
+       "valor": "134",
+       "texto": "FESTIVAL PARALÍMPICO"
+      },
+      {
+       "valor": "135",
+       "texto": "FISIOLOGIA"
+      },
+      {
+       "valor": "136",
+       "texto": "FISIOTERAPIA"
+      },
+      {
+       "valor": "86",
+       "texto": "FLEXIBILIDADE"
+      },
+      {
+       "valor": "121",
+       "texto": "FONAUDIOLOGIA"
+      },
+      {
+       "valor": "137",
+       "texto": "FOOTGOLF"
+      },
+      {
+       "valor": "93",
+       "texto": "FORÇA"
+      },
+      {
+       "valor": "138",
+       "texto": "FORMAÇÃO DE PROFESSORES"
+      },
+      {
+       "valor": "139",
+       "texto": "FORMAÇÃO PROFISSIONAL"
+      },
+      {
+       "valor": "140",
+       "texto": "FUSEN"
+      },
+      {
+       "valor": "141",
+       "texto": "FUTEBOL"
+      },
+      {
+       "valor": "142",
+       "texto": "FUTEBOL DE AMPUTADOS"
+      },
+      {
+       "valor": "143",
+       "texto": "FUTEBOL DE CEGOS"
+      },
+      {
+       "valor": "144",
+       "texto": "FUTEBOL PC"
+      },
+      {
+       "valor": "145",
+       "texto": "FUTSAL"
+      },
+      {
+       "valor": "146",
+       "texto": "GESTÃO"
+      },
+      {
+       "valor": "147",
+       "texto": "GINÁSTICA"
+      },
+      {
+       "valor": "148",
+       "texto": "GOALBALL"
+      },
+      {
+       "valor": "149",
+       "texto": "GOLFE"
+      },
+      {
+       "valor": "150",
+       "texto": "GOVERNANÇA"
+      },
+      {
+       "valor": "152",
+       "texto": "HABILIDADE"
+      },
+      {
+       "valor": "151",
+       "texto": "HABILIDADE MOTORA"
+      },
+      {
+       "valor": "153",
+       "texto": "HALTEROFILISMO"
+      },
+      {
+       "valor": "154",
+       "texto": "HANDBIKE"
+      },
+      {
+       "valor": "155",
+       "texto": "HANDEBOL"
+      },
+      {
+       "valor": "156",
+       "texto": "HANDEBOL EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "157",
+       "texto": "HIPISMO"
+      },
+      {
+       "valor": "158",
+       "texto": "HISTÓRIA"
+      },
+      {
+       "valor": "159",
+       "texto": "HISTÓRIA DE VIDA"
+      },
+      {
+       "valor": "160",
+       "texto": "HÓQUEI NO GELO"
+      },
+      {
+       "valor": "161",
+       "texto": "HÓQUEI NO PISO"
+      },
+      {
+       "valor": "162",
+       "texto": "IDENTIDADE"
+      },
+      {
+       "valor": "97",
+       "texto": "IDOSO"
+      },
+      {
+       "valor": "163",
+       "texto": "IMAGEM CORPORAL"
+      },
+      {
+       "valor": "164",
+       "texto": "IMPACTO SOCIAL"
+      },
+      {
+       "valor": "166",
+       "texto": "INCLUSÃO"
+      },
+      {
+       "valor": "167",
+       "texto": "INCLUSÃO SOCIAL"
+      },
+      {
+       "valor": "168",
+       "texto": "INICIAÇÃO ESPORTIVA"
+      },
+      {
+       "valor": "170",
+       "texto": "INTEGRAÇÃO"
+      },
+      {
+       "valor": "171",
+       "texto": "INVICTUS GAMES"
+      },
+      {
+       "valor": "172",
+       "texto": "ISOCINÉTICA"
+      },
+      {
+       "valor": "173",
+       "texto": "JIU-JITSU"
+      },
+      {
+       "valor": "174",
+       "texto": "JOGOS"
+      },
+      {
+       "valor": "175",
+       "texto": "JOGOS ADAPTADOS"
+      },
+      {
+       "valor": "176",
+       "texto": "JOGOS DIGITAIS"
+      },
+      {
+       "valor": "177",
+       "texto": "JOGOS ELETRÔNICOS"
+      },
+      {
+       "valor": "178",
+       "texto": "JOGOS INVICTUS"
+      },
+      {
+       "valor": "184",
+       "texto": "JOGOS PAN-AMERICANOS DE SURDOS"
+      },
+      {
+       "valor": "179",
+       "texto": "JOGOS PARALÍMPICOS"
+      },
+      {
+       "valor": "180",
+       "texto": "JOGOS PARALÍMPICOS DE INVERNO"
+      },
+      {
+       "valor": "181",
+       "texto": "JOGOS PARALÍMPICOS ESCOLARES"
+      },
+      {
+       "valor": "183",
+       "texto": "JOGOS PARAPAN-AMERICANOS"
+      },
+      {
+       "valor": "185",
+       "texto": "JOGOS UNIVERSITÁRIOS"
+      },
+      {
+       "valor": "169",
+       "texto": "JOVEM"
+      },
+      {
+       "valor": "186",
+       "texto": "JUDÔ"
+      },
+      {
+       "valor": "187",
+       "texto": "KARATÊ"
+      },
+      {
+       "valor": "188",
+       "texto": "KART"
+      },
+      {
+       "valor": "189",
+       "texto": "KUNG FU"
+      },
+      {
+       "valor": "190",
+       "texto": "LAWN BOWLS"
+      },
+      {
+       "valor": "191",
+       "texto": "LAZER"
+      },
+      {
+       "valor": "192",
+       "texto": "LEGADO"
+      },
+      {
+       "valor": "194",
+       "texto": "LESÃO"
+      },
+      {
+       "valor": "193",
+       "texto": "LESÃO MEDULAR"
+      },
+      {
+       "valor": "195",
+       "texto": "LEVANTAMENTO DE PESO"
+      },
+      {
+       "valor": "196",
+       "texto": "LIBRAS"
+      },
+      {
+       "valor": "197",
+       "texto": "LUTA"
+      },
+      {
+       "valor": "198",
+       "texto": "MANUAL"
+      },
+      {
+       "valor": "199",
+       "texto": "MARATONA"
+      },
+      {
+       "valor": "200",
+       "texto": "MARKETING"
+      },
+      {
+       "valor": "201",
+       "texto": "MEDICINA"
+      },
+      {
+       "valor": "202",
+       "texto": "MEGAEVENTOS"
+      },
+      {
+       "valor": "203",
+       "texto": "MEMÓRIAS"
+      },
+      {
+       "valor": "204",
+       "texto": "MÍDIA"
+      },
+      {
+       "valor": "249",
+       "texto": "MODELO DE DESENVOLVIMENTO PARADESPORTIVO"
+      },
+      {
+       "valor": "205",
+       "texto": "MOTIVAÇÃO"
+      },
+      {
+       "valor": "206",
+       "texto": "MOVIMENTO PARALÍMPICO"
+      },
+      {
+       "valor": "207",
+       "texto": "MULHERES"
+      },
+      {
+       "valor": "208",
+       "texto": "NATAÇÃO"
+      },
+      {
+       "valor": "209",
+       "texto": "NETBALL"
+      },
+      {
+       "valor": "210",
+       "texto": "NUTRIÇÃO"
+      },
+      {
+       "valor": "211",
+       "texto": "OLIMPÍADAS ESPECIAIS"
+      },
+      {
+       "valor": "212",
+       "texto": "ORGANIZAÇÃO"
+      },
+      {
+       "valor": "213",
+       "texto": "PARA BADMINTON"
+      },
+      {
+       "valor": "214",
+       "texto": "PARA BIATLO"
+      },
+      {
+       "valor": "215",
+       "texto": "PARA CANOAGEM"
+      },
+      {
+       "valor": "216",
+       "texto": "PARA ESCALADA"
+      },
+      {
+       "valor": "217",
+       "texto": "PARA ESCALADA"
+      },
+      {
+       "valor": "218",
+       "texto": "PARA REMO"
+      },
+      {
+       "valor": "219",
+       "texto": "PARA SNOWBOARD"
+      },
+      {
+       "valor": "220",
+       "texto": "PARA THIATHLON"
+      },
+      {
+       "valor": "221",
+       "texto": "PARA TIRO COM ARCO"
+      },
+      {
+       "valor": "222",
+       "texto": "PARA TIRO ESPORTIVO"
+      },
+      {
+       "valor": "223",
+       "texto": "PARA TRIATLO"
+      },
+      {
+       "valor": "226",
+       "texto": "PARACICLISMO"
+      },
+      {
+       "valor": "227",
+       "texto": "PARADESPORTO"
+      },
+      {
+       "valor": "228",
+       "texto": "PARADESPORTO MILITAR"
+      },
+      {
+       "valor": "229",
+       "texto": "PARAESCALADA"
+      },
+      {
+       "valor": "230",
+       "texto": "PARALIMPÍADAS ESCOLARES"
+      },
+      {
+       "valor": "231",
+       "texto": "PARALISIA CEREBRAL"
+      },
+      {
+       "valor": "232",
+       "texto": "PATINAÇÃO"
+      },
+      {
+       "valor": "233",
+       "texto": "PEDAGOGIA DO PARADESPORTO"
+      },
+      {
+       "valor": "234",
+       "texto": "PERTENCIMENTO"
+      },
+      {
+       "valor": "67",
+       "texto": "PETRA"
+      },
+      {
+       "valor": "235",
+       "texto": "POLÍTICAS PÚBLICAS"
+      },
+      {
+       "valor": "236",
+       "texto": "POLYBAT"
+      },
+      {
+       "valor": "237",
+       "texto": "POTÊNCIA AERÓBIA"
+      },
+      {
+       "valor": "238",
+       "texto": "POWERLIFTING"
+      },
+      {
+       "valor": "239",
+       "texto": "POWERSOCCER"
+      },
+      {
+       "valor": "240",
+       "texto": "PREVENÇÃO"
+      },
+      {
+       "valor": "241",
+       "texto": "PRODUÇÃO CIENTÍFICA"
+      },
+      {
+       "valor": "242",
+       "texto": "PROFESSORES"
+      },
+      {
+       "valor": "243",
+       "texto": "PROFISSIONALISMO"
+      },
+      {
+       "valor": "244",
+       "texto": "PROJETOS"
+      },
+      {
+       "valor": "245",
+       "texto": "PROJETOS SOCIAIS"
+      },
+      {
+       "valor": "246",
+       "texto": "PRÓTESE"
+      },
+      {
+       "valor": "247",
+       "texto": "PSICOLOGIA"
+      },
+      {
+       "valor": "248",
+       "texto": "PUBLICIDADE"
+      },
+      {
+       "valor": "250",
+       "texto": "QUALIDADE DE VIDA"
+      },
+      {
+       "valor": "251",
+       "texto": "QUALIFICAÇÃO PROFISSIONAL"
+      },
+      {
+       "valor": "252",
+       "texto": "REABILITAÇÃO"
+      },
+      {
+       "valor": "253",
+       "texto": "RECREAÇÃO"
+      },
+      {
+       "valor": "254",
+       "texto": "RECURSOS"
+      },
+      {
+       "valor": "255",
+       "texto": "REMO"
+      },
+      {
+       "valor": "256",
+       "texto": "RENDIMENTO"
+      },
+      {
+       "valor": "257",
+       "texto": "RISCOS"
+      },
+      {
+       "valor": "258",
+       "texto": "ROUPAS"
+      },
+      {
+       "valor": "259",
+       "texto": "RUGBY"
+      },
+      {
+       "valor": "260",
+       "texto": "RUGBY EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "261",
+       "texto": "RUGBY QUAD"
+      },
+      {
+       "valor": "262",
+       "texto": "SAÚDE"
+      },
+      {
+       "valor": "263",
+       "texto": "SAÚDE BUCAL"
+      },
+      {
+       "valor": "264",
+       "texto": "SAÚDE MENTAL"
+      },
+      {
+       "valor": "265",
+       "texto": "SHOWDOWN"
+      },
+      {
+       "valor": "266",
+       "texto": "SÍNDROME DE DOWN"
+      },
+      {
+       "valor": "267",
+       "texto": "SÍNDROME DE TAR"
+      },
+      {
+       "valor": "268",
+       "texto": "SISTEMA CARDIOVASCULAR"
+      },
+      {
+       "valor": "269",
+       "texto": "SKATE"
+      },
+      {
+       "valor": "271",
+       "texto": "SKATEBOARD"
+      },
+      {
+       "valor": "272",
+       "texto": "SKELETON"
+      },
+      {
+       "valor": "273",
+       "texto": "SKI CROSS COUNTRY"
+      },
+      {
+       "valor": "274",
+       "texto": "SLALOM"
+      },
+      {
+       "valor": "275",
+       "texto": "SNOWBOARD"
+      },
+      {
+       "valor": "276",
+       "texto": "SOCIALIZAÇÃO"
+      },
+      {
+       "valor": "277",
+       "texto": "SOFTBOL"
+      },
+      {
+       "valor": "278",
+       "texto": "SONO"
+      },
+      {
+       "valor": "280",
+       "texto": "SUPLEMENTAÇÃO ALIMENTAR"
+      },
+      {
+       "valor": "281",
+       "texto": "SURDO"
+      },
+      {
+       "valor": "282",
+       "texto": "SURDOLIMPÍADAS"
+      },
+      {
+       "valor": "284",
+       "texto": "SURFE"
+      },
+      {
+       "valor": "285",
+       "texto": "TAEKWONDO"
+      },
+      {
+       "valor": "286",
+       "texto": "TALENTO"
+      },
+      {
+       "valor": "287",
+       "texto": "TECNOLOGIA"
+      },
+      {
+       "valor": "288",
+       "texto": "TECNOLOGIA ASSISTIVA"
+      },
+      {
+       "valor": "289",
+       "texto": "TÊNIS"
+      },
+      {
+       "valor": "290",
+       "texto": "TÊNIS DE MESA"
+      },
+      {
+       "valor": "291",
+       "texto": "TÊNIS EM CADEIRA DE RODAS"
+      },
+      {
+       "valor": "292",
+       "texto": "TERAPIA"
+      },
+      {
+       "valor": "293",
+       "texto": "TERAPIA OCUPACIONAL"
+      },
+      {
+       "valor": "294",
+       "texto": "TIRO COM ARCO"
+      },
+      {
+       "valor": "295",
+       "texto": "TIRO ESPORTIVO"
+      },
+      {
+       "valor": "296",
+       "texto": "TORBALL"
+      },
+      {
+       "valor": "297",
+       "texto": "TRAJETÓRIA"
+      },
+      {
+       "valor": "312",
+       "texto": "TRANSTORNO DO ESPECTRO AUTISTA"
+      },
+      {
+       "valor": "311",
+       "texto": "TRANSTORNO GLOBAL DO DESENVOLVIMENTO"
+      },
+      {
+       "valor": "298",
+       "texto": "TREINADOR"
+      },
+      {
+       "valor": "299",
+       "texto": "TREINAMENTO"
+      },
+      {
+       "valor": "300",
+       "texto": "TRIATLO"
+      },
+      {
+       "valor": "301",
+       "texto": "TRICICLISMO"
+      },
+      {
+       "valor": "302",
+       "texto": "TUTORES"
+      },
+      {
+       "valor": "303",
+       "texto": "VALORES PARALÍMPICOS"
+      },
+      {
+       "valor": "304",
+       "texto": "VELA"
+      },
+      {
+       "valor": "313",
+       "texto": "VELOCIDADE"
+      },
+      {
+       "valor": "305",
+       "texto": "VÍDEO GAMES"
+      },
+      {
+       "valor": "306",
+       "texto": "VÔLEI DE PRAIA"
+      },
+      {
+       "valor": "307",
+       "texto": "VÔLEI SENTADO"
+      },
+      {
+       "valor": "308",
+       "texto": "VOLEIBOL"
+      },
+      {
+       "valor": "309",
+       "texto": "VOLUNTÁRIOS"
+      },
+      {
+       "valor": "310",
+       "texto": "XADREZ"
+      }
+     ]
+    },
+    {
+     "tag": "select",
+     "nome": "cmbTipoTrabalho",
+     "id": "cmbTipoTrabalho",
+     "tipo": "select",
+     "obrigatorio": true,
+     "rotulo": "Tipo de Trabalho",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "",
+       "texto": "Selecione"
+      },
+      {
+       "valor": "1",
+       "texto": "Artigo"
+      },
+      {
+       "valor": "2",
+       "texto": "Resumo"
+      },
+      {
+       "valor": "3",
+       "texto": "Resumo expandido"
+      },
+      {
+       "valor": "4",
+       "texto": "Livro"
+      },
+      {
+       "valor": "5",
+       "texto": "Capítulo de Livro"
+      },
+      {
+       "valor": "6",
+       "texto": "Manual"
+      },
+      {
+       "valor": "7",
+       "texto": "Anais"
+      },
+      {
+       "valor": "8",
+       "texto": "Tese"
+      },
+      {
+       "valor": "9",
+       "texto": "Dissertação"
+      },
+      {
+       "valor": "10",
+       "texto": "Monografia"
+      },
+      {
+       "valor": "11",
+       "texto": "Relatório"
+      },
+      {
+       "valor": "12",
+       "texto": "Diretrizes"
+      },
+      {
+       "valor": "13",
+       "texto": "Documentos"
+      },
+      {
+       "valor": "14",
+       "texto": "Revista"
+      },
+      {
+       "valor": "15",
+       "texto": "Livreto"
+      }
+     ]
+    },
+    {
+     "tag": "input",
+     "nome": "autor",
+     "id": "autor",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Autor(es)",
+     "placeholder": "Alves, C.; Prado, D.T.",
+     "maxlength": "50",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "titulo",
+     "id": "titulo",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Título da Obra",
+     "placeholder": "",
+     "maxlength": "500",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "publicadoPor",
+     "id": "publicadoPor",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Publicado Por",
+     "placeholder": "",
+     "maxlength": "100",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "isbn",
+     "id": "isbn",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "ISBN",
+     "placeholder": "",
+     "maxlength": "20",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "cidade",
+     "id": "cidade",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Cidade ou País",
+     "placeholder": "",
+     "maxlength": "100",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "ano",
+     "id": "ano",
+     "tipo": "number",
+     "obrigatorio": false,
+     "rotulo": "Ano de Publicação",
+     "placeholder": "",
+     "maxlength": "4",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "pag",
+     "id": "pag",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Páginas",
+     "placeholder": "145-223",
+     "maxlength": "15",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "volume",
+     "id": "volume",
+     "tipo": "number",
+     "obrigatorio": false,
+     "rotulo": "Volume",
+     "placeholder": "",
+     "maxlength": "5",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "url",
+     "id": "url",
+     "tipo": "url",
+     "obrigatorio": true,
+     "rotulo": "URL",
+     "placeholder": "",
+     "maxlength": "2000",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "trabalhoPDF",
+     "id": "trabalhoPDF",
+     "tipo": "file",
+     "obrigatorio": false,
+     "rotulo": "Arquivo do Trabalho em PDF",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "hdnNameTrabalho",
+     "id": "hdnNameTrabalho",
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    }
+   ]
+  },
+  "en": {
+   "metodo": "post",
+   "acao": "repositorio/material.php",
+   "campos": [
+    {
+     "tag": "input",
+     "nome": "hdnEnviaMaterial",
+     "id": null,
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "novoMaterial"
+    },
+    {
+     "tag": "input",
+     "nome": "txtNome",
+     "id": "txtNome",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Name",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtMail",
+     "id": "txtMail",
+     "tipo": "mail",
+     "obrigatorio": true,
+     "rotulo": "Email",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "phone",
+     "id": "phone",
+     "tipo": "tel",
+     "obrigatorio": true,
+     "rotulo": "Phone",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtNacio",
+     "id": "txtNacio",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nationality",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "select",
+     "nome": null,
+     "id": "cmbNaoSelec",
+     "tipo": "select",
+     "obrigatorio": false,
+     "rotulo": "Choose keywords",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "0",
+       "texto": "Select"
+      },
+      {
+       "valor": "47",
+       "texto": "ABLEISM"
+      },
+      {
+       "valor": "1",
+       "texto": "ACCESSIBILITY"
+      },
+      {
+       "valor": "19",
+       "texto": "ACTIVISM"
+      },
+      {
+       "valor": "175",
+       "texto": "ADAPTED GAMES"
+      },
+      {
+       "valor": "17",
+       "texto": "ADAPTED PHYSICAL ACTIVITY"
+      },
+      {
+       "valor": "99",
+       "texto": "ADAPTED PHYSICAL EDUCATION"
+      },
+      {
+       "valor": "117",
+       "texto": "ADAPTED SPORT"
+      },
+      {
+       "valor": "90",
+       "texto": "ADAPTED SPORT"
+      },
+      {
+       "valor": "2",
+       "texto": "ADMINISTRATION"
+      },
+      {
+       "valor": "3",
+       "texto": "ADOLESCENT"
+      },
+      {
+       "valor": "118",
+       "texto": "ADVENTURE SPORT"
+      },
+      {
+       "valor": "248",
+       "texto": "ADVERTISING"
+      },
+      {
+       "valor": "45",
+       "texto": "AEROBIC CAPACITY"
+      },
+      {
+       "valor": "237",
+       "texto": "AEROBIC POWER"
+      },
+      {
+       "valor": "123",
+       "texto": "ALPINE SKIING"
+      },
+      {
+       "valor": "5",
+       "texto": "AMPUTATION"
+      },
+      {
+       "valor": "142",
+       "texto": "AMPUTEE FOOTBALL"
+      },
+      {
+       "valor": "7",
+       "texto": "ANTHROPOLOGICAL ANALYSIS"
+      },
+      {
+       "valor": "10",
+       "texto": "ANTHROPOMETRY"
+      },
+      {
+       "valor": "9",
+       "texto": "ANXIETY"
+      },
+      {
+       "valor": "25",
+       "texto": "ARBITRATION"
+      },
+      {
+       "valor": "294",
+       "texto": "ARCHERY"
+      },
+      {
+       "valor": "288",
+       "texto": "ASSISTIVE TECHNOLOGY"
+      },
+      {
+       "valor": "41",
+       "texto": "ATHLETE SCHOLARSHIP"
+      },
+      {
+       "valor": "21",
+       "texto": "ATHLETES"
+      },
+      {
+       "valor": "22",
+       "texto": "ATHLETICS"
+      },
+      {
+       "valor": "23",
+       "texto": "AUTISM"
+      },
+      {
+       "valor": "312",
+       "texto": "AUTISM SPECTRUM DISORDER"
+      },
+      {
+       "valor": "31",
+       "texto": "BADMINTON"
+      },
+      {
+       "valor": "106",
+       "texto": "BALANCE"
+      },
+      {
+       "valor": "32",
+       "texto": "BALLET"
+      },
+      {
+       "valor": "35",
+       "texto": "BASEBALL"
+      },
+      {
+       "valor": "33",
+       "texto": "BASKETBALL"
+      },
+      {
+       "valor": "306",
+       "texto": "BEACH VOLLEYBALL"
+      },
+      {
+       "valor": "234",
+       "texto": "BELONGING"
+      },
+      {
+       "valor": "36",
+       "texto": "BIATHLON"
+      },
+      {
+       "valor": "37",
+       "texto": "BIOMECHANICS"
+      },
+      {
+       "valor": "51",
+       "texto": "BLIND"
+      },
+      {
+       "valor": "143",
+       "texto": "BLIND FOOTBALL"
+      },
+      {
+       "valor": "38",
+       "texto": "BOBSLED"
+      },
+      {
+       "valor": "39",
+       "texto": "BOCCIA"
+      },
+      {
+       "valor": "65",
+       "texto": "BODY"
+      },
+      {
+       "valor": "59",
+       "texto": "BODY COMPOSITION"
+      },
+      {
+       "valor": "163",
+       "texto": "BODY IMAGE"
+      },
+      {
+       "valor": "42",
+       "texto": "BOXING"
+      },
+      {
+       "valor": "57",
+       "texto": "BRAZILIAN PARALYMPIC COMMITTEE"
+      },
+      {
+       "valor": "196",
+       "texto": "BRAZILIAN SIGN LANGUAGE"
+      },
+      {
+       "valor": "60",
+       "texto": "BRITISH COMMONWEALTH"
+      },
+      {
+       "valor": "44",
+       "texto": "CANOEING"
+      },
+      {
+       "valor": "48",
+       "texto": "CAPOEIRA"
+      },
+      {
+       "valor": "26",
+       "texto": "CARDIOVASCULAR EVALUATION"
+      },
+      {
+       "valor": "268",
+       "texto": "CARDIOVASCULAR SYSTEM"
+      },
+      {
+       "valor": "50",
+       "texto": "CAREER"
+      },
+      {
+       "valor": "231",
+       "texto": "CEREBRAL PALSY"
+      },
+      {
+       "valor": "310",
+       "texto": "CHESS"
+      },
+      {
+       "valor": "70",
+       "texto": "CHILD"
+      },
+      {
+       "valor": "55",
+       "texto": "CLASSIFICATION"
+      },
+      {
+       "valor": "112",
+       "texto": "CLIMBING"
+      },
+      {
+       "valor": "27",
+       "texto": "CLINICAL EVALUATION"
+      },
+      {
+       "valor": "258",
+       "texto": "CLOTHES"
+      },
+      {
+       "valor": "298",
+       "texto": "COACHE"
+      },
+      {
+       "valor": "185",
+       "texto": "COLLEGE GAMES"
+      },
+      {
+       "valor": "6",
+       "texto": "CONGRESS PROCEEDINGS"
+      },
+      {
+       "valor": "69",
+       "texto": "COVID-19"
+      },
+      {
+       "valor": "144",
+       "texto": "CP FOOTBALL"
+      },
+      {
+       "valor": "71",
+       "texto": "CRICKET"
+      },
+      {
+       "valor": "72",
+       "texto": "CROSS COUNTRY"
+      },
+      {
+       "valor": "124",
+       "texto": "CROSS COUNTRY SKIING"
+      },
+      {
+       "valor": "73",
+       "texto": "CROSSFIT"
+      },
+      {
+       "valor": "74",
+       "texto": "CULTURE"
+      },
+      {
+       "valor": "75",
+       "texto": "CURLING"
+      },
+      {
+       "valor": "52",
+       "texto": "CYCLING"
+      },
+      {
+       "valor": "76",
+       "texto": "DANCE"
+      },
+      {
+       "valor": "281",
+       "texto": "DEAF"
+      },
+      {
+       "valor": "184",
+       "texto": "DEAF PAN AMERICAN GAMES"
+      },
+      {
+       "valor": "282",
+       "texto": "DEAFLYMPICS"
+      },
+      {
+       "valor": "89",
+       "texto": "DESIGN"
+      },
+      {
+       "valor": "280",
+       "texto": "DIETARY SUPPLEMENT"
+      },
+      {
+       "valor": "176",
+       "texto": "DIGITAL GAMES"
+      },
+      {
+       "valor": "94",
+       "texto": "DIVERSITY"
+      },
+      {
+       "valor": "96",
+       "texto": "DOPING"
+      },
+      {
+       "valor": "266",
+       "texto": "DOWN SYNDROME"
+      },
+      {
+       "valor": "97",
+       "texto": "ELDERLY"
+      },
+      {
+       "valor": "177",
+       "texto": "ELECTRONIC GAMES"
+      },
+      {
+       "valor": "104",
+       "texto": "EPIDEMIOLOGY"
+      },
+      {
+       "valor": "109",
+       "texto": "EQUINE THERAPY"
+      },
+      {
+       "valor": "107",
+       "texto": "EQUIPMENT"
+      },
+      {
+       "valor": "105",
+       "texto": "EQUITY"
+      },
+      {
+       "valor": "111",
+       "texto": "ERGONOMICS"
+      },
+      {
+       "valor": "110",
+       "texto": "ERGOSPIROMETRY"
+      },
+      {
+       "valor": "132",
+       "texto": "ETHNICITY"
+      },
+      {
+       "valor": "24",
+       "texto": "EVALUATION"
+      },
+      {
+       "valor": "133",
+       "texto": "EXPERIENCES"
+      },
+      {
+       "valor": "114",
+       "texto": "FENCING"
+      },
+      {
+       "valor": "86",
+       "texto": "FLEXIBILITY"
+      },
+      {
+       "valor": "161",
+       "texto": "FLOOR HOCKEY"
+      },
+      {
+       "valor": "137",
+       "texto": "FOOTGOLF"
+      },
+      {
+       "valor": "67",
+       "texto": "FRAME RUNNING"
+      },
+      {
+       "valor": "29",
+       "texto": "FUNCTIONAL EVALUATION"
+      },
+      {
+       "valor": "140",
+       "texto": "FUSEN"
+      },
+      {
+       "valor": "145",
+       "texto": "FUTSAL"
+      },
+      {
+       "valor": "174",
+       "texto": "GAMES"
+      },
+      {
+       "valor": "311",
+       "texto": "GLOBAL DEVELOPMENTAL DISORDER"
+      },
+      {
+       "valor": "148",
+       "texto": "GOALBALL"
+      },
+      {
+       "valor": "149",
+       "texto": "GOLF"
+      },
+      {
+       "valor": "150",
+       "texto": "GOVERNANCE"
+      },
+      {
+       "valor": "20",
+       "texto": "GUIDE ATHLETE"
+      },
+      {
+       "valor": "147",
+       "texto": "GYMNASTIC"
+      },
+      {
+       "valor": "155",
+       "texto": "HANDBALL"
+      },
+      {
+       "valor": "154",
+       "texto": "HANDBIKE"
+      },
+      {
+       "valor": "8",
+       "texto": "HARASSMENT"
+      },
+      {
+       "valor": "262",
+       "texto": "HEALTH"
+      },
+      {
+       "valor": "80",
+       "texto": "HEARING IMPAIRMENT"
+      },
+      {
+       "valor": "158",
+       "texto": "HISTORY"
+      },
+      {
+       "valor": "108",
+       "texto": "HORSE RIDING"
+      },
+      {
+       "valor": "49",
+       "texto": "HUMAN GROWTH AND DEVELOPMENT"
+      },
+      {
+       "valor": "160",
+       "texto": "ICE HOCKEY"
+      },
+      {
+       "valor": "162",
+       "texto": "IDENTITY"
+      },
+      {
+       "valor": "95",
+       "texto": "ILLNESS"
+      },
+      {
+       "valor": "166",
+       "texto": "INCLUSION"
+      },
+      {
+       "valor": "101",
+       "texto": "INCLUSIVE PHYSICAL EDUCATION"
+      },
+      {
+       "valor": "194",
+       "texto": "INJURY"
+      },
+      {
+       "valor": "170",
+       "texto": "INTEGRATION"
+      },
+      {
+       "valor": "82",
+       "texto": "INTELLECTUAL DISABILITY"
+      },
+      {
+       "valor": "56",
+       "texto": "INTERNATIONAL CLASSIFICATION OF FUNCTIONALITY"
+      },
+      {
+       "valor": "58",
+       "texto": "INTERNATIONAL PARALYMPIC COMMITTEE"
+      },
+      {
+       "valor": "171",
+       "texto": "INVICTUS GAMES"
+      },
+      {
+       "valor": "178",
+       "texto": "INVICTUS GAMES"
+      },
+      {
+       "valor": "172",
+       "texto": "ISOKINETICS"
+      },
+      {
+       "valor": "79",
+       "texto": "JAVELIN"
+      },
+      {
+       "valor": "173",
+       "texto": "JIU-JITSU"
+      },
+      {
+       "valor": "186",
+       "texto": "JUDO"
+      },
+      {
+       "valor": "187",
+       "texto": "KARATE"
+      },
+      {
+       "valor": "188",
+       "texto": "KART"
+      },
+      {
+       "valor": "53",
+       "texto": "KINEMATIC"
+      },
+      {
+       "valor": "54",
+       "texto": "KINESIOLOGY"
+      },
+      {
+       "valor": "189",
+       "texto": "KUNG FU"
+      },
+      {
+       "valor": "40",
+       "texto": "LAWN BOWLS"
+      },
+      {
+       "valor": "190",
+       "texto": "LAWN BOWLS"
+      },
+      {
+       "valor": "192",
+       "texto": "LEGACY"
+      },
+      {
+       "valor": "191",
+       "texto": "LEISURE"
+      },
+      {
+       "valor": "127",
+       "texto": "LIFESTYLE"
+      },
+      {
+       "valor": "159",
+       "texto": "LIFE´S HISTORY"
+      },
+      {
+       "valor": "4",
+       "texto": "LOW VISION"
+      },
+      {
+       "valor": "146",
+       "texto": "MANAGEMENT"
+      },
+      {
+       "valor": "198",
+       "texto": "MANUAL"
+      },
+      {
+       "valor": "199",
+       "texto": "MARATHON"
+      },
+      {
+       "valor": "200",
+       "texto": "MARKETING"
+      },
+      {
+       "valor": "15",
+       "texto": "MARTIAL ARTS"
+      },
+      {
+       "valor": "204",
+       "texto": "MEDIA"
+      },
+      {
+       "valor": "201",
+       "texto": "MEDICINE"
+      },
+      {
+       "valor": "202",
+       "texto": "MEGA EVENTS"
+      },
+      {
+       "valor": "203",
+       "texto": "MEMORIES"
+      },
+      {
+       "valor": "264",
+       "texto": "MENTAL HEALTH"
+      },
+      {
+       "valor": "228",
+       "texto": "MILITARY PARASPORT"
+      },
+      {
+       "valor": "205",
+       "texto": "MOTIVATION"
+      },
+      {
+       "valor": "18",
+       "texto": "MOTOR ACTIVITY"
+      },
+      {
+       "valor": "61",
+       "texto": "MOTOR CONTROL"
+      },
+      {
+       "valor": "63",
+       "texto": "MOTOR COORDINATION"
+      },
+      {
+       "valor": "88",
+       "texto": "MOTOR DEVELOPMENT"
+      },
+      {
+       "valor": "12",
+       "texto": "MOTOR LEARNING"
+      },
+      {
+       "valor": "151",
+       "texto": "MOTOR SKILL"
+      },
+      {
+       "valor": "85",
+       "texto": "MULTIPLE DISABILITIES"
+      },
+      {
+       "valor": "209",
+       "texto": "NETBALL"
+      },
+      {
+       "valor": "210",
+       "texto": "NUTRITION"
+      },
+      {
+       "valor": "30",
+       "texto": "NUTRITIONAL EVALUATION"
+      },
+      {
+       "valor": "293",
+       "texto": "OCCUPATIONAL THERAPY"
+      },
+      {
+       "valor": "263",
+       "texto": "ORAL HEALTH"
+      },
+      {
+       "valor": "212",
+       "texto": "ORGANIZATION"
+      },
+      {
+       "valor": "221",
+       "texto": "PARA ARCHERY"
+      },
+      {
+       "valor": "213",
+       "texto": "PARA BADMINTON"
+      },
+      {
+       "valor": "214",
+       "texto": "PARA BIATHLON"
+      },
+      {
+       "valor": "215",
+       "texto": "PARA CANOTAJE"
+      },
+      {
+       "valor": "229",
+       "texto": "PARA CLIMBING"
+      },
+      {
+       "valor": "216",
+       "texto": "PARA CLIMBING"
+      },
+      {
+       "valor": "226",
+       "texto": "PARA CYCLING"
+      },
+      {
+       "valor": "157",
+       "texto": "PARA EQUESTRIAN"
+      },
+      {
+       "valor": "218",
+       "texto": "PARA ROWING"
+      },
+      {
+       "valor": "222",
+       "texto": "PARA SHOOTING"
+      },
+      {
+       "valor": "219",
+       "texto": "PARA SNOWBOARD"
+      },
+      {
+       "valor": "233",
+       "texto": "PARA SPORT PEDAGOGY"
+      },
+      {
+       "valor": "249",
+       "texto": "PARA SPORTS DEVELOPMENT MODEL"
+      },
+      {
+       "valor": "220",
+       "texto": "PARA THIATHLON"
+      },
+      {
+       "valor": "223",
+       "texto": "PARA TRIATHLON"
+      },
+      {
+       "valor": "217",
+       "texto": "PARACLIMBING"
+      },
+      {
+       "valor": "102",
+       "texto": "PARALYMPIC EDUCATION"
+      },
+      {
+       "valor": "134",
+       "texto": "PARALYMPIC FESTIVAL"
+      },
+      {
+       "valor": "179",
+       "texto": "PARALYMPIC GAMES"
+      },
+      {
+       "valor": "206",
+       "texto": "PARALYMPIC MOVEMENT"
+      },
+      {
+       "valor": "92",
+       "texto": "PARALYMPIC SCHOOL DAY"
+      },
+      {
+       "valor": "120",
+       "texto": "PARALYMPIC SPORT"
+      },
+      {
+       "valor": "303",
+       "texto": "PARALYMPIC VALUES"
+      },
+      {
+       "valor": "183",
+       "texto": "PARAPAN AMERICAN GAMES"
+      },
+      {
+       "valor": "227",
+       "texto": "PARASPORT"
+      },
+      {
+       "valor": "87",
+       "texto": "PERFORMANCE"
+      },
+      {
+       "valor": "256",
+       "texto": "PERFORMANCE"
+      },
+      {
+       "valor": "16",
+       "texto": "PHYSICAL ACTIVITY"
+      },
+      {
+       "valor": "81",
+       "texto": "PHYSICAL DISABILITY"
+      },
+      {
+       "valor": "98",
+       "texto": "PHYSICAL EDUCATION"
+      },
+      {
+       "valor": "28",
+       "texto": "PHYSICAL EVALUATION"
+      },
+      {
+       "valor": "13",
+       "texto": "PHYSICAL FITNESS"
+      },
+      {
+       "valor": "135",
+       "texto": "PHYSIOLOGY"
+      },
+      {
+       "valor": "136",
+       "texto": "PHYSIOTHERAPY"
+      },
+      {
+       "valor": "236",
+       "texto": "POLYBAT"
+      },
+      {
+       "valor": "62",
+       "texto": "POSTURAL CONTROL"
+      },
+      {
+       "valor": "153",
+       "texto": "POWERLIFTING"
+      },
+      {
+       "valor": "238",
+       "texto": "POWERLIFTING"
+      },
+      {
+       "valor": "239",
+       "texto": "POWERSOCCER"
+      },
+      {
+       "valor": "240",
+       "texto": "PREVENTION"
+      },
+      {
+       "valor": "251",
+       "texto": "PROFESSIONAL QUALIFICATION"
+      },
+      {
+       "valor": "139",
+       "texto": "PROFESSIONAL TRAINING"
+      },
+      {
+       "valor": "243",
+       "texto": "PROFESSIONALISM"
+      },
+      {
+       "valor": "244",
+       "texto": "PROJECTS"
+      },
+      {
+       "valor": "246",
+       "texto": "PROSTHESIS"
+      },
+      {
+       "valor": "247",
+       "texto": "PSYCHOLOGY"
+      },
+      {
+       "valor": "235",
+       "texto": "PUBLIC POLICIES"
+      },
+      {
+       "valor": "250",
+       "texto": "QUALITY OF LIFE"
+      },
+      {
+       "valor": "253",
+       "texto": "RECREATION"
+      },
+      {
+       "valor": "252",
+       "texto": "REHABILITATION"
+      },
+      {
+       "valor": "254",
+       "texto": "RESOURCES"
+      },
+      {
+       "valor": "11",
+       "texto": "RETIREMENT"
+      },
+      {
+       "valor": "257",
+       "texto": "RISKS"
+      },
+      {
+       "valor": "255",
+       "texto": "ROWING"
+      },
+      {
+       "valor": "259",
+       "texto": "RUGBY"
+      },
+      {
+       "valor": "66",
+       "texto": "RUNNING"
+      },
+      {
+       "valor": "304",
+       "texto": "SAILING"
+      },
+      {
+       "valor": "113",
+       "texto": "SCHOOL"
+      },
+      {
+       "valor": "181",
+       "texto": "SCHOOL PARALYMPIC GAMES"
+      },
+      {
+       "valor": "230",
+       "texto": "SCHOOL PARALYMPICS"
+      },
+      {
+       "valor": "100",
+       "texto": "SCHOOL PHYSICAL EDUCATION"
+      },
+      {
+       "valor": "241",
+       "texto": "SCIENTIFIC PRODUCTION"
+      },
+      {
+       "valor": "295",
+       "texto": "SHOOTING"
+      },
+      {
+       "valor": "14",
+       "texto": "SHOT PUT"
+      },
+      {
+       "valor": "265",
+       "texto": "SHOWDOWN"
+      },
+      {
+       "valor": "307",
+       "texto": "SITTING VOLLEYBALL"
+      },
+      {
+       "valor": "271",
+       "texto": "SKATEBOARD"
+      },
+      {
+       "valor": "269",
+       "texto": "SKATEBOARDING"
+      },
+      {
+       "valor": "232",
+       "texto": "SKATING"
+      },
+      {
+       "valor": "272",
+       "texto": "SKELETON"
+      },
+      {
+       "valor": "273",
+       "texto": "SKI CROSS COUNTRY"
+      },
+      {
+       "valor": "122",
+       "texto": "SKIING"
+      },
+      {
+       "valor": "152",
+       "texto": "SKILL"
+      },
+      {
+       "valor": "125",
+       "texto": "SKY CROSS COUTRY"
+      },
+      {
+       "valor": "274",
+       "texto": "SLALOM"
+      },
+      {
+       "valor": "278",
+       "texto": "SLEEP"
+      },
+      {
+       "valor": "275",
+       "texto": "SNOWBOARD"
+      },
+      {
+       "valor": "141",
+       "texto": "SOCCER"
+      },
+      {
+       "valor": "91",
+       "texto": "SOCIAL DETERMINANTS"
+      },
+      {
+       "valor": "164",
+       "texto": "SOCIAL IMPACT"
+      },
+      {
+       "valor": "167",
+       "texto": "SOCIAL INCLUSION"
+      },
+      {
+       "valor": "245",
+       "texto": "SOCIAL PROJECTS"
+      },
+      {
+       "valor": "126",
+       "texto": "SOCIAL STIGMA"
+      },
+      {
+       "valor": "276",
+       "texto": "SOCIALIZATION"
+      },
+      {
+       "valor": "277",
+       "texto": "SOFTBALL"
+      },
+      {
+       "valor": "211",
+       "texto": "SPECIAL OLYMPICS"
+      },
+      {
+       "valor": "121",
+       "texto": "SPEECH THERAPY"
+      },
+      {
+       "valor": "313",
+       "texto": "SPEED"
+      },
+      {
+       "valor": "193",
+       "texto": "SPINAL CORD INJURY"
+      },
+      {
+       "valor": "116",
+       "texto": "SPIROMETRY"
+      },
+      {
+       "valor": "78",
+       "texto": "SPORT DANCE"
+      },
+      {
+       "valor": "64",
+       "texto": "SPORTING EVENT"
+      },
+      {
+       "valor": "168",
+       "texto": "SPORTS INITIATION"
+      },
+      {
+       "valor": "93",
+       "texto": "STRENGTH"
+      },
+      {
+       "valor": "131",
+       "texto": "STRESS"
+      },
+      {
+       "valor": "284",
+       "texto": "SURFING"
+      },
+      {
+       "valor": "208",
+       "texto": "SWIMMING"
+      },
+      {
+       "valor": "290",
+       "texto": "TABLE TENNIS"
+      },
+      {
+       "valor": "285",
+       "texto": "TAEKWONDO"
+      },
+      {
+       "valor": "286",
+       "texto": "TALENT"
+      },
+      {
+       "valor": "267",
+       "texto": "TAR SYNDROME"
+      },
+      {
+       "valor": "138",
+       "texto": "TEACHER TRAINING"
+      },
+      {
+       "valor": "242",
+       "texto": "TEACHERS"
+      },
+      {
+       "valor": "103",
+       "texto": "TEACHING"
+      },
+      {
+       "valor": "130",
+       "texto": "TEACHING STRATEGIES"
+      },
+      {
+       "valor": "128",
+       "texto": "TEACHING STRATEGY"
+      },
+      {
+       "valor": "129",
+       "texto": "TEACHING STRATEGY"
+      },
+      {
+       "valor": "287",
+       "texto": "TECHNOLOGY"
+      },
+      {
+       "valor": "289",
+       "texto": "TENNIS"
+      },
+      {
+       "valor": "292",
+       "texto": "THERAPY"
+      },
+      {
+       "valor": "296",
+       "texto": "TORBALL"
+      },
+      {
+       "valor": "46",
+       "texto": "TRAINING"
+      },
+      {
+       "valor": "299",
+       "texto": "TRAINING"
+      },
+      {
+       "valor": "297",
+       "texto": "TRAJECTORY"
+      },
+      {
+       "valor": "300",
+       "texto": "TRIATHLON"
+      },
+      {
+       "valor": "301",
+       "texto": "TRICYCLING"
+      },
+      {
+       "valor": "302",
+       "texto": "TUTORS"
+      },
+      {
+       "valor": "305",
+       "texto": "VIDEO GAMES"
+      },
+      {
+       "valor": "84",
+       "texto": "VISUAL IMPAIRMENT"
+      },
+      {
+       "valor": "308",
+       "texto": "VOLLEYBALL"
+      },
+      {
+       "valor": "309",
+       "texto": "VOLUNTEERS"
+      },
+      {
+       "valor": "195",
+       "texto": "WEIGHTLIFTING"
+      },
+      {
+       "valor": "43",
+       "texto": "WHEELCHAIR"
+      },
+      {
+       "valor": "34",
+       "texto": "WHEELCHAIR BASKETBALL"
+      },
+      {
+       "valor": "77",
+       "texto": "WHEELCHAIR DANCE"
+      },
+      {
+       "valor": "115",
+       "texto": "WHEELCHAIR FENCING"
+      },
+      {
+       "valor": "156",
+       "texto": "WHEELCHAIR HANDBALL"
+      },
+      {
+       "valor": "68",
+       "texto": "WHEELCHAIR RACING"
+      },
+      {
+       "valor": "260",
+       "texto": "WHEELCHAIR RUGBY"
+      },
+      {
+       "valor": "261",
+       "texto": "WHEELCHAIR RUGBY QUAD"
+      },
+      {
+       "valor": "291",
+       "texto": "WHEELCHAIR TENNIS"
+      },
+      {
+       "valor": "180",
+       "texto": "WINTER PARALYMPIC GAMES"
+      },
+      {
+       "valor": "207",
+       "texto": "WOMEN"
+      },
+      {
+       "valor": "197",
+       "texto": "WRESTLING"
+      },
+      {
+       "valor": "169",
+       "texto": "YOUTH"
+      }
+     ]
+    },
+    {
+     "tag": "select",
+     "nome": "cmbTipoTrabalho",
+     "id": "cmbTipoTrabalho",
+     "tipo": "select",
+     "obrigatorio": true,
+     "rotulo": "Type of work",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "",
+       "texto": "Select"
+      },
+      {
+       "valor": "1",
+       "texto": "Article"
+      },
+      {
+       "valor": "2",
+       "texto": "Abstract"
+      },
+      {
+       "valor": "3",
+       "texto": "Extended abstract"
+      },
+      {
+       "valor": "4",
+       "texto": "Book"
+      },
+      {
+       "valor": "5",
+       "texto": "Book chapter"
+      },
+      {
+       "valor": "6",
+       "texto": "Manual"
+      },
+      {
+       "valor": "7",
+       "texto": "Proceedings"
+      },
+      {
+       "valor": "8",
+       "texto": "Doctoral thesis"
+      },
+      {
+       "valor": "9",
+       "texto": "Master's thesis"
+      },
+      {
+       "valor": "10",
+       "texto": "Undergraduate thesis"
+      },
+      {
+       "valor": "11",
+       "texto": "Report"
+      },
+      {
+       "valor": "12",
+       "texto": "Guidelines"
+      },
+      {
+       "valor": "13",
+       "texto": "Documents"
+      },
+      {
+       "valor": "14",
+       "texto": "Journal"
+      },
+      {
+       "valor": "15",
+       "texto": "Booklet"
+      }
+     ]
+    },
+    {
+     "tag": "input",
+     "nome": "autor",
+     "id": "autor",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Author(s)",
+     "placeholder": "Alves, C.; Prado, D.T.",
+     "maxlength": "50",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "titulo",
+     "id": "titulo",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Title of Work",
+     "placeholder": "",
+     "maxlength": "500",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "publicadoPor",
+     "id": "publicadoPor",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Published By",
+     "placeholder": "",
+     "maxlength": "100",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "isbn",
+     "id": "isbn",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "ISBN",
+     "placeholder": "",
+     "maxlength": "20",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "cidade",
+     "id": "cidade",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "City or Country",
+     "placeholder": "",
+     "maxlength": "100",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "ano",
+     "id": "ano",
+     "tipo": "number",
+     "obrigatorio": false,
+     "rotulo": "Publication Year",
+     "placeholder": "",
+     "maxlength": "4",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "pag",
+     "id": "pag",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Pages",
+     "placeholder": "145-223",
+     "maxlength": "15",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "volume",
+     "id": "volume",
+     "tipo": "number",
+     "obrigatorio": false,
+     "rotulo": "Volume",
+     "placeholder": "",
+     "maxlength": "5",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "url",
+     "id": "url",
+     "tipo": "url",
+     "obrigatorio": true,
+     "rotulo": "URL",
+     "placeholder": "",
+     "maxlength": "2000",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "trabalhoPDF",
+     "id": "trabalhoPDF",
+     "tipo": "file",
+     "obrigatorio": false,
+     "rotulo": "Work file in PDF",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "hdnNameTrabalho",
+     "id": "hdnNameTrabalho",
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    }
+   ]
+  },
+  "es": {
+   "metodo": "post",
+   "acao": "repositorio/material.php",
+   "campos": [
+    {
+     "tag": "input",
+     "nome": "hdnEnviaMaterial",
+     "id": null,
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "novoMaterial"
+    },
+    {
+     "tag": "input",
+     "nome": "txtNome",
+     "id": "txtNome",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nombre",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtMail",
+     "id": "txtMail",
+     "tipo": "mail",
+     "obrigatorio": true,
+     "rotulo": "Correo electrónico",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "phone",
+     "id": "phone",
+     "tipo": "tel",
+     "obrigatorio": true,
+     "rotulo": "Teléfono",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "txtNacio",
+     "id": "txtNacio",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Nacionalidad",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "select",
+     "nome": null,
+     "id": "cmbNaoSelec",
+     "tipo": "select",
+     "obrigatorio": false,
+     "rotulo": "Elegir palabras clave",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "0",
+       "texto": "Seleccionar"
+      },
+      {
+       "valor": "1",
+       "texto": "ACCESIBILIDAD"
+      },
+      {
+       "valor": "8",
+       "texto": "ACOSO"
+      },
+      {
+       "valor": "6",
+       "texto": "ACTAS DE EVENTOS"
+      },
+      {
+       "valor": "16",
+       "texto": "ACTIVIDAD FÍSICA"
+      },
+      {
+       "valor": "17",
+       "texto": "ACTIVIDAD FÍSICA ADAPTADA"
+      },
+      {
+       "valor": "18",
+       "texto": "ACTIVIDAD MOTORA"
+      },
+      {
+       "valor": "19",
+       "texto": "ACTIVISMO"
+      },
+      {
+       "valor": "2",
+       "texto": "ADMINISTRACIÓN"
+      },
+      {
+       "valor": "3",
+       "texto": "ADOLESCENTE"
+      },
+      {
+       "valor": "310",
+       "texto": "AJEDREZ"
+      },
+      {
+       "valor": "5",
+       "texto": "AMPUTACIÓN"
+      },
+      {
+       "valor": "7",
+       "texto": "ANÁLISIS ANTROPOLÓGICA"
+      },
+      {
+       "valor": "97",
+       "texto": "ANCIANO"
+      },
+      {
+       "valor": "9",
+       "texto": "ANSIEDAD"
+      },
+      {
+       "valor": "10",
+       "texto": "ANTROPOMETRÍA"
+      },
+      {
+       "valor": "12",
+       "texto": "APRENDIZAJE MOTOR"
+      },
+      {
+       "valor": "13",
+       "texto": "APTITUD FÍSICA"
+      },
+      {
+       "valor": "25",
+       "texto": "ARBITRAJE"
+      },
+      {
+       "valor": "15",
+       "texto": "ARTES MARCIALES"
+      },
+      {
+       "valor": "20",
+       "texto": "ATLETA GUÍA"
+      },
+      {
+       "valor": "22",
+       "texto": "ATLETISMO"
+      },
+      {
+       "valor": "23",
+       "texto": "AUTISMO"
+      },
+      {
+       "valor": "31",
+       "texto": "BÁDMINTON"
+      },
+      {
+       "valor": "4",
+       "texto": "BAJA VISIÓN"
+      },
+      {
+       "valor": "32",
+       "texto": "BALLET"
+      },
+      {
+       "valor": "33",
+       "texto": "BALONCESTO"
+      },
+      {
+       "valor": "34",
+       "texto": "BALONCESTO EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "155",
+       "texto": "BALONMANO"
+      },
+      {
+       "valor": "156",
+       "texto": "BALONMANO EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "41",
+       "texto": "BECA DEPORTIVA"
+      },
+      {
+       "valor": "35",
+       "texto": "BÉISBOL"
+      },
+      {
+       "valor": "36",
+       "texto": "BIATLÓN"
+      },
+      {
+       "valor": "37",
+       "texto": "BIOMECÁNICA"
+      },
+      {
+       "valor": "38",
+       "texto": "BOBSLED"
+      },
+      {
+       "valor": "39",
+       "texto": "BOCCIA"
+      },
+      {
+       "valor": "40",
+       "texto": "BOCCIA SOBRE CÉSPED"
+      },
+      {
+       "valor": "42",
+       "texto": "BOXEO"
+      },
+      {
+       "valor": "250",
+       "texto": "CALIDAD DE VIDA"
+      },
+      {
+       "valor": "251",
+       "texto": "CALIFICACIÓN PROFESIONAL"
+      },
+      {
+       "valor": "44",
+       "texto": "CANOTAJE"
+      },
+      {
+       "valor": "45",
+       "texto": "CAPACIDAD AERÓBICA"
+      },
+      {
+       "valor": "46",
+       "texto": "CAPACITACIÓN"
+      },
+      {
+       "valor": "47",
+       "texto": "CAPACITISMO"
+      },
+      {
+       "valor": "48",
+       "texto": "CAPOEIRA"
+      },
+      {
+       "valor": "50",
+       "texto": "CARRERA"
+      },
+      {
+       "valor": "66",
+       "texto": "CARRERA"
+      },
+      {
+       "valor": "68",
+       "texto": "CARRERA EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "52",
+       "texto": "CICLISMO"
+      },
+      {
+       "valor": "51",
+       "texto": "CIÉGO"
+      },
+      {
+       "valor": "53",
+       "texto": "CINEMÁTICA"
+      },
+      {
+       "valor": "55",
+       "texto": "CLASIFICACIÓN"
+      },
+      {
+       "valor": "56",
+       "texto": "CLASIFICACIÓN INTERNACIONAL DE FUNCIONALIDAD"
+      },
+      {
+       "valor": "57",
+       "texto": "COMITÉ PARALÍMPICO BRASILEÑO"
+      },
+      {
+       "valor": "58",
+       "texto": "COMITÉ PARALÍMPICO INTERNACIONAL"
+      },
+      {
+       "valor": "59",
+       "texto": "COMPOSICIÓN CORPORAL"
+      },
+      {
+       "valor": "61",
+       "texto": "CONTROL MOTOR"
+      },
+      {
+       "valor": "62",
+       "texto": "CONTROL POSTURAL"
+      },
+      {
+       "valor": "63",
+       "texto": "COORDINACIÓN MOTORA"
+      },
+      {
+       "valor": "69",
+       "texto": "COVID-19"
+      },
+      {
+       "valor": "49",
+       "texto": "CRESCIMIENTO Y DESARROLLO HUMANO"
+      },
+      {
+       "valor": "71",
+       "texto": "CRÍQUET"
+      },
+      {
+       "valor": "72",
+       "texto": "CROSS COUNTRY"
+      },
+      {
+       "valor": "73",
+       "texto": "CROSSFIT"
+      },
+      {
+       "valor": "65",
+       "texto": "CUERPO"
+      },
+      {
+       "valor": "74",
+       "texto": "CULTURA"
+      },
+      {
+       "valor": "75",
+       "texto": "CURLING"
+      },
+      {
+       "valor": "76",
+       "texto": "DANZA"
+      },
+      {
+       "valor": "78",
+       "texto": "DANZA DEPORTIVA"
+      },
+      {
+       "valor": "77",
+       "texto": "DANZA EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "90",
+       "texto": "DEPORTE ADAPTADO"
+      },
+      {
+       "valor": "117",
+       "texto": "DEPORTE ADAPTADO"
+      },
+      {
+       "valor": "118",
+       "texto": "DEPORTE DE AVENTURA"
+      },
+      {
+       "valor": "120",
+       "texto": "DEPORTE PARALÍMPICO"
+      },
+      {
+       "valor": "21",
+       "texto": "DEPORTISTAS"
+      },
+      {
+       "valor": "88",
+       "texto": "DESARROLLO MOTOR"
+      },
+      {
+       "valor": "91",
+       "texto": "DETERMINANTES SOCIALES"
+      },
+      {
+       "valor": "92",
+       "texto": "DÍA DE LA ESCUELA PARALÍMPICA"
+      },
+      {
+       "valor": "80",
+       "texto": "DISCAPACIDAD AUDITIVA"
+      },
+      {
+       "valor": "81",
+       "texto": "DISCAPACIDAD FÍSICA"
+      },
+      {
+       "valor": "82",
+       "texto": "DISCAPACIDAD INTELECTUAL"
+      },
+      {
+       "valor": "84",
+       "texto": "DISCAPACIDAD VISUAL"
+      },
+      {
+       "valor": "85",
+       "texto": "DISCAPACIDADES MÚLTIPLES"
+      },
+      {
+       "valor": "89",
+       "texto": "DISEÑO"
+      },
+      {
+       "valor": "94",
+       "texto": "DIVERSIDAD"
+      },
+      {
+       "valor": "96",
+       "texto": "DOPAJE"
+      },
+      {
+       "valor": "98",
+       "texto": "EDUCACIÓN FÍSICA"
+      },
+      {
+       "valor": "99",
+       "texto": "EDUCACIÓN FÍSICA ADAPTADA"
+      },
+      {
+       "valor": "100",
+       "texto": "EDUCACIÓN FÍSICA ESCOLAR"
+      },
+      {
+       "valor": "101",
+       "texto": "EDUCACIÓN FÍSICA INCLUSIVA"
+      },
+      {
+       "valor": "102",
+       "texto": "EDUCACIÓN PARALÍMPICA"
+      },
+      {
+       "valor": "95",
+       "texto": "ENFERMEDAD"
+      },
+      {
+       "valor": "103",
+       "texto": "ENSEÑANZA"
+      },
+      {
+       "valor": "298",
+       "texto": "ENTRENADOR"
+      },
+      {
+       "valor": "299",
+       "texto": "ENTRENAMIENTO"
+      },
+      {
+       "valor": "104",
+       "texto": "EPIDEMIOLOGÍA"
+      },
+      {
+       "valor": "105",
+       "texto": "EQUIDAD"
+      },
+      {
+       "valor": "106",
+       "texto": "EQUILIBRIO"
+      },
+      {
+       "valor": "109",
+       "texto": "EQUINOTERAPIA"
+      },
+      {
+       "valor": "107",
+       "texto": "EQUIPOS"
+      },
+      {
+       "valor": "108",
+       "texto": "EQUITACIÓN"
+      },
+      {
+       "valor": "110",
+       "texto": "ERGOESPIROMETRÍA"
+      },
+      {
+       "valor": "111",
+       "texto": "ERGONOMÍA"
+      },
+      {
+       "valor": "112",
+       "texto": "ESCALADA"
+      },
+      {
+       "valor": "113",
+       "texto": "ESCUELA"
+      },
+      {
+       "valor": "114",
+       "texto": "ESGRIMA"
+      },
+      {
+       "valor": "115",
+       "texto": "ESGRIMA EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "116",
+       "texto": "ESPIROMETRÍA"
+      },
+      {
+       "valor": "122",
+       "texto": "ESQUÍ"
+      },
+      {
+       "valor": "123",
+       "texto": "ESQUÍ ALPINO"
+      },
+      {
+       "valor": "125",
+       "texto": "ESQUÍ DE FONDO"
+      },
+      {
+       "valor": "124",
+       "texto": "ESQUÍ DE FONDO"
+      },
+      {
+       "valor": "126",
+       "texto": "ESTIGMA SOCIAL"
+      },
+      {
+       "valor": "127",
+       "texto": "ESTILO DE VIDA"
+      },
+      {
+       "valor": "128",
+       "texto": "ESTRATEGIA DE ENSEÑANZA"
+      },
+      {
+       "valor": "129",
+       "texto": "ESTRATEGIA DOCENTE"
+      },
+      {
+       "valor": "130",
+       "texto": "ESTRATEGIAS DE ENSEÑANZA"
+      },
+      {
+       "valor": "131",
+       "texto": "ESTRÉS"
+      },
+      {
+       "valor": "132",
+       "texto": "ETNICIDAD"
+      },
+      {
+       "valor": "24",
+       "texto": "EVALUACIÓN"
+      },
+      {
+       "valor": "26",
+       "texto": "EVALUACIÓN CARDIOVASCULAR"
+      },
+      {
+       "valor": "27",
+       "texto": "EVALUACIÓN CLÍNICA"
+      },
+      {
+       "valor": "28",
+       "texto": "EVALUACIÓN FÍSICA"
+      },
+      {
+       "valor": "29",
+       "texto": "EVALUACIÓN FUNCIONAL"
+      },
+      {
+       "valor": "30",
+       "texto": "EVALUACIÓN NUTRICIONAL"
+      },
+      {
+       "valor": "64",
+       "texto": "EVENTO DEPORTIVO"
+      },
+      {
+       "valor": "133",
+       "texto": "EXPERIENCIAS"
+      },
+      {
+       "valor": "134",
+       "texto": "FESTIVAL PARALÍMPICO"
+      },
+      {
+       "valor": "135",
+       "texto": "FISIOLOGÍA"
+      },
+      {
+       "valor": "136",
+       "texto": "FISIOTERAPIA"
+      },
+      {
+       "valor": "86",
+       "texto": "FLEXIBILIDAD"
+      },
+      {
+       "valor": "137",
+       "texto": "FOOTGOLF"
+      },
+      {
+       "valor": "138",
+       "texto": "FORMACIÓN DE PROFESORES"
+      },
+      {
+       "valor": "139",
+       "texto": "FORMACIÓN PROFESIONAL"
+      },
+      {
+       "valor": "67",
+       "texto": "FRAME RUNNING"
+      },
+      {
+       "valor": "93",
+       "texto": "FUERZA"
+      },
+      {
+       "valor": "140",
+       "texto": "FUSEN"
+      },
+      {
+       "valor": "141",
+       "texto": "FÚTBOL"
+      },
+      {
+       "valor": "142",
+       "texto": "FÚTBOL DE AMPUTADOS"
+      },
+      {
+       "valor": "143",
+       "texto": "FÚTBOL PARA CIEGOS"
+      },
+      {
+       "valor": "144",
+       "texto": "FÚTBOL PC"
+      },
+      {
+       "valor": "145",
+       "texto": "FUTSAL"
+      },
+      {
+       "valor": "146",
+       "texto": "GESTIÓN"
+      },
+      {
+       "valor": "147",
+       "texto": "GIMNASIA"
+      },
+      {
+       "valor": "150",
+       "texto": "GOBERNANZA"
+      },
+      {
+       "valor": "148",
+       "texto": "GÓLBOL"
+      },
+      {
+       "valor": "149",
+       "texto": "GOLF"
+      },
+      {
+       "valor": "151",
+       "texto": "HABILIDAD MOTORA"
+      },
+      {
+       "valor": "152",
+       "texto": "HABILIDADE"
+      },
+      {
+       "valor": "153",
+       "texto": "HALTEROFILIA"
+      },
+      {
+       "valor": "154",
+       "texto": "HANDBIKE"
+      },
+      {
+       "valor": "158",
+       "texto": "HISTORIA"
+      },
+      {
+       "valor": "159",
+       "texto": "HISTORIA DE VIDA"
+      },
+      {
+       "valor": "160",
+       "texto": "HOCKEY SOBRE HIELO"
+      },
+      {
+       "valor": "161",
+       "texto": "HOCKEY SOBRE PISO"
+      },
+      {
+       "valor": "162",
+       "texto": "IDENTIDAD"
+      },
+      {
+       "valor": "163",
+       "texto": "IMAGEN CORPORAL"
+      },
+      {
+       "valor": "164",
+       "texto": "IMPACTO SOCIAL"
+      },
+      {
+       "valor": "166",
+       "texto": "INCLUSIÓN"
+      },
+      {
+       "valor": "167",
+       "texto": "INCLUSIÓN SOCIAL"
+      },
+      {
+       "valor": "168",
+       "texto": "INICIACIÓN DEPORTIVA"
+      },
+      {
+       "valor": "170",
+       "texto": "INTEGRACIÓN"
+      },
+      {
+       "valor": "171",
+       "texto": "INVICTUS GAMES"
+      },
+      {
+       "valor": "172",
+       "texto": "ISOCINÉTICA"
+      },
+      {
+       "valor": "79",
+       "texto": "JABALINA"
+      },
+      {
+       "valor": "173",
+       "texto": "JIU-JITSU"
+      },
+      {
+       "valor": "169",
+       "texto": "JOVEN"
+      },
+      {
+       "valor": "11",
+       "texto": "JUBILACIÓN"
+      },
+      {
+       "valor": "186",
+       "texto": "JUDO"
+      },
+      {
+       "valor": "174",
+       "texto": "JUEGOS"
+      },
+      {
+       "valor": "175",
+       "texto": "JUEGOS ADAPTADOS"
+      },
+      {
+       "valor": "176",
+       "texto": "JUEGOS DIGITALES"
+      },
+      {
+       "valor": "177",
+       "texto": "JUEGOS ELECTRÓNICOS"
+      },
+      {
+       "valor": "178",
+       "texto": "JUEGOS INVICTUS"
+      },
+      {
+       "valor": "184",
+       "texto": "JUEGOS PANANAMERICANOS DE SORDOS"
+      },
+      {
+       "valor": "179",
+       "texto": "JUEGOS PARALÍMPICOS"
+      },
+      {
+       "valor": "180",
+       "texto": "JUEGOS PARALÍMPICOS DE INVIERNO"
+      },
+      {
+       "valor": "181",
+       "texto": "JUEGOS PARALÍMPICOS ESCOLARES"
+      },
+      {
+       "valor": "183",
+       "texto": "JUEGOS PARAPANAMERICANOS"
+      },
+      {
+       "valor": "185",
+       "texto": "JUEGOS UNIVERSITARIOS"
+      },
+      {
+       "valor": "187",
+       "texto": "KARATE"
+      },
+      {
+       "valor": "188",
+       "texto": "KARTING"
+      },
+      {
+       "valor": "54",
+       "texto": "KINESIOLOGÍA"
+      },
+      {
+       "valor": "189",
+       "texto": "KUNG FU"
+      },
+      {
+       "valor": "14",
+       "texto": "LANZAMIENTO DE PESO"
+      },
+      {
+       "valor": "190",
+       "texto": "LAWN BOWLS"
+      },
+      {
+       "valor": "192",
+       "texto": "LEGADO"
+      },
+      {
+       "valor": "196",
+       "texto": "LENGUA DE SEÑAS BRASILEÑA"
+      },
+      {
+       "valor": "194",
+       "texto": "LESIÓN"
+      },
+      {
+       "valor": "193",
+       "texto": "LESIÓN DE LA MÉDULA ESPINAL"
+      },
+      {
+       "valor": "195",
+       "texto": "LEVANTAMIENTO DE PESAS"
+      },
+      {
+       "valor": "197",
+       "texto": "LUCHA"
+      },
+      {
+       "valor": "60",
+       "texto": "MANCOMUNIDAD BRITÁNICA"
+      },
+      {
+       "valor": "198",
+       "texto": "MANUAL"
+      },
+      {
+       "valor": "199",
+       "texto": "MARATÓN"
+      },
+      {
+       "valor": "200",
+       "texto": "MARKETING"
+      },
+      {
+       "valor": "201",
+       "texto": "MEDICINA"
+      },
+      {
+       "valor": "204",
+       "texto": "MEDIOS"
+      },
+      {
+       "valor": "202",
+       "texto": "MEGAEVENTOS"
+      },
+      {
+       "valor": "203",
+       "texto": "MEMORIAS"
+      },
+      {
+       "valor": "249",
+       "texto": "MODELO DE DESARROLLO PARA-DEPORTIVO"
+      },
+      {
+       "valor": "205",
+       "texto": "MOTIVACIÓN"
+      },
+      {
+       "valor": "206",
+       "texto": "MOVIMIENTO PARALÍMPICO"
+      },
+      {
+       "valor": "207",
+       "texto": "MUJERES"
+      },
+      {
+       "valor": "208",
+       "texto": "NATACIÓN"
+      },
+      {
+       "valor": "209",
+       "texto": "NETBALL"
+      },
+      {
+       "valor": "70",
+       "texto": "NIÑO"
+      },
+      {
+       "valor": "210",
+       "texto": "NUTRICIÓN"
+      },
+      {
+       "valor": "191",
+       "texto": "OCIO"
+      },
+      {
+       "valor": "211",
+       "texto": "OLIMPIADAS ESPECIALES"
+      },
+      {
+       "valor": "212",
+       "texto": "ORGANIZACIÓN"
+      },
+      {
+       "valor": "213",
+       "texto": "PARA BÁDMINTON"
+      },
+      {
+       "valor": "214",
+       "texto": "PARA BIATLÓN"
+      },
+      {
+       "valor": "215",
+       "texto": "PARA CANOTAJE"
+      },
+      {
+       "valor": "229",
+       "texto": "PARA ESCALADA"
+      },
+      {
+       "valor": "217",
+       "texto": "PARA ESCALADA"
+      },
+      {
+       "valor": "216",
+       "texto": "PARA ESCALADA"
+      },
+      {
+       "valor": "218",
+       "texto": "PARA REMO"
+      },
+      {
+       "valor": "219",
+       "texto": "PARA SNOWBOARD"
+      },
+      {
+       "valor": "220",
+       "texto": "PARA THIATHLON"
+      },
+      {
+       "valor": "221",
+       "texto": "PARA TIRO CON ARCO"
+      },
+      {
+       "valor": "222",
+       "texto": "PARA TIRO DEPORTIVO"
+      },
+      {
+       "valor": "223",
+       "texto": "PARA TRIATLÓN"
+      },
+      {
+       "valor": "226",
+       "texto": "PARACICLISMO"
+      },
+      {
+       "valor": "227",
+       "texto": "PARADEPORTE"
+      },
+      {
+       "valor": "228",
+       "texto": "PARADEPORTE MILITAR"
+      },
+      {
+       "valor": "157",
+       "texto": "PARAECUESTRE"
+      },
+      {
+       "valor": "230",
+       "texto": "PARALIMPIADAS ESCOLARES"
+      },
+      {
+       "valor": "231",
+       "texto": "PARÁLISIS CEREBRAL"
+      },
+      {
+       "valor": "232",
+       "texto": "PATINAJE"
+      },
+      {
+       "valor": "233",
+       "texto": "PEDAGOGÍA DEL PARADEPORTE"
+      },
+      {
+       "valor": "234",
+       "texto": "PERTENENCIA"
+      },
+      {
+       "valor": "235",
+       "texto": "POLÍTICAS PÚBLICAS"
+      },
+      {
+       "valor": "236",
+       "texto": "POLYBAT"
+      },
+      {
+       "valor": "237",
+       "texto": "POTENCIA AERÓBICA"
+      },
+      {
+       "valor": "238",
+       "texto": "POWERLIFTING"
+      },
+      {
+       "valor": "239",
+       "texto": "POWERSOCCER"
+      },
+      {
+       "valor": "240",
+       "texto": "PREVENCIÓN"
+      },
+      {
+       "valor": "241",
+       "texto": "PRODUCCIÓN CIENTÍFICA"
+      },
+      {
+       "valor": "243",
+       "texto": "PROFESIONALISMO"
+      },
+      {
+       "valor": "242",
+       "texto": "PROFESORES"
+      },
+      {
+       "valor": "246",
+       "texto": "PRÓTESIS"
+      },
+      {
+       "valor": "244",
+       "texto": "PROYECTOS"
+      },
+      {
+       "valor": "245",
+       "texto": "PROYECTOS SOCIALES"
+      },
+      {
+       "valor": "247",
+       "texto": "PSICOLOGÍA"
+      },
+      {
+       "valor": "248",
+       "texto": "PUBLICIDAD"
+      },
+      {
+       "valor": "253",
+       "texto": "RECREACIÓN"
+      },
+      {
+       "valor": "254",
+       "texto": "RECURSOS"
+      },
+      {
+       "valor": "252",
+       "texto": "REHABILITACIÓN"
+      },
+      {
+       "valor": "255",
+       "texto": "REMO"
+      },
+      {
+       "valor": "256",
+       "texto": "RENDIMIENTO"
+      },
+      {
+       "valor": "87",
+       "texto": "RENDIMIENTO"
+      },
+      {
+       "valor": "257",
+       "texto": "RIESGOS"
+      },
+      {
+       "valor": "258",
+       "texto": "ROPA"
+      },
+      {
+       "valor": "259",
+       "texto": "RUGBY"
+      },
+      {
+       "valor": "260",
+       "texto": "RUGBY EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "261",
+       "texto": "RUGBY EN SILLA DE RUEDAS QUAD"
+      },
+      {
+       "valor": "262",
+       "texto": "SALUD"
+      },
+      {
+       "valor": "263",
+       "texto": "SALUD BUCAL"
+      },
+      {
+       "valor": "264",
+       "texto": "SALUD MENTAL"
+      },
+      {
+       "valor": "265",
+       "texto": "SHOWDOWN"
+      },
+      {
+       "valor": "43",
+       "texto": "SILLA DE RUEDAS"
+      },
+      {
+       "valor": "266",
+       "texto": "SÍNDROME DE DOWN"
+      },
+      {
+       "valor": "267",
+       "texto": "SÍNDROME DE TAR"
+      },
+      {
+       "valor": "268",
+       "texto": "SISTEMA CARDIOVASCULAR"
+      },
+      {
+       "valor": "269",
+       "texto": "SKATE"
+      },
+      {
+       "valor": "271",
+       "texto": "SKATEBOARD"
+      },
+      {
+       "valor": "272",
+       "texto": "SKELETON"
+      },
+      {
+       "valor": "273",
+       "texto": "SKI CROSS COUNTRY"
+      },
+      {
+       "valor": "274",
+       "texto": "SLALOM"
+      },
+      {
+       "valor": "275",
+       "texto": "SNOWBOARD"
+      },
+      {
+       "valor": "276",
+       "texto": "SOCIALIZACIÓN"
+      },
+      {
+       "valor": "277",
+       "texto": "SOFTBOL"
+      },
+      {
+       "valor": "281",
+       "texto": "SORDO"
+      },
+      {
+       "valor": "278",
+       "texto": "SUEÑO"
+      },
+      {
+       "valor": "280",
+       "texto": "SUPLEMENTO DIETÉTICO"
+      },
+      {
+       "valor": "282",
+       "texto": "SURDOLIMPIADAS"
+      },
+      {
+       "valor": "284",
+       "texto": "SURF"
+      },
+      {
+       "valor": "285",
+       "texto": "TAEKWONDO"
+      },
+      {
+       "valor": "286",
+       "texto": "TALENTO"
+      },
+      {
+       "valor": "287",
+       "texto": "TECNOLOGÍA"
+      },
+      {
+       "valor": "288",
+       "texto": "TECNOLOGÍA ASISTIVA"
+      },
+      {
+       "valor": "289",
+       "texto": "TENIS"
+      },
+      {
+       "valor": "290",
+       "texto": "TENIS DE MESA"
+      },
+      {
+       "valor": "291",
+       "texto": "TENIS EN SILLA DE RUEDAS"
+      },
+      {
+       "valor": "292",
+       "texto": "TERAPIA"
+      },
+      {
+       "valor": "121",
+       "texto": "TERAPIA DEL HABLA"
+      },
+      {
+       "valor": "293",
+       "texto": "TERAPIA OCUPACIONAL"
+      },
+      {
+       "valor": "294",
+       "texto": "TIRO CON ARCO"
+      },
+      {
+       "valor": "295",
+       "texto": "TIRO DEPORTIVO"
+      },
+      {
+       "valor": "296",
+       "texto": "TORBALL"
+      },
+      {
+       "valor": "312",
+       "texto": "TRANSTORNO DEL ESPECTRO AUTISTA"
+      },
+      {
+       "valor": "311",
+       "texto": "TRANSTORNO GENERALIZADO DEL DESARROLLO"
+      },
+      {
+       "valor": "297",
+       "texto": "TRAYECTORIA"
+      },
+      {
+       "valor": "300",
+       "texto": "TRIATLÓN"
+      },
+      {
+       "valor": "301",
+       "texto": "TRICICLISMO"
+      },
+      {
+       "valor": "302",
+       "texto": "TUTORES"
+      },
+      {
+       "valor": "303",
+       "texto": "VALORES PARALÍMPICOS"
+      },
+      {
+       "valor": "304",
+       "texto": "VELA"
+      },
+      {
+       "valor": "313",
+       "texto": "VELOCIDAD"
+      },
+      {
+       "valor": "305",
+       "texto": "VIDEOJUEGOS"
+      },
+      {
+       "valor": "308",
+       "texto": "VOLEIBOL"
+      },
+      {
+       "valor": "306",
+       "texto": "VÓLEY PLAYA"
+      },
+      {
+       "valor": "307",
+       "texto": "VÓLEY SENTADO"
+      },
+      {
+       "valor": "309",
+       "texto": "VOLUNTARIOS"
+      }
+     ]
+    },
+    {
+     "tag": "select",
+     "nome": "cmbTipoTrabalho",
+     "id": "cmbTipoTrabalho",
+     "tipo": "select",
+     "obrigatorio": true,
+     "rotulo": "Tipo de trabajo",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": "",
+     "opcoes": [
+      {
+       "valor": "",
+       "texto": "Seleccionar"
+      },
+      {
+       "valor": "1",
+       "texto": "Artículo"
+      },
+      {
+       "valor": "2",
+       "texto": "Resumen"
+      },
+      {
+       "valor": "3",
+       "texto": "Resumen ampliado"
+      },
+      {
+       "valor": "4",
+       "texto": "Libro"
+      },
+      {
+       "valor": "5",
+       "texto": "Capítulo de libro"
+      },
+      {
+       "valor": "6",
+       "texto": "Manual"
+      },
+      {
+       "valor": "7",
+       "texto": "Actas"
+      },
+      {
+       "valor": "8",
+       "texto": "Tesis doctoral"
+      },
+      {
+       "valor": "9",
+       "texto": "Tesis de maestría"
+      },
+      {
+       "valor": "10",
+       "texto": "Tesis de licenciatura"
+      },
+      {
+       "valor": "11",
+       "texto": "Informe"
+      },
+      {
+       "valor": "12",
+       "texto": "Directrices"
+      },
+      {
+       "valor": "13",
+       "texto": "Documentos"
+      },
+      {
+       "valor": "14",
+       "texto": "Revista académica"
+      },
+      {
+       "valor": "15",
+       "texto": "Folleto"
+      }
+     ]
+    },
+    {
+     "tag": "input",
+     "nome": "autor",
+     "id": "autor",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Autor(es)",
+     "placeholder": "Alves, C.; Prado, D.T.",
+     "maxlength": "50",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "titulo",
+     "id": "titulo",
+     "tipo": "text",
+     "obrigatorio": true,
+     "rotulo": "Título de Trabajo",
+     "placeholder": "",
+     "maxlength": "500",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "publicadoPor",
+     "id": "publicadoPor",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Publicado Por",
+     "placeholder": "",
+     "maxlength": "100",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "isbn",
+     "id": "isbn",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "ISBN",
+     "placeholder": "",
+     "maxlength": "20",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "cidade",
+     "id": "cidade",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Ciudad o País",
+     "placeholder": "",
+     "maxlength": "100",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "ano",
+     "id": "ano",
+     "tipo": "number",
+     "obrigatorio": false,
+     "rotulo": "Año de publicación",
+     "placeholder": "",
+     "maxlength": "4",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "pag",
+     "id": "pag",
+     "tipo": "text",
+     "obrigatorio": false,
+     "rotulo": "Páginas",
+     "placeholder": "145-223",
+     "maxlength": "15",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "volume",
+     "id": "volume",
+     "tipo": "number",
+     "obrigatorio": false,
+     "rotulo": "Volumen",
+     "placeholder": "",
+     "maxlength": "5",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "url",
+     "id": "url",
+     "tipo": "url",
+     "obrigatorio": true,
+     "rotulo": "URL",
+     "placeholder": "",
+     "maxlength": "2000",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "trabalhoPDF",
+     "id": "trabalhoPDF",
+     "tipo": "file",
+     "obrigatorio": false,
+     "rotulo": "Archivo del trabajo en PDF",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    },
+    {
+     "tag": "input",
+     "nome": "hdnNameTrabalho",
+     "id": "hdnNameTrabalho",
+     "tipo": "hidden",
+     "obrigatorio": false,
+     "rotulo": "",
+     "placeholder": "",
+     "maxlength": "",
+     "valor": ""
+    }
+   ]
+  }
+ }
+}

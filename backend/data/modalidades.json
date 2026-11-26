@@ -1,0 +1,784 @@
+{
+ "_sobre": "Modalidades esportivas do filtro do repositório. Um trabalho entra numa modalidade se tiver uma das palavras-chave (ids de palavras_chave.csv) ou se o título contiver um dos termos (sem acento, palavra inteira).",
+ "modalidades": [
+  {
+   "id": "atletismo",
+   "pt-br": "Atletismo",
+   "en": "Athletics",
+   "es": "Atletismo",
+   "palavras_chave": [
+    14,
+    22,
+    66,
+    67,
+    68,
+    79,
+    199
+   ],
+   "titulo": [
+    "ATLETISMO",
+    "PARA ATLETISMO",
+    "ATHLETICS",
+    "TRACK AND FIELD",
+    "MARATONA",
+    "MARATHON"
+   ]
+  },
+  {
+   "id": "badminton",
+   "pt-br": "Badminton",
+   "en": "Badminton",
+   "es": "Bádminton",
+   "palavras_chave": [
+    31,
+    213
+   ],
+   "titulo": [
+    "BADMINTON"
+   ]
+  },
+  {
+   "id": "basquete-cr",
+   "pt-br": "Basquete em cadeira de rodas",
+   "en": "Wheelchair basketball",
+   "es": "Baloncesto en silla de ruedas",
+   "palavras_chave": [
+    34
+   ],
+   "titulo": [
+    "BASQUETE EM CADEIRA",
+    "BASQUETEBOL EM CADEIRA",
+    "WHEELCHAIR BASKETBALL",
+    "BALONCESTO EN SILLA"
+   ]
+  },
+  {
+   "id": "basquete",
+   "pt-br": "Basquete",
+   "en": "Basketball",
+   "es": "Baloncesto",
+   "palavras_chave": [
+    33
+   ],
+   "titulo": []
+  },
+  {
+   "id": "beisebol",
+   "pt-br": "Beisebol e softbol",
+   "en": "Baseball and softball",
+   "es": "Béisbol y sóftbol",
+   "palavras_chave": [
+    35,
+    277
+   ],
+   "titulo": []
+  },
+  {
+   "id": "biatlo",
+   "pt-br": "Biatlo",
+   "en": "Biathlon",
+   "es": "Biatlón",
+   "palavras_chave": [
+    36,
+    214
+   ],
+   "titulo": [
+    "BIATLO",
+    "BIATHLON"
+   ]
+  },
+  {
+   "id": "bobsled",
+   "pt-br": "Bobsled e skeleton",
+   "en": "Bobsleigh and skeleton",
+   "es": "Bobsleigh y skeleton",
+   "palavras_chave": [
+    38,
+    272
+   ],
+   "titulo": []
+  },
+  {
+   "id": "bocha",
+   "pt-br": "Bocha",
+   "en": "Boccia",
+   "es": "Boccia",
+   "palavras_chave": [
+    39
+   ],
+   "titulo": [
+    "BOCHA",
+    "BOCCIA"
+   ]
+  },
+  {
+   "id": "lawn-bowls",
+   "pt-br": "Bocha em gramado (lawn bowls)",
+   "en": "Lawn bowls",
+   "es": "Bochas sobre césped",
+   "palavras_chave": [
+    40,
+    190
+   ],
+   "titulo": [
+    "LAWN BOWLS"
+   ]
+  },
+  {
+   "id": "canoagem",
+   "pt-br": "Canoagem",
+   "en": "Canoe",
+   "es": "Piragüismo",
+   "palavras_chave": [
+    44,
+    215
+   ],
+   "titulo": [
+    "CANOAGEM",
+    "PARACANOAGEM",
+    "PARACANOE",
+    "CANOE"
+   ]
+  },
+  {
+   "id": "ciclismo",
+   "pt-br": "Ciclismo",
+   "en": "Cycling",
+   "es": "Ciclismo",
+   "palavras_chave": [
+    52,
+    154,
+    226,
+    301
+   ],
+   "titulo": [
+    "CICLISMO",
+    "PARACICLISMO",
+    "CYCLING",
+    "CYCLIST",
+    "CYCLISTS",
+    "HANDBIKE",
+    "HANDCYCLING"
+   ]
+  },
+  {
+   "id": "criquete",
+   "pt-br": "Críquete",
+   "en": "Cricket",
+   "es": "Críquet",
+   "palavras_chave": [
+    71
+   ],
+   "titulo": []
+  },
+  {
+   "id": "crossfit",
+   "pt-br": "Crossfit",
+   "en": "CrossFit",
+   "es": "CrossFit",
+   "palavras_chave": [
+    73
+   ],
+   "titulo": [
+    "CROSSFIT"
+   ]
+  },
+  {
+   "id": "curling",
+   "pt-br": "Curling",
+   "en": "Curling",
+   "es": "Curling",
+   "palavras_chave": [
+    75
+   ],
+   "titulo": [
+    "CURLING"
+   ]
+  },
+  {
+   "id": "danca",
+   "pt-br": "Dança",
+   "en": "Dance",
+   "es": "Danza",
+   "palavras_chave": [
+    32,
+    76,
+    77,
+    78
+   ],
+   "titulo": []
+  },
+  {
+   "id": "escalada",
+   "pt-br": "Escalada",
+   "en": "Climbing",
+   "es": "Escalada",
+   "palavras_chave": [
+    112,
+    217,
+    229
+   ],
+   "titulo": [
+    "ESCALADA",
+    "PARACLIMBING"
+   ]
+  },
+  {
+   "id": "esgrima",
+   "pt-br": "Esgrima",
+   "en": "Fencing",
+   "es": "Esgrima",
+   "palavras_chave": [
+    114,
+    115
+   ],
+   "titulo": [
+    "ESGRIMA",
+    "FENCING"
+   ]
+  },
+  {
+   "id": "esports",
+   "pt-br": "Esportes eletrônicos",
+   "en": "Esports",
+   "es": "Deportes electrónicos",
+   "palavras_chave": [
+    177
+   ],
+   "titulo": [
+    "ESPORTS",
+    "E-SPORTS"
+   ]
+  },
+  {
+   "id": "esqui",
+   "pt-br": "Esqui",
+   "en": "Skiing",
+   "es": "Esquí",
+   "palavras_chave": [
+    72,
+    122,
+    123,
+    124,
+    125,
+    273,
+    274
+   ],
+   "titulo": [
+    "ESQUI",
+    "SKIING",
+    "SKIER",
+    "SKIERS",
+    "PARA ALPINE",
+    "PARA NORDIC"
+   ]
+  },
+  {
+   "id": "futebol-cegos",
+   "pt-br": "Futebol de cegos",
+   "en": "Blind football",
+   "es": "Fútbol para ciegos",
+   "palavras_chave": [
+    143
+   ],
+   "titulo": [
+    "FUTEBOL DE CEGOS",
+    "FUTEBOL DE 5",
+    "FUTEBOL 5",
+    "BLIND FOOTBALL",
+    "BLIND SOCCER",
+    "FUTBOL PARA CIEGOS"
+   ]
+  },
+  {
+   "id": "futebol-pc",
+   "pt-br": "Futebol PC (futebol de 7)",
+   "en": "CP football",
+   "es": "Fútbol PC",
+   "palavras_chave": [
+    144
+   ],
+   "titulo": [
+    "FUTEBOL DE 7",
+    "FUTEBOL 7",
+    "CP FOOTBALL",
+    "CP SOCCER"
+   ]
+  },
+  {
+   "id": "futebol-amputados",
+   "pt-br": "Futebol de amputados",
+   "en": "Amputee football",
+   "es": "Fútbol de amputados",
+   "palavras_chave": [
+    142
+   ],
+   "titulo": [
+    "FUTEBOL DE AMPUTADOS",
+    "AMPUTEE FOOTBALL",
+    "AMPUTEE SOCCER"
+   ]
+  },
+  {
+   "id": "futebol",
+   "pt-br": "Futebol e futsal",
+   "en": "Football and futsal",
+   "es": "Fútbol y futsal",
+   "palavras_chave": [
+    141,
+    145
+   ],
+   "titulo": [
+    "FUTSAL"
+   ]
+  },
+  {
+   "id": "powersoccer",
+   "pt-br": "Powersoccer",
+   "en": "Powerchair football",
+   "es": "Fútbol en silla motorizada",
+   "palavras_chave": [
+    239
+   ],
+   "titulo": [
+    "POWERSOCCER",
+    "POWERCHAIR FOOTBALL"
+   ]
+  },
+  {
+   "id": "ginastica",
+   "pt-br": "Ginástica",
+   "en": "Gymnastics",
+   "es": "Gimnasia",
+   "palavras_chave": [
+    147
+   ],
+   "titulo": []
+  },
+  {
+   "id": "goalball",
+   "pt-br": "Goalball",
+   "en": "Goalball",
+   "es": "Goalball",
+   "palavras_chave": [
+    148
+   ],
+   "titulo": [
+    "GOALBALL"
+   ]
+  },
+  {
+   "id": "golfe",
+   "pt-br": "Golfe e footgolf",
+   "en": "Golf and footgolf",
+   "es": "Golf y footgolf",
+   "palavras_chave": [
+    137,
+    149
+   ],
+   "titulo": [
+    "FOOTGOLF"
+   ]
+  },
+  {
+   "id": "halterofilismo",
+   "pt-br": "Halterofilismo (powerlifting)",
+   "en": "Powerlifting",
+   "es": "Halterofilia (powerlifting)",
+   "palavras_chave": [
+    153,
+    195,
+    238
+   ],
+   "titulo": [
+    "HALTEROFILISMO",
+    "POWERLIFTING",
+    "PARAPOWERLIFTING",
+    "PARA POWERLIFTING"
+   ]
+  },
+  {
+   "id": "handebol",
+   "pt-br": "Handebol",
+   "en": "Handball",
+   "es": "Balonmano",
+   "palavras_chave": [
+    155,
+    156
+   ],
+   "titulo": [
+    "HANDEBOL EM CADEIRA",
+    "WHEELCHAIR HANDBALL"
+   ]
+  },
+  {
+   "id": "hipismo",
+   "pt-br": "Hipismo",
+   "en": "Equestrian",
+   "es": "Hípica",
+   "palavras_chave": [
+    108,
+    157
+   ],
+   "titulo": [
+    "HIPISMO",
+    "PARA EQUESTRE",
+    "PARA-EQUESTRIAN",
+    "PARA EQUESTRIAN"
+   ]
+  },
+  {
+   "id": "hoquei",
+   "pt-br": "Hóquei",
+   "en": "Hockey",
+   "es": "Hockey",
+   "palavras_chave": [
+    160,
+    161
+   ],
+   "titulo": [
+    "HOQUEI",
+    "HOCKEY"
+   ]
+  },
+  {
+   "id": "judo",
+   "pt-br": "Judô",
+   "en": "Judo",
+   "es": "Judo",
+   "palavras_chave": [
+    186
+   ],
+   "titulo": [
+    "JUDO",
+    "JUDOCA",
+    "JUDOCAS",
+    "JUDOKA",
+    "JUDOKAS"
+   ]
+  },
+  {
+   "id": "kart",
+   "pt-br": "Kart",
+   "en": "Karting",
+   "es": "Karting",
+   "palavras_chave": [
+    188
+   ],
+   "titulo": []
+  },
+  {
+   "id": "lutas",
+   "pt-br": "Lutas e artes marciais",
+   "en": "Combat sports and martial arts",
+   "es": "Deportes de combate y artes marciales",
+   "palavras_chave": [
+    15,
+    42,
+    48,
+    173,
+    187,
+    189,
+    197
+   ],
+   "titulo": [
+    "ARTES MARCIAIS",
+    "MARTIAL ARTS",
+    "JIU-JITSU",
+    "KARATE",
+    "CAPOEIRA"
+   ]
+  },
+  {
+   "id": "natacao",
+   "pt-br": "Natação",
+   "en": "Swimming",
+   "es": "Natación",
+   "palavras_chave": [
+    208
+   ],
+   "titulo": [
+    "NATACAO",
+    "PARANATACAO",
+    "SWIMMING",
+    "SWIMMER",
+    "SWIMMERS",
+    "NATACION",
+    "NADADOR",
+    "NADADORES",
+    "NADADORA",
+    "NADADORAS"
+   ]
+  },
+  {
+   "id": "netball",
+   "pt-br": "Netball",
+   "en": "Netball",
+   "es": "Netball",
+   "palavras_chave": [
+    209
+   ],
+   "titulo": [
+    "NETBALL"
+   ]
+  },
+  {
+   "id": "patinacao",
+   "pt-br": "Patinação",
+   "en": "Skating",
+   "es": "Patinaje",
+   "palavras_chave": [
+    232
+   ],
+   "titulo": []
+  },
+  {
+   "id": "polybat",
+   "pt-br": "Polybat",
+   "en": "Polybat",
+   "es": "Polybat",
+   "palavras_chave": [
+    236
+   ],
+   "titulo": [
+    "POLYBAT"
+   ]
+  },
+  {
+   "id": "remo",
+   "pt-br": "Remo",
+   "en": "Rowing",
+   "es": "Remo",
+   "palavras_chave": [
+    218,
+    255
+   ],
+   "titulo": [
+    "PARARREMO",
+    "PARA REMO",
+    "PARA-REMO",
+    "PARA ROWING",
+    "PARA-ROWING",
+    "ROWING"
+   ]
+  },
+  {
+   "id": "rugby",
+   "pt-br": "Rugby",
+   "en": "Rugby",
+   "es": "Rugby",
+   "palavras_chave": [
+    259,
+    260,
+    261
+   ],
+   "titulo": [
+    "RUGBY"
+   ]
+  },
+  {
+   "id": "showdown",
+   "pt-br": "Showdown",
+   "en": "Showdown",
+   "es": "Showdown",
+   "palavras_chave": [
+    265
+   ],
+   "titulo": []
+  },
+  {
+   "id": "skate",
+   "pt-br": "Skate",
+   "en": "Skateboarding",
+   "es": "Skateboarding",
+   "palavras_chave": [
+    269,
+    271
+   ],
+   "titulo": [
+    "SKATEBOARD",
+    "SKATEBOARDING"
+   ]
+  },
+  {
+   "id": "snowboard",
+   "pt-br": "Snowboard",
+   "en": "Snowboard",
+   "es": "Snowboard",
+   "palavras_chave": [
+    219,
+    275
+   ],
+   "titulo": [
+    "SNOWBOARD"
+   ]
+  },
+  {
+   "id": "surfe",
+   "pt-br": "Surfe",
+   "en": "Surfing",
+   "es": "Surf",
+   "palavras_chave": [
+    284
+   ],
+   "titulo": [
+    "SURFE",
+    "PARASURF",
+    "SURFING"
+   ]
+  },
+  {
+   "id": "taekwondo",
+   "pt-br": "Taekwondo",
+   "en": "Taekwondo",
+   "es": "Taekwondo",
+   "palavras_chave": [
+    285
+   ],
+   "titulo": [
+    "TAEKWONDO",
+    "PARATAEKWONDO"
+   ]
+  },
+  {
+   "id": "tenis-mesa",
+   "pt-br": "Tênis de mesa",
+   "en": "Table tennis",
+   "es": "Tenis de mesa",
+   "palavras_chave": [
+    290
+   ],
+   "titulo": [
+    "TENIS DE MESA",
+    "TABLE TENNIS"
+   ]
+  },
+  {
+   "id": "tenis-cr",
+   "pt-br": "Tênis e tênis em cadeira de rodas",
+   "en": "Tennis and wheelchair tennis",
+   "es": "Tenis y tenis en silla de ruedas",
+   "palavras_chave": [
+    289,
+    291
+   ],
+   "titulo": [
+    "TENIS EM CADEIRA",
+    "WHEELCHAIR TENNIS",
+    "TENIS EN SILLA"
+   ]
+  },
+  {
+   "id": "tiro-arco",
+   "pt-br": "Tiro com arco",
+   "en": "Archery",
+   "es": "Tiro con arco",
+   "palavras_chave": [
+    221,
+    294
+   ],
+   "titulo": [
+    "TIRO COM ARCO",
+    "ARCHERY",
+    "TIRO CON ARCO"
+   ]
+  },
+  {
+   "id": "tiro-esportivo",
+   "pt-br": "Tiro esportivo",
+   "en": "Shooting",
+   "es": "Tiro deportivo",
+   "palavras_chave": [
+    222,
+    295
+   ],
+   "titulo": [
+    "TIRO ESPORTIVO",
+    "SHOOTING SPORT",
+    "PARA SHOOTING",
+    "PARA-SHOOTING"
+   ]
+  },
+  {
+   "id": "torball",
+   "pt-br": "Torball",
+   "en": "Torball",
+   "es": "Torball",
+   "palavras_chave": [
+    296
+   ],
+   "titulo": [
+    "TORBALL"
+   ]
+  },
+  {
+   "id": "triatlo",
+   "pt-br": "Triatlo",
+   "en": "Triathlon",
+   "es": "Triatlón",
+   "palavras_chave": [
+    220,
+    223,
+    300
+   ],
+   "titulo": [
+    "TRIATLO",
+    "PARATRIATLO",
+    "TRIATHLON",
+    "PARATRIATHLON"
+   ]
+  },
+  {
+   "id": "vela",
+   "pt-br": "Vela",
+   "en": "Sailing",
+   "es": "Vela",
+   "palavras_chave": [
+    304
+   ],
+   "titulo": [
+    "SAILING"
+   ]
+  },
+  {
+   "id": "volei-sentado",
+   "pt-br": "Vôlei sentado",
+   "en": "Sitting volleyball",
+   "es": "Voleibol sentado",
+   "palavras_chave": [
+    307
+   ],
+   "titulo": [
+    "VOLEI SENTADO",
+    "VOLEIBOL SENTADO",
+    "SITTING VOLLEYBALL",
+    "VOLEIBOL SENTADO"
+   ]
+  },
+  {
+   "id": "voleibol",
+   "pt-br": "Voleibol",
+   "en": "Volleyball",
+   "es": "Voleibol",
+   "palavras_chave": [
+    306,
+    308
+   ],
+   "titulo": []
+  },
+  {
+   "id": "xadrez",
+   "pt-br": "Xadrez",
+   "en": "Chess",
+   "es": "Ajedrez",
+   "palavras_chave": [
+    310
+   ],
+   "titulo": [
+    "XADREZ",
+    "CHESS",
+    "AJEDREZ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "_sobre": "Conteúdo da aba Sobre (projeto.html): história, linha do tempo, congressos, números, parcerias e o coordenador. Fonte: documentos do projeto (pasta documentos_historico, anos 1 a 3) e o Currículo Lattes do coordenador. Os números do repositório e da produção são calculados pelo gerador a partir da própria base.",
+ "pt-br": {
+  "historia_h": "Nossa história",
+  "historia": [
+   "O Paradesporto Brasil + Acessível nasceu em 2021, quando a UNIFESP, a partir do curso de Educação Física do Campus Baixada Santista, propôs à Secretaria Nacional de Paradesporto um projeto dentro do Programa de Educação Paradesportiva. A ideia era simples e ambiciosa: organizar, sistematizar e produzir materiais técnico-científicos que apoiassem professores e profissionais de Educação Física no atendimento à pessoa com deficiência por meio do paradesporto.",
+   "As atividades começaram em 2022, sob a coordenação do Prof. Dr. Ciro Winckler, com uma equipe multidisciplinar de docentes, bolsistas de graduação, pesquisadores, especialistas e intérpretes de Libras. Desde o início, o projeto apostou em três frentes: um repositório aberto com a produção sobre paradesporto, conteúdos acessíveis (manuais, vídeos, podcasts e lives com Libras e audiodescrição) e encontros científicos para reunir quem ensina, pesquisa e pratica o paradesporto no Brasil.",
+   "Com a renovação da parceria com o Ministério do Esporte, o projeto ampliou o repositório, publicou livros, realizou dois congressos nacionais com convidados internacionais e criou o Modelo de Desenvolvimento Paradesportivo, que descreve o percurso da pessoa com deficiência no esporte ao longo da vida."
+  ],
+  "tempo_h": "Linha do tempo",
+  "tempo": [
+   [
+    "2021",
+    "Proposta do projeto pela UNIFESP à Secretaria Nacional de Paradesporto, no Programa de Educação Paradesportiva."
+   ],
+   [
+    "2022",
+    "Início das atividades, primeiros manuais (Definindo o Paradesporto e Paradesporto: Modalidades e Conceitos) e o I Congresso Brasileiro de Pedagogia do Paradesporto, em outubro."
+   ],
+   [
+    "2023",
+    "Lançamento do livro Pedagogia do Paradesporto (620 páginas, 18 capítulos), do manual Entendendo a Classificação no Paradesporto, de lives, entrevistas e episódios de podcast com Libras. A parceria é renovada com o Ministério do Esporte."
+   ],
+   [
+    "2024",
+    "Encontros científicos mensais online (pedagogia, gestão, formação e avaliação), trilha preparatória e o II Congresso Brasileiro de Pedagogia do Paradesporto, na Reatech, em São Paulo, onde foi apresentado o Modelo de Desenvolvimento Paradesportivo. Começa uma nova etapa do projeto com o Ministério do Esporte."
+   ],
+   [
+    "2025",
+    "O repositório passa de 6.500 trabalhos e começa a adaptação de um aplicativo de atividade física para pessoas com deficiência, em português e Libras."
+   ]
+  ],
+  "congressos_h": "Congressos",
+  "congressos_lead": "Os congressos reúnem professores, pesquisadores, estudantes, atletas e gestores para discutir a pedagogia do paradesporto, sempre com interpretação em Libras.",
+  "congressos": [
+   {
+    "titulo": "I Congresso Brasileiro de Pedagogia do Paradesporto",
+    "quando": "Outubro de 2022",
+    "onde": "Presencial no SESC Santos (14 e 15/10) e online (20 a 22/10)",
+    "itens": [
+     "Oficinas de basquete 3x3 unificado, parasurfe, esportes em cadeira de rodas e ciclismo",
+     "Convidados internacionais do Canadá e da Austrália",
+     "Comissão científica com membros de várias regiões do Brasil, do Chile e de Portugal",
+     "Cerca de 44 trabalhos submetidos e anais com ISBN",
+     "Lançamento do Manual do Jogo Limpo, com a ABCD"
+    ]
+   },
+   {
+    "titulo": "II Congresso Brasileiro de Pedagogia do Paradesporto",
+    "quando": "21 e 22 de novembro de 2024",
+    "onde": "Expo São Paulo, durante a Reatech, com transmissão pelo YouTube",
+    "itens": [
+     "Tema: práticas paradesportivas por toda a vida",
+     "Realizado com o Comitê Paralímpico Brasileiro e o Ministério do Esporte",
+     "Trilha preparatória online: mulheres no paradesporto, TEA, avaliação e classificação",
+     "Cerca de 295 inscritos de 25 unidades da federação",
+     "82 resumos submetidos, com comunicações orais e vídeo-pôsteres"
+    ]
+   }
+  ],
+  "numeros_h": "O projeto em números",
+  "numeros_lead": "Dados atualizados com a base do repositório e os registros do projeto.",
+  "n_trab": [
+   "Repositório",
+   "trabalhos catalogados"
+  ],
+  "n_aut": [
+   "Autores",
+   "na galeria de autores"
+  ],
+  "n_pub": [
+   "Publicações",
+   "manuais, livros e anais na Produção"
+  ],
+  "n_cong": [
+   "Congressos",
+   "nacionais, com convidados internacionais"
+  ],
+  "n_ufs": [
+   "Unidades da federação",
+   "de onde vieram os inscritos no congresso de 2024"
+  ],
+  "n_resumos": [
+   "Trabalhos científicos",
+   "submetidos aos dois congressos"
+  ],
+  "parcerias_h": "Parcerias",
+  "parcerias_lead": "O projeto é feito em rede. Estas são algumas das instituições que participaram das ações ao longo dos anos.",
+  "parcerias": [
+   [
+    "Governo e gestão",
+    [
+     "Ministério do Esporte · Secretaria Nacional de Paradesporto",
+     "Fundação de Apoio à UNIFESP (FAP)",
+     "Instituto Inteligência Esportiva (UFPR)"
+    ]
+   ],
+   [
+    "Esporte",
+    [
+     "Comitê Paralímpico Brasileiro (CPB)",
+     "Comitê Brasileiro de Clubes Paralímpicos (CBCP)",
+     "Confederação Brasileira de Desportos de Deficientes Visuais (CBDV)",
+     "Associação Nacional de Desporto para Deficientes (ANDE)",
+     "Confederação Brasileira de Handebol (CBHb)",
+     "Special Olympics Brasil",
+     "Confederação Brasileira de Desportos de Surdos (CBDS)",
+     "Federação Nacional das APAEs",
+     "Autoridade Brasileira de Controle de Dopagem (ABCD)",
+     "Sociedade Brasileira de Atividade Motora Adaptada (SOBAMA)"
+    ]
+   ],
+   [
+    "Eventos e comunidade",
+    [
+     "SESC São Paulo · Santos",
+     "Reatech · Expo São Paulo",
+     "Federação Sul-americana de Atividade Física Adaptada (FESAFA)"
+    ]
+   ],
+   [
+    "Saúde e reabilitação",
+    [
+     "Rede Sarah",
+     "Rede Lucy Montoro"
+    ]
+   ],
+   [
+    "Universidades nas comissões científicas",
+    [
+     "UFPR",
+     "UNICAMP",
+     "UFMG",
+     "UFSC",
+     "UFES",
+     "UFAM",
+     "UEL",
+     "UFSCar",
+     "UFPE",
+     "UFG",
+     "UFS",
+     "UNESP",
+     "UFPI",
+     "UFNT",
+     "UERR",
+     "SENAC",
+     "Universidad del Bío-Bío (Chile)",
+     "Instituto Piaget (Portugal)"
+    ]
+   ]
+  ],
+  "ciro_h": "Prof. Dr. Ciro Winckler",
+  "ciro_cargo": "Coordenador do projeto",
+  "ciro": [
+   "Ciro Winckler de Oliveira Filho é Professor Titular da Universidade Federal de São Paulo (UNIFESP), atuando no curso de Graduação em Educação Física e no programa de pós-graduação stricto sensu em Ciências do Movimento Humano e Reabilitação. É mestre e doutor em Educação Física, na área de Atividade Física Adaptada e Saúde, pela Universidade Estadual de Campinas (UNICAMP).",
+   "Foi Coordenador Técnico de Atletismo do Comitê Paralímpico Brasileiro de 2004 a 2016 e Coordenador de Ciências do Esporte de 2017 a 2020. Seus estudos se concentram na Educação Física, com ênfase em Atividade Física Adaptada e no Esporte Paralímpico, buscando entender os processos de adaptação física e reabilitação de pessoas com deficiência e desenvolver estratégias para a prática esportiva.",
+   "É reconhecido por suas contribuições ao ensino e à pesquisa em Educação Física Adaptada e pela dedicação à inclusão e à qualidade de vida das pessoas com deficiência por meio da atividade física e do paradesporto."
+  ],
+  "ciro_destaques": [
+   [
+    "Professor Titular",
+    "UNIFESP"
+   ],
+   [
+    "Mestre e doutor",
+    "UNICAMP"
+   ],
+   [
+    "Atletismo · CPB",
+    "2004–2016"
+   ],
+   [
+    "Ciências do Esporte · CPB",
+    "2017–2020"
+   ]
+  ],
+  "ciro_fonte": "Fonte: Currículo Lattes."
+ },
+ "en": {
+  "historia_h": "Our story",
+  "historia": [
+   "Paradesporto Brasil + Acessível was born in 2021, when UNIFESP, through the Physical Education program at the Baixada Santista Campus, proposed a project to the National Secretariat for Parasport within the Parasport Education Program. The idea was simple and ambitious: to organize, systematize and produce technical and scientific materials to support Physical Education teachers and professionals in serving people with disabilities through parasport.",
+   "Activities began in 2022, coordinated by Prof. Dr. Ciro Winckler, with a multidisciplinary team of faculty, undergraduate fellows, researchers, specialists and Brazilian Sign Language (Libras) interpreters. From the start, the project focused on three fronts: an open repository of parasport research, accessible content (manuals, videos, podcasts and live streams with Libras and audio description) and scientific meetings bringing together those who teach, research and practice parasport in Brazil.",
+   "With the renewal of the partnership with the Ministry of Sport, the project expanded the repository, published books, held two national congresses with international guests and created the Parasport Development Model, which describes the journey of people with disabilities in sport throughout life."
+  ],
+  "tempo_h": "Timeline",
+  "tempo": [
+   [
+    "2021",
+    "UNIFESP proposes the project to the National Secretariat for Parasport, within the Parasport Education Program."
+   ],
+   [
+    "2022",
+    "Activities begin, first manuals (Defining Parasport and Parasport: Sports and Concepts) and the 1st Brazilian Congress on Parasport Pedagogy, in October."
+   ],
+   [
+    "2023",
+    "Launch of the book Parasport Pedagogy (620 pages, 18 chapters), the manual Understanding Classification in Parasport, live streams, interviews and podcast episodes with Libras. The partnership is renewed with the Ministry of Sport."
+   ],
+   [
+    "2024",
+    "Monthly online scientific meetings (pedagogy, management, training and assessment), a preparatory track and the 2nd Brazilian Congress on Parasport Pedagogy, at Reatech, São Paulo, where the Parasport Development Model was presented. A new phase of the project begins with the Ministry of Sport."
+   ],
+   [
+    "2025",
+    "The repository surpasses 6,500 works and the adaptation of a physical activity app for people with disabilities, in Portuguese and Libras, gets under way."
+   ]
+  ],
+  "congressos_h": "Congresses",
+  "congressos_lead": "The congresses bring together teachers, researchers, students, athletes and managers to discuss parasport pedagogy, always with Libras interpretation.",
+  "congressos": [
+   {
+    "titulo": "1st Brazilian Congress on Parasport Pedagogy",
+    "quando": "October 2022",
+    "onde": "In person at SESC Santos (Oct 14–15) and online (Oct 20–22)",
+    "itens": [
+     "Workshops on unified 3x3 basketball, para surfing, wheelchair sports and cycling",
+     "International guests from Canada and Australia",
+     "Scientific committee with members from several regions of Brazil, Chile and Portugal",
+     "About 44 submitted papers and proceedings with ISBN",
+     "Launch of the Fair Play Manual, with ABCD"
+    ]
+   },
+   {
+    "titulo": "2nd Brazilian Congress on Parasport Pedagogy",
+    "quando": "November 21–22, 2024",
+    "onde": "Expo São Paulo, during Reatech, streamed on YouTube",
+    "itens": [
+     "Theme: parasport practices throughout life",
+     "Held with the Brazilian Paralympic Committee and the Ministry of Sport",
+     "Online preparatory track: women in parasport, autism (ASD), assessment and classification",
+     "About 295 registrants from 25 Brazilian states",
+     "82 submitted abstracts, with oral presentations and video posters"
+    ]
+   }
+  ],
+  "numeros_h": "The project in numbers",
+  "numeros_lead": "Figures updated from the repository database and the project records.",
+  "n_trab": [
+   "Repository",
+   "catalogued works"
+  ],
+  "n_aut": [
+   "Authors",
+   "in the authors gallery"
+  ],
+  "n_pub": [
+   "Publications",
+   "manuals, books and proceedings in Production"
+  ],
+  "n_cong": [
+   "Congresses",
+   "national, with international guests"
+  ],
+  "n_ufs": [
+   "Brazilian states",
+   "where 2024 congress registrants came from"
+  ],
+  "n_resumos": [
+   "Scientific papers",
+   "submitted to the two congresses"
+  ],
+  "parcerias_h": "Partnerships",
+  "parcerias_lead": "The project works as a network. These are some of the institutions that took part in its actions over the years.",
+  "parcerias": [
+   [
+    "Government and management",
+    [
+     "Ministry of Sport · National Secretariat for Parasport",
+     "UNIFESP Support Foundation (FAP)",
+     "Instituto Inteligência Esportiva (UFPR)"
+    ]
+   ],
+   [
+    "Sport",
+    [
+     "Brazilian Paralympic Committee (CPB)",
+     "Brazilian Committee of Paralympic Clubs (CBCP)",
+     "Brazilian Confederation of Sports for the Visually Impaired (CBDV)",
+     "National Association of Sport for the Disabled (ANDE)",
+     "Brazilian Handball Confederation (CBHb)",
+     "Special Olympics Brazil",
+     "Brazilian Deaf Sports Confederation (CBDS)",
+     "National Federation of APAEs",
+     "Brazilian Doping Control Authority (ABCD)",
+     "Brazilian Society of Adapted Motor Activity (SOBAMA)"
+    ]
+   ],
+   [
+    "Events and community",
+    [
+     "SESC São Paulo · Santos",
+     "Reatech · Expo São Paulo",
+     "South American Federation of Adapted Physical Activity (FESAFA)"
+    ]
+   ],
+   [
+    "Health and rehabilitation",
+    [
+     "Rede Sarah",
+     "Rede Lucy Montoro"
+    ]
+   ],
+   [
+    "Universities on the scientific committees",
+    [
+     "UFPR",
+     "UNICAMP",
+     "UFMG",
+     "UFSC",
+     "UFES",
+     "UFAM",
+     "UEL",
+     "UFSCar",
+     "UFPE",
+     "UFG",
+     "UFS",
+     "UNESP",
+     "UFPI",
+     "UFNT",
+     "UERR",
+     "SENAC",
+     "Universidad del Bío-Bío (Chile)",
+     "Instituto Piaget (Portugal)"
+    ]
+   ]
+  ],
+  "ciro_h": "Prof. Dr. Ciro Winckler",
+  "ciro_cargo": "Project coordinator",
+  "ciro": [
+   "Ciro Winckler de Oliveira Filho is a Full Professor at the Federal University of São Paulo (UNIFESP), teaching in the undergraduate Physical Education program and in the graduate program in Human Movement Sciences and Rehabilitation. He holds a master's degree and a PhD in Physical Education, in the area of Adapted Physical Activity and Health, from the State University of Campinas (UNICAMP).",
+   "He was Technical Coordinator of Athletics at the Brazilian Paralympic Committee from 2004 to 2016 and Sport Sciences Coordinator from 2017 to 2020. His work focuses on Physical Education, with emphasis on Adapted Physical Activity and Paralympic Sport, seeking to understand the physical adaptation and rehabilitation of people with disabilities and to develop strategies for sport practice.",
+   "He is recognized for his contributions to teaching and research in Adapted Physical Education and for his dedication to the inclusion and quality of life of people with disabilities through physical activity and parasport."
+  ],
+  "ciro_destaques": [
+   [
+    "Full Professor",
+    "UNIFESP"
+   ],
+   [
+    "MSc and PhD",
+    "UNICAMP"
+   ],
+   [
+    "Athletics · CPB",
+    "2004–2016"
+   ],
+   [
+    "Sport Sciences · CPB",
+    "2017–2020"
+   ]
+  ],
+  "ciro_fonte": "Source: Lattes CV (in Portuguese)."
+ },
+ "es": {
+  "historia_h": "Nuestra historia",
+  "historia": [
+   "Paradesporto Brasil + Acessível nació en 2021, cuando la UNIFESP, a partir de la carrera de Educación Física del Campus Baixada Santista, propuso a la Secretaría Nacional de Paradeporte un proyecto dentro del Programa de Educación Paradeportiva. La idea era sencilla y ambiciosa: organizar, sistematizar y producir materiales técnico-científicos para apoyar a docentes y profesionales de Educación Física en la atención a la persona con discapacidad a través del paradeporte.",
+   "Las actividades comenzaron en 2022, bajo la coordinación del Prof. Dr. Ciro Winckler, con un equipo multidisciplinario de docentes, becarios de grado, investigadores, especialistas e intérpretes de lengua de señas brasileña (Libras). Desde el inicio, el proyecto apostó por tres frentes: un repositorio abierto con la producción sobre paradeporte, contenidos accesibles (manuales, videos, podcasts y transmisiones en vivo con Libras y audiodescripción) y encuentros científicos para reunir a quienes enseñan, investigan y practican el paradeporte en Brasil.",
+   "Con la renovación de la alianza con el Ministerio del Deporte, el proyecto amplió el repositorio, publicó libros, realizó dos congresos nacionales con invitados internacionales y creó el Modelo de Desarrollo Paradeportivo, que describe el recorrido de la persona con discapacidad en el deporte a lo largo de la vida."
+  ],
+  "tempo_h": "Línea de tiempo",
+  "tempo": [
+   [
+    "2021",
+    "La UNIFESP propone el proyecto a la Secretaría Nacional de Paradeporte, en el Programa de Educación Paradeportiva."
+   ],
+   [
+    "2022",
+    "Inicio de las actividades, primeros manuales (Definiendo el Paradeporte y Paradeporte: Modalidades y Conceptos) y el I Congreso Brasileño de Pedagogía del Paradeporte, en octubre."
+   ],
+   [
+    "2023",
+    "Lanzamiento del libro Pedagogía del Paradeporte (620 páginas, 18 capítulos), del manual Entendiendo la Clasificación en el Paradeporte, de transmisiones en vivo, entrevistas y episodios de podcast con Libras. La alianza se renueva con el Ministerio del Deporte."
+   ],
+   [
+    "2024",
+    "Encuentros científicos mensuales en línea (pedagogía, gestión, formación y evaluación), una ruta preparatoria y el II Congreso Brasileño de Pedagogía del Paradeporte, en la Reatech, São Paulo, donde se presentó el Modelo de Desarrollo Paradeportivo. Comienza una nueva etapa del proyecto con el Ministerio del Deporte."
+   ],
+   [
+    "2025",
+    "El repositorio supera los 6.500 trabajos y comienza la adaptación de una app de actividad física para personas con discapacidad, en portugués y Libras."
+   ]
+  ],
+  "congressos_h": "Congresos",
+  "congressos_lead": "Los congresos reúnen a docentes, investigadores, estudiantes, atletas y gestores para discutir la pedagogía del paradeporte, siempre con interpretación en Libras.",
+  "congressos": [
+   {
+    "titulo": "I Congreso Brasileño de Pedagogía del Paradeporte",
+    "quando": "Octubre de 2022",
+    "onde": "Presencial en el SESC Santos (14 y 15/10) y en línea (20 a 22/10)",
+    "itens": [
+     "Talleres de baloncesto 3x3 unificado, parasurf, deportes en silla de ruedas y ciclismo",
+     "Invitados internacionales de Canadá y Australia",
+     "Comité científico con miembros de varias regiones de Brasil, de Chile y de Portugal",
+     "Cerca de 44 trabajos enviados y actas con ISBN",
+     "Lanzamiento del Manual del Juego Limpio, con la ABCD"
+    ]
+   },
+   {
+    "titulo": "II Congreso Brasileño de Pedagogía del Paradeporte",
+    "quando": "21 y 22 de noviembre de 2024",
+    "onde": "Expo São Paulo, durante la Reatech, con transmisión por YouTube",
+    "itens": [
+     "Tema: prácticas paradeportivas a lo largo de la vida",
+     "Realizado con el Comité Paralímpico Brasileño y el Ministerio del Deporte",
+     "Ruta preparatoria en línea: mujeres en el paradeporte, TEA, evaluación y clasificación",
+     "Cerca de 295 inscritos de 25 estados brasileños",
+     "82 resúmenes enviados, con comunicaciones orales y videopósteres"
+    ]
+   }
+  ],
+  "numeros_h": "El proyecto en números",
+  "numeros_lead": "Datos actualizados con la base del repositorio y los registros del proyecto.",
+  "n_trab": [
+   "Repositorio",
+   "trabajos catalogados"
+  ],
+  "n_aut": [
+   "Autores",
+   "en la galería de autores"
+  ],
+  "n_pub": [
+   "Publicaciones",
+   "manuales, libros y actas en Producción"
+  ],
+  "n_cong": [
+   "Congresos",
+   "nacionales, con invitados internacionales"
+  ],
+  "n_ufs": [
+   "Estados brasileños",
+   "de donde vinieron los inscritos del congreso de 2024"
+  ],
+  "n_resumos": [
+   "Trabajos científicos",
+   "enviados a los dos congresos"
+  ],
+  "parcerias_h": "Alianzas",
+  "parcerias_lead": "El proyecto se hace en red. Estas son algunas de las instituciones que participaron en sus acciones a lo largo de los años.",
+  "parcerias": [
+   [
+    "Gobierno y gestión",
+    [
+     "Ministerio del Deporte · Secretaría Nacional de Paradeporte",
+     "Fundación de Apoyo a la UNIFESP (FAP)",
+     "Instituto Inteligência Esportiva (UFPR)"
+    ]
+   ],
+   [
+    "Deporte",
+    [
+     "Comité Paralímpico Brasileño (CPB)",
+     "Comité Brasileño de Clubes Paralímpicos (CBCP)",
+     "Confederación Brasileña de Deportes para Personas con Discapacidad Visual (CBDV)",
+     "Asociación Nacional de Deporte para Personas con Discapacidad (ANDE)",
+     "Confederación Brasileña de Balonmano (CBHb)",
+     "Special Olympics Brasil",
+     "Confederación Brasileña de Deportes de Sordos (CBDS)",
+     "Federación Nacional de las APAEs",
+     "Autoridad Brasileña de Control del Dopaje (ABCD)",
+     "Sociedad Brasileña de Actividad Motora Adaptada (SOBAMA)"
+    ]
+   ],
+   [
+    "Eventos y comunidad",
+    [
+     "SESC São Paulo · Santos",
+     "Reatech · Expo São Paulo",
+     "Federación Sudamericana de Actividad Física Adaptada (FESAFA)"
+    ]
+   ],
+   [
+    "Salud y rehabilitación",
+    [
+     "Rede Sarah",
+     "Rede Lucy Montoro"
+    ]
+   ],
+   [
+    "Universidades en los comités científicos",
+    [
+     "UFPR",
+     "UNICAMP",
+     "UFMG",
+     "UFSC",
+     "UFES",
+     "UFAM",
+     "UEL",
+     "UFSCar",
+     "UFPE",
+     "UFG",
+     "UFS",
+     "UNESP",
+     "UFPI",
+     "UFNT",
+     "UERR",
+     "SENAC",
+     "Universidad del Bío-Bío (Chile)",
+     "Instituto Piaget (Portugal)"
+    ]
+   ]
+  ],
+  "ciro_h": "Prof. Dr. Ciro Winckler",
+  "ciro_cargo": "Coordinador del proyecto",
+  "ciro": [
+   "Ciro Winckler de Oliveira Filho es Profesor Titular de la Universidad Federal de São Paulo (UNIFESP), en la carrera de grado en Educación Física y en el programa de posgrado en Ciencias del Movimiento Humano y Rehabilitación. Es magíster y doctor en Educación Física, en el área de Actividad Física Adaptada y Salud, por la Universidad Estatal de Campinas (UNICAMP).",
+   "Fue Coordinador Técnico de Atletismo del Comité Paralímpico Brasileño de 2004 a 2016 y Coordinador de Ciencias del Deporte de 2017 a 2020. Sus estudios se centran en la Educación Física, con énfasis en la Actividad Física Adaptada y el Deporte Paralímpico, buscando comprender los procesos de adaptación física y rehabilitación de las personas con discapacidad y desarrollar estrategias para la práctica deportiva.",
+   "Es reconocido por sus contribuciones a la enseñanza y la investigación en Educación Física Adaptada y por su dedicación a la inclusión y la calidad de vida de las personas con discapacidad a través de la actividad física y el paradeporte."
+  ],
+  "ciro_destaques": [
+   [
+    "Profesor Titular",
+    "UNIFESP"
+   ],
+   [
+    "Magíster y doctor",
+    "UNICAMP"
+   ],
+   [
+    "Atletismo · CPB",
+    "2004–2016"
+   ],
+   [
+    "Ciencias del Deporte · CPB",
+    "2017–2020"
+   ]
+  ],
+  "ciro_fonte": "Fuente: Currículo Lattes (en portugués)."
+ }
+}

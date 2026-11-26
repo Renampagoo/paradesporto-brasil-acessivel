@@ -1,0 +1,145 @@
+{
+ "_sobre": "Tipos de deficiência do painel do repositório. Mesma regra de modalidades.json: palavra-chave (ids de palavras_chave.csv) OU termo no título (sem acento, palavra inteira).",
+ "deficiencias": [
+  {
+   "id": "visual",
+   "pt-br": "Deficiência visual",
+   "en": "Visual impairment",
+   "es": "Discapacidad visual",
+   "palavras_chave": [
+    4,
+    20,
+    51,
+    84
+   ],
+   "titulo": [
+    "DEFICIENCIA VISUAL",
+    "DEFICIENTES VISUAIS",
+    "CEGO",
+    "CEGOS",
+    "CEGUEIRA",
+    "BAIXA VISAO",
+    "VISUAL IMPAIRMENT",
+    "VISUALLY IMPAIRED",
+    "BLIND",
+    "BLINDNESS",
+    "LOW VISION",
+    "DISCAPACIDAD VISUAL",
+    "CIEGOS"
+   ]
+  },
+  {
+   "id": "auditiva",
+   "pt-br": "Deficiência auditiva e surdez",
+   "en": "Hearing impairment and deafness",
+   "es": "Discapacidad auditiva y sordera",
+   "palavras_chave": [
+    80,
+    184,
+    196,
+    281,
+    282
+   ],
+   "titulo": [
+    "DEFICIENCIA AUDITIVA",
+    "SURDO",
+    "SURDOS",
+    "SURDEZ",
+    "DEAF",
+    "DEAFNESS",
+    "HEARING IMPAIRMENT",
+    "HEARING IMPAIRED",
+    "DEAFLYMPICS",
+    "SORDOS"
+   ]
+  },
+  {
+   "id": "fisica",
+   "pt-br": "Deficiência física",
+   "en": "Physical impairment",
+   "es": "Discapacidad física",
+   "palavras_chave": [
+    5,
+    43,
+    81,
+    193,
+    231,
+    246
+   ],
+   "titulo": [
+    "DEFICIENCIA FISICA",
+    "DEFICIENTES FISICOS",
+    "AMPUTADO",
+    "AMPUTADOS",
+    "AMPUTEE",
+    "AMPUTEES",
+    "AMPUTATION",
+    "LESAO MEDULAR",
+    "LESADOS MEDULARES",
+    "SPINAL CORD INJURY",
+    "PARALISIA CEREBRAL",
+    "CEREBRAL PALSY",
+    "CADEIRA DE RODAS",
+    "WHEELCHAIR",
+    "PHYSICAL IMPAIRMENT",
+    "PHYSICAL DISABILITY",
+    "DISCAPACIDAD FISICA"
+   ]
+  },
+  {
+   "id": "intelectual",
+   "pt-br": "Deficiência intelectual",
+   "en": "Intellectual disability",
+   "es": "Discapacidad intelectual",
+   "palavras_chave": [
+    82,
+    211,
+    266
+   ],
+   "titulo": [
+    "DEFICIENCIA INTELECTUAL",
+    "INTELLECTUAL DISABILITY",
+    "INTELLECTUAL DISABILITIES",
+    "INTELLECTUAL IMPAIRMENT",
+    "SINDROME DE DOWN",
+    "DOWN SYNDROME",
+    "SPECIAL OLYMPICS",
+    "OLIMPIADAS ESPECIAIS",
+    "DISCAPACIDAD INTELECTUAL"
+   ]
+  },
+  {
+   "id": "tea",
+   "pt-br": "Transtorno do espectro autista",
+   "en": "Autism spectrum disorder",
+   "es": "Trastorno del espectro autista",
+   "palavras_chave": [
+    23,
+    311,
+    312
+   ],
+   "titulo": [
+    "AUTISMO",
+    "AUTISTA",
+    "AUTISTAS",
+    "AUTISM",
+    "AUTISTIC",
+    "TEA",
+    "ASD"
+   ]
+  },
+  {
+   "id": "multipla",
+   "pt-br": "Deficiências múltiplas",
+   "en": "Multiple disabilities",
+   "es": "Discapacidades múltiples",
+   "palavras_chave": [
+    85
+   ],
+   "titulo": [
+    "DEFICIENCIAS MULTIPLAS",
+    "MULTIPLE DISABILITIES"
+   ]
+  }
+ ]
+}

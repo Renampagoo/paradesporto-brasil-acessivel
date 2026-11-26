@@ -1,0 +1,938 @@
+{
+ "total": 6573,
+ "status": {
+  "ok": 5548,
+  "aviso": 1005,
+  "erro": 20
+ },
+ "registros_com_problema": 1025,
+ "regras": [
+  {
+   "cod": "E01",
+   "grav": "erro",
+   "nome": "Sem título",
+   "explica": "O campo título está vazio.",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E02",
+   "grav": "erro",
+   "nome": "Registro de teste",
+   "explica": "Título ou autor indica cadastro de teste (ex.: HITMAN, TESTE).",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E03",
+   "grav": "erro",
+   "nome": "Sem autor",
+   "explica": "Nenhum autor cadastrado.",
+   "n": 7,
+   "exemplos": [
+    {
+     "id": 2560,
+     "t": "DIAGNÓSTICO DO POTENCIAL GENÉTICO DE ATLETAS DE CANOAGEM DE VELOCIDADE",
+     "d": ""
+    },
+    {
+     "id": 2718,
+     "t": "PEDAGOGIA DO PARADESPORTO EPUB",
+     "d": ""
+    },
+    {
+     "id": 2736,
+     "t": "PROGRAMA DE FORMAÇÃO DE COLEGAS TUTORES: A TUTORIA NO PROCESSO DE INCLUSÃO ESCOLAR NAS AULAS DE EDUCAÇÃO FÍSIC",
+     "d": ""
+    },
+    {
+     "id": 4641,
+     "t": "REGRAS OFICIAIS VOLEIBOL DE PRAIA EM PÉ",
+     "d": ""
+    },
+    {
+     "id": 4642,
+     "t": "REGRAS OFICIAIS VOLEIBOL SENTADO",
+     "d": ""
+    },
+    {
+     "id": 5073,
+     "t": "ERGO1: NOVO PROTÓTIPO PARA CONDICIONAMENTO FÍSICO DE CADEIRANTES E PARATLETAS",
+     "d": ""
+    },
+    {
+     "id": 5168,
+     "t": "OLYMPIC GAMES IMPACT (OGI) STUDY - RIO 2016. RELATÓRIO INICIAL (R1) DO ESTUDO DOS IMPACTOS E DO LEGADO DOS JOG",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "cod": "E04",
+   "grav": "erro",
+   "nome": "Autores divergentes",
+   "explica": "A lista de autores do registro não bate com o texto de autores.",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E05",
+   "grav": "erro",
+   "nome": "Autor repetido",
+   "explica": "O mesmo autor aparece duas vezes no registro.",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 3465,
+     "t": "SOURCE VARIATIONS OF ATMOSPHERIC PARTICLES IN RESPONSE TO CONTROL MEASURES IN NORTHERN CHINA DURING 2022 WINTE",
+     "d": "LI H"
+    }
+   ]
+  },
+  {
+   "cod": "E06",
+   "grav": "erro",
+   "nome": "Ano impossível",
+   "explica": "Ano no futuro ou anterior a 1950.",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E07",
+   "grav": "erro",
+   "nome": "Páginas invertidas",
+   "explica": "Página inicial maior que a final (ex.: 120-35).",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 1301,
+     "t": "MODIFICATION OF THE WHEELCHAIR SPORTS DANCE CLASSIFICATION SYSTEM FOR A FAIR COMPETITION",
+     "d": "975-680"
+    }
+   ]
+  },
+  {
+   "cod": "E08",
+   "grav": "erro",
+   "nome": "ISBN inválido",
+   "explica": "O dígito verificador ou o tamanho do ISBN não confere.",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 2384,
+     "t": "EQUINOTERAPIA PARA FOMENTAR EL DESARROLLO PSICOMOTOR EN NIÑOS PREESCOLARES CON SÍNDROME DE DOWN",
+     "d": "978-99-40000-000"
+    }
+   ]
+  },
+  {
+   "cod": "E09",
+   "grav": "erro",
+   "nome": "Link malformado",
+   "explica": "O endereço não começa com http(s):// ou tem espaços.",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E10",
+   "grav": "erro",
+   "nome": "Tipo inexistente",
+   "explica": "O tipo de trabalho não existe na tabela de tipos.",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E11",
+   "grav": "erro",
+   "nome": "Palavra-chave inexistente",
+   "explica": "Uma palavra-chave ligada ao registro não existe na tabela.",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "E12",
+   "grav": "erro",
+   "nome": "Provável duplicata",
+   "explica": "Mesmo título, mesmo ano e mesmo primeiro autor de outro registro.",
+   "n": 10,
+   "exemplos": [
+    {
+     "id": 229,
+     "t": "AVALIAÇÃO NUTRICIONAL DE PESSOAS COM DEFICIÊNCIA PRATICANTES DE NATAÇÃO",
+     "d": "mesmo que nº 5944"
+    },
+    {
+     "id": 5944,
+     "t": "AVALIAÇÃO NUTRICIONAL DE PESSOAS COM DEFICIÊNCIA PRATICANTES DE NATAÇÃO",
+     "d": "mesmo que nº 229"
+    },
+    {
+     "id": 563,
+     "t": "O PROTAGONISMO DE PESSOAS COM DEFICIÊNCIA INTELECTUAL NO PROCESSO DE ENSINO-APRENDIZAGEM DA CAPOEIRA",
+     "d": "mesmo que nº 4201"
+    },
+    {
+     "id": 4201,
+     "t": "O PROTAGONISMO DE PESSOAS COM DEFICIÊNCIA INTELECTUAL NO PROCESSO DE ENSINO-APRENDIZAGEM DA CAPOEIRA",
+     "d": "mesmo que nº 563"
+    },
+    {
+     "id": 1574,
+     "t": "O MOVIMENTO MILITAR PARALÍMPICO NO BRASIL",
+     "d": "mesmo que nº 5236"
+    },
+    {
+     "id": 5236,
+     "t": "O MOVIMENTO MILITAR PARALÍMPICO NO BRASIL",
+     "d": "mesmo que nº 1574"
+    },
+    {
+     "id": 4395,
+     "t": "THE IMPACT OF THE COVID-19 PANDEMIC ON DIET, FITNESS, AND SEDENTARY BEHAVIOUR OF ELITE PARA-ATHLETES",
+     "d": "mesmo que nº 5440"
+    },
+    {
+     "id": 5440,
+     "t": "THE IMPACT OF THE COVID-19 PANDEMIC ON DIET, FITNESS, AND SEDENTARY BEHAVIOUR OF ELITE PARA-ATHLETES",
+     "d": "mesmo que nº 4395"
+    },
+    {
+     "id": 4584,
+     "t": "How does the ball influence the performance of change of direction and sprint tests in para-footballers with b",
+     "d": "mesmo que nº 6027"
+    },
+    {
+     "id": 6027,
+     "t": "HOW DOES THE BALL INFLUENCE THE PERFORMANCE OF CHANGE OF DIRECTION AND SPRINT TESTS IN PARA-FOOTBALLERS WITH B",
+     "d": "mesmo que nº 4584"
+    }
+   ]
+  },
+  {
+   "cod": "E13",
+   "grav": "erro",
+   "nome": "Caracteres corrompidos",
+   "explica": "Texto com acentuação quebrada (ex.: Ã§, Ã£, �).",
+   "n": 0,
+   "exemplos": []
+  },
+  {
+   "cod": "A01",
+   "grav": "aviso",
+   "nome": "Sem data",
+   "explica": "Ano vazio ou s/d.",
+   "n": 31,
+   "exemplos": [
+    {
+     "id": 4088,
+     "t": "RE-PRESENTING PARA-SPORT BODIES: DISABILITY & THE CULTURAL LEGACY OF THE PARALYMPICS",
+     "d": ""
+    },
+    {
+     "id": 4092,
+     "t": "SITTING VOLLEYBALL SESSION PLAN ONE",
+     "d": ""
+    },
+    {
+     "id": 4101,
+     "t": "SITTING VOLLEYBALL SESSION PLAN TWO",
+     "d": ""
+    },
+    {
+     "id": 4102,
+     "t": "SITTING VOLLEYBALL SESSION PLAN THREE",
+     "d": ""
+    },
+    {
+     "id": 4103,
+     "t": "SITTING VOLLEYBALL SESSION PLAN FOUR",
+     "d": ""
+    },
+    {
+     "id": 4104,
+     "t": "SITTING VOLLEYBALL SESSION PLAN FIVE",
+     "d": ""
+    },
+    {
+     "id": 4105,
+     "t": "SITTING VOLLEYBALL SESSION PLAN SIX",
+     "d": ""
+    },
+    {
+     "id": 4106,
+     "t": "PHYSICAL ACTIVITIES FOR VISUALLY IMPAIRED YOUTH",
+     "d": ""
+    },
+    {
+     "id": 4163,
+     "t": "SPORT PSYCHOLOGY CONSULTING WITH ATHLETES WITH DISABILITIES",
+     "d": ""
+    },
+    {
+     "id": 4418,
+     "t": "DANÇA INCLUSIVA PARA UM PARALISADO CEREBRAL",
+     "d": ""
+    },
+    {
+     "id": 4419,
+     "t": "SER VOLUNTÁRIO NUM MEGA EVENTO DESPORTIVO - MOTIVAÇÕES, EXPETATIVAS E LEGADO! (O CASO DOS JOGOS OLÍMPICOS E PA",
+     "d": ""
+    },
+    {
+     "id": 4586,
+     "t": "ORIENTAÇÃO DE SAÚDE PARA CADEIRANTES",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "cod": "A02",
+   "grav": "aviso",
+   "nome": "Sem palavra-chave",
+   "explica": "Nenhuma palavra-chave: o trabalho não aparece na navegação por tema.",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 6606,
+     "t": "Jogos de Precisão: Golf-7 na abordagem STEM e conceito de DUA",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "cod": "A03",
+   "grav": "aviso",
+   "nome": "Sem fonte",
+   "explica": "Campo 'publicado por' (revista, evento, editora) vazio.",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 3776,
+     "t": "DRAG FORCES IN PARALYMPIC SWIMMING",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "cod": "A04",
+   "grav": "aviso",
+   "nome": "Artigo sem volume ou páginas",
+   "explica": "Artigo de revista sem volume e/ou páginas.",
+   "n": 360,
+   "exemplos": [
+    {
+     "id": 24,
+     "t": "A DANÇA E O DEFICIENTE AUDITIVO",
+     "d": "sem volume"
+    },
+    {
+     "id": 97,
+     "t": "A INFLUÊNCIA DA GINÁSTICA OLÍMPICA SOBRE O EQUILÍBRIO DINÂMICO EM ALUNOS DEFICIENTES MENTAIS",
+     "d": "sem volume"
+    },
+    {
+     "id": 134,
+     "t": "I TRY AND BE AS ATHLETIC LIKE, FORGET THE OTHER SIDE OF ME : CONSTRUCTIONS OF ELITE FEMALE WHEELCHAIR ATHLETES",
+     "d": "sem volume"
+    },
+    {
+     "id": 135,
+     "t": "FAZER DANÇA E FAZER COM DANÇA: PERSPECTIVAS ESTÉTICAS PARA OS CORPOS ESPECIAIS QUE DANÇAM.",
+     "d": "sem volume"
+    },
+    {
+     "id": 136,
+     "t": "ASPECTOS NUTRICIONAIS DO JOGADOR DE FUTEBOL DE AMPUTADOS",
+     "d": "sem volume"
+    },
+    {
+     "id": 137,
+     "t": "A DANÇA NA EDUCAÇÃO DE SURDOS: UM CAMINHO PARA A INCLUSÃO",
+     "d": "sem volume"
+    },
+    {
+     "id": 277,
+     "t": "PERFORMANCE OF BALANCE BEAM TASK OF K.T.K. BY PEOPLE WITH INTELLECTUAL DISABILITY",
+     "d": "sem volume"
+    },
+    {
+     "id": 338,
+     "t": "PROJETO SÁBADO NO CAMPUS: ESPORTES ADAPTADOS E O GOALBALL NA FORMAÇÃO ACADÊMICA",
+     "d": "sem volume"
+    },
+    {
+     "id": 342,
+     "t": "SPORTS TOURIST'S PERCEPTIONS TOWARD THE 2009 TAIPEI DEAFLYMPICS: A STRUCTURAL EQUATION MODELING APPROACH",
+     "d": "sem volume"
+    },
+    {
+     "id": 589,
+     "t": "COMPARAÇÃO DA FLEXIBILIDADE ATIVA E PASSIVA EM JOGADORES DE FUTEBOL PARA AMPUTADOS",
+     "d": "sem volume"
+    },
+    {
+     "id": 590,
+     "t": "MORPHOLOGICAL CHARACTERISTICS OF TABLE TENNIS PLAYERS WITH SPINAL CORD INJURY",
+     "d": "sem volume"
+    },
+    {
+     "id": 591,
+     "t": "THE PARALYMPIC FEMALE ATHLETE",
+     "d": "sem volume"
+    }
+   ]
+  },
+  {
+   "cod": "A05",
+   "grav": "aviso",
+   "nome": "Livro sem ISBN",
+   "explica": "Livro ou capítulo sem ISBN (manuais e itens conferidos como 'sem ISBN, não se aplica' não entram).",
+   "n": 165,
+   "exemplos": [
+    {
+     "id": 56,
+     "t": "NUTRITION IN EXERCISE AND SPORT",
+     "d": "Livro"
+    },
+    {
+     "id": 96,
+     "t": "NUTRITIONAL APPLICATIONS IN EXERCISE AND SPORT",
+     "d": "Livro"
+    },
+    {
+     "id": 119,
+     "t": "RELATIONSHIPS BETWEEN INTERNATIONAL SPORT FEDERATIONS AND INTERNATIONAL DISABILITY SPORT - DRS",
+     "d": "Livro"
+    },
+    {
+     "id": 189,
+     "t": "ATHLETE AS ANTHROPOLOGIST, ANTHROPOLOGIST AS ATHLETE",
+     "d": "Livro"
+    },
+    {
+     "id": 208,
+     "t": "THE CULTURAL POLITICS OF THE PARALYMPIC MOVEMENT: THROUGH AN ANTHROPOLOGICAL LENS",
+     "d": "Livro"
+    },
+    {
+     "id": 240,
+     "t": "TESTE E AVALIAÇÃO EM ESPORTE ADAPTADO",
+     "d": "Livro"
+    },
+    {
+     "id": 241,
+     "t": "DISABILITY, SPORT AND SOCIETY: AN INTRODUCTION",
+     "d": "Livro"
+    },
+    {
+     "id": 415,
+     "t": "BODY COMPOSITION IN SPORT, EXERCISE, AND HEALTH",
+     "d": "Livro"
+    },
+    {
+     "id": 599,
+     "t": "SPORT, COACHING AND INTELLECTUAL DISABILITY",
+     "d": "Livro"
+    },
+    {
+     "id": 600,
+     "t": "SPORT AND SOCIAL EXCLUSION: SECOND EDITION",
+     "d": "Livro"
+    },
+    {
+     "id": 819,
+     "t": "DISABILITY AND SOCIAL MEDIA : GLOBAL PERSPECTIVES",
+     "d": "Livro"
+    },
+    {
+     "id": 856,
+     "t": "CREATING A HIGH PERFORMANCE PARA-ROWING PROGRAMME IN THE USA: FROM THE GEOGRAPHY OF THE LAND TO THE GENEROSITY",
+     "d": "Capítulo de Livro"
+    }
+   ]
+  },
+  {
+   "cod": "A06",
+   "grav": "aviso",
+   "nome": "Sem link e sem PDF",
+   "explica": "Não há como acessar o texto a partir do repositório.",
+   "n": 375,
+   "exemplos": [
+    {
+     "id": 1620,
+     "t": "IT SHAPED MY FUTURE IN WAYS I WASN'T PREPARED FOR-IN THE BEST WAY POSSIBLE",
+     "d": ""
+    },
+    {
+     "id": 1629,
+     "t": "PRELIMINARY FEASIBILITY AND ACUTE PHYSIOLOGICAL EFFECTS OF A SINGLE SESSION OF UPPER LIMB VIBRATION TRAINING F",
+     "d": ""
+    },
+    {
+     "id": 1669,
+     "t": "THE RELATIONSHIP OF SKILLS OF ELITE WHEELCHAIR BASKETBALL COMPETITORS TO THE INTERNATIONAL FUNCTIONAL CLASSIFI",
+     "d": ""
+    },
+    {
+     "id": 1670,
+     "t": "EFFECTS OF AN AQUATIC THERAPY SWIMMING PROGRAM ON ADULTS WITH SPINAL CORD INJURIES",
+     "d": ""
+    },
+    {
+     "id": 1671,
+     "t": "JUDO PARA DEPORTISTAS CIEGOS",
+     "d": ""
+    },
+    {
+     "id": 1674,
+     "t": "FAMILY PARTICIPATION IN CHALLENGER BASEBALL: CRITICAL THEORY PERSPECTIVES",
+     "d": ""
+    },
+    {
+     "id": 1677,
+     "t": "DANÇA EM CADEIRA DE RODAS: OS SENTIDOS DA DANÇA COMO LINGUAGEM NÃO VERBAL",
+     "d": ""
+    },
+    {
+     "id": 1684,
+     "t": "ISOKINETIC MUSCULAR STRENGTH OF PARALYMPIC ATHLETES WITH CEREBRAL PALSY (CP) FROM THE BRAZILIAN SOCCER TEAM",
+     "d": ""
+    },
+    {
+     "id": 1688,
+     "t": "INFLUENCE OF HEAVY WEIGHT TRAINING ON PHOSPHAGENIC-ANAEROBIC CAPACITY IN PROMINENT DISABLED WEIGHTLIFTERS",
+     "d": ""
+    },
+    {
+     "id": 1693,
+     "t": "THE SPECIAL OLYMPICS-PARALYMPIC GAMES RELATIONSHIP RELAȚIA SPECIAL OLYMPICS-JOCURILE PARALIMPICE",
+     "d": ""
+    },
+    {
+     "id": 1700,
+     "t": "SPANISH HIGH LEVEL HANDICAPPED SPORTSMEN AND EATING DISORDERS: ARE THEY AT RISK?",
+     "d": ""
+    },
+    {
+     "id": 1708,
+     "t": "MODELANDO UMA DANÇA ESPORTIVA EM CADEIRAS DE RODAS NO GEOGEBRA",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "cod": "A07",
+   "grav": "aviso",
+   "nome": "Nome de autor fora do padrão",
+   "explica": "Nome não segue 'SOBRENOME, I.' (ex.: falta vírgula ou iniciais).",
+   "n": 17,
+   "exemplos": [
+    {
+     "id": 2,
+     "t": "A NATAÇÃO E O PROCESSO DE INCLUSÃO DAS PESSOAS COM DEFICIÊNCIA NAS ACADEMIAS DE BAURU",
+     "d": "PRADO, JUNIOR, M.V."
+    },
+    {
+     "id": 13,
+     "t": "A PHYSIOLOGICAL PROFILE OF FOUR WHEELCHAIR MARATHON RACERS",
+     "d": "MCKEEMAN/HOPKINS, V."
+    },
+    {
+     "id": 908,
+     "t": "ATHLETE’S HEART IN A BRAZILIAN PARALYMPIC JUDO TEAM. CASE SERIES STUDY",
+     "d": "CAMPOS, FILHO, O."
+    },
+    {
+     "id": 1041,
+     "t": "CONTROLLER DESIGNING FOR USE IN LASER TARGETS IN PARALYMPICS SHOOTING",
+     "d": "ALIPOUR, BANAEI, H."
+    },
+    {
+     "id": 1575,
+     "t": "ASSISTIVE PRODUCTS AND TECHNOLOGY TO FACILITATE ACTIVITIES AND PARTICIPATION FOR CHILDREN WITH DISABILITIES",
+     "d": "MENSAH-GOURMEL, J.: THEPOT, M."
+    },
+    {
+     "id": 2220,
+     "t": "LESÕES ESPORTIVAS EM ATLETAS DA ESGRIMA EM CADEIRA DE RODAS",
+     "d": "HARNISCH, ALMEIDA, J.J.G."
+    },
+    {
+     "id": 2717,
+     "t": "PEDAGOGIA DO PARADESPORTO",
+     "d": "RAVACHE, "
+    },
+    {
+     "id": 3431,
+     "t": "CONTINUOUS GLUCOSE MONITORING IN PARA CYCLISTS: AN OBSERVATIONAL STUDY(ARTICLE)",
+     "d": "DIJK, J-WV."
+    },
+    {
+     "id": 3958,
+     "t": "Paradesportos de precisão na Educação de Jovens e Adultos: uma abordagem intercultural",
+     "d": "N. F."
+    },
+    {
+     "id": 4252,
+     "t": "PARALYMPICS NEW ZEALAND INCORPORATED: GENERAL SELECTION REGULATION FOR PNZ MANAGED SPORTS",
+     "d": "NZ, PARALYMPIC"
+    },
+    {
+     "id": 4253,
+     "t": "2024 Strategic Plan",
+     "d": "NZ, PARALYMPIC"
+    },
+    {
+     "id": 4254,
+     "t": "HIGH PERFORMANCE PARA ATHLETE AGREEMENT 2023-2024",
+     "d": "NZ, PARALYMPIC"
+    }
+   ]
+  },
+  {
+   "cod": "A08",
+   "grav": "aviso",
+   "nome": "Título muito curto",
+   "explica": "Título com menos de 12 caracteres.",
+   "n": 11,
+   "exemplos": [
+    {
+     "id": 3241,
+     "t": "Switzerland",
+     "d": "Switzerland"
+    },
+    {
+     "id": 3271,
+     "t": "IRELAND",
+     "d": "IRELAND"
+    },
+    {
+     "id": 3299,
+     "t": "NORWAY",
+     "d": "NORWAY"
+    },
+    {
+     "id": 3597,
+     "t": "PROSTHESIS",
+     "d": "PROSTHESIS"
+    },
+    {
+     "id": 3618,
+     "t": "EPILEPSY",
+     "d": "EPILEPSY"
+    },
+    {
+     "id": 3672,
+     "t": "ANXIETY",
+     "d": "ANXIETY"
+    },
+    {
+     "id": 4283,
+     "t": "ATLETISMO",
+     "d": "ATLETISMO"
+    },
+    {
+     "id": 4284,
+     "t": "BOCHA",
+     "d": "BOCHA"
+    },
+    {
+     "id": 4286,
+     "t": "FUTEBOL",
+     "d": "FUTEBOL"
+    },
+    {
+     "id": 4293,
+     "t": "NATAÇÃO",
+     "d": "NATAÇÃO"
+    },
+    {
+     "id": 5011,
+     "t": "PARACANOE",
+     "d": "PARACANOE"
+    }
+   ]
+  },
+  {
+   "cod": "A09",
+   "grav": "aviso",
+   "nome": "Espaços extras",
+   "explica": "Espaços no início/fim ou duplicados em título, fonte ou autores.",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 2717,
+     "t": "PEDAGOGIA DO PARADESPORTO",
+     "d": "autores"
+    }
+   ]
+  },
+  {
+   "cod": "A10",
+   "grav": "aviso",
+   "nome": "Título repetido",
+   "explica": "Mesmo título de outro registro, com ano ou autor diferente.",
+   "n": 62,
+   "exemplos": [
+    {
+     "id": 125,
+     "t": "AUTENTICIDADE CIENTÍFICA DE UM TESTE DE AGILIDADE PARA INDIVÍDUOS EM CADEIRA DE RODAS",
+     "d": "também nº 4721"
+    },
+    {
+     "id": 4721,
+     "t": "AUTENTICIDADE CIENTÍFICA DE UM TESTE DE AGILIDADE PARA INDIVÍDUOS EM CADEIRA DE RODAS",
+     "d": "também nº 125"
+    },
+    {
+     "id": 459,
+     "t": "A MEDIA FRAMES ANALYSIS OF THE LEGACY DISCOURSE FOR THE 2010 WINTER PARALYMPIC GAMES",
+     "d": "também nº 4592"
+    },
+    {
+     "id": 4592,
+     "t": "A MEDIA FRAMES ANALYSIS OF THE LEGACY DISCOURSE FOR THE 2010 WINTER PARALYMPIC GAMES",
+     "d": "também nº 459"
+    },
+    {
+     "id": 517,
+     "t": "AVALIAÇÃO DA POTÊNCIA AERÓBIA DE PRATICANTES DE RUGBY EM CADEIRA DE RODAS ATRAVÉS DE UM TESTE DE QUADRA",
+     "d": "também nº 4238"
+    },
+    {
+     "id": 4238,
+     "t": "AVALIAÇÃO DA POTÊNCIA AERÓBIA DE PRATICANTES DE RUGBY EM CADEIRA DE RODAS ATRAVÉS DE UM TESTE DE QUADRA",
+     "d": "também nº 517"
+    },
+    {
+     "id": 673,
+     "t": "ESPORTES SURDOS NA CONSTITUIÇÃO DO SER SOCIAL: UMA COMPREENSÃO HISTÓRICA SOB A PERSPECTIVA DA EDUCAÇÃO AMBIENT",
+     "d": "também nº 5938"
+    },
+    {
+     "id": 5938,
+     "t": "ESPORTES SURDOS NA CONSTITUIÇÃO DO SER SOCIAL: UMA COMPREENSÃO HISTÓRICA SOB A PERSPECTIVA DA EDUCAÇÃO AMBIENT",
+     "d": "também nº 673"
+    },
+    {
+     "id": 771,
+     "t": "DISABILITY AND SPORT MANAGEMENT: A SYSTEMATIC REVIEW OF THE LITERATURE",
+     "d": "também nº 5953"
+    },
+    {
+     "id": 5953,
+     "t": "DISABILITY AND SPORT MANAGEMENT: A SYSTEMATIC REVIEW OF THE LITERATURE",
+     "d": "também nº 771"
+    },
+    {
+     "id": 998,
+     "t": "O ENSINO DO PARA-BADMINTON PARA CRIANÇAS COM DEFICIENCIA FÍSICA.",
+     "d": "também nº 1909"
+    },
+    {
+     "id": 1909,
+     "t": "O ENSINO DO PARA-BADMINTON PARA CRIANÇAS COM DEFICIÊNCIA FÍSICA",
+     "d": "também nº 998"
+    }
+   ]
+  },
+  {
+   "cod": "A11",
+   "grav": "aviso",
+   "nome": "Páginas em formato irregular",
+   "explica": "Páginas com texto fora do padrão (ex.: 'p.', letras).",
+   "n": 16,
+   "exemplos": [
+    {
+     "id": 585,
+     "t": "THE IMPORTANCE OF INJURY AND ILLNESS SURVEILLANCE IN PARALYMPIC ATHLETES",
+     "d": "669.2-669"
+    },
+    {
+     "id": 1159,
+     "t": "ANAIS DO I WEBNÁRIO PARADESPORTIVO DE MINAS GERAIS",
+     "d": "S2–134-149"
+    },
+    {
+     "id": 1690,
+     "t": "IN-HOME VIRTUAL REALITY VIDEOGAME TELEREHABILITATION IN ADOLESCENTS WITH HEMIPLEGIC CEREBRAL PALSY",
+     "d": "1-8.e1"
+    },
+    {
+     "id": 2369,
+     "t": "EFECTO INMEDIATO DE UN DISPOSITIVO ORTOSTÁTICO EN AMPUTADOS QUE PRACTICAN ACTIVIDAD FÍSICA",
+     "d": "e2021_0304"
+    },
+    {
+     "id": 2781,
+     "t": "OPTIMISING ORAL HEALTH AMONG DUTCH ELITE ATHLETES FOR RIO 2016",
+     "d": "410.2-411"
+    },
+    {
+     "id": 2939,
+     "t": "HARNESSING SYNDROMIC SURVEILLANCE EMERGENCY DEPARTMENT DATA TO MONITOR HEALTH IMPACTS DURING THE 2015 SPECIAL ",
+     "d": "99S-105S"
+    },
+    {
+     "id": 3450,
+     "t": "WILL THE OLYMPIC FLAME SPARK DENGUE OUTBREAKS DURING THE PARIS 2024 SUMMER OLYMPIC AND PARALYMPIC GAMES?",
+     "d": "taae088"
+    },
+    {
+     "id": 3713,
+     "t": "SPORT, DISCRIMINATION, AND THE OLYMPIC AND PARALYMPIC GAMES",
+     "d": "i - xiv"
+    },
+    {
+     "id": 4345,
+     "t": "INJURIES AND ILLNESSES OBSERVED IN ATHLETES FROM BEGINNER TO ELITE LEVELS AT THE 18TH NATIONAL SPORTS FESTIVAL",
+     "d": "n/a"
+    },
+    {
+     "id": 4788,
+     "t": "A PROSPECTIVE COHORT STUDY OF VERTICAL PRESSURE ON HANDS OF SITTING VOLLEYBALL PLAYERS USING TEKSCAN PRESSURE ",
+     "d": "e1.23-e1"
+    },
+    {
+     "id": 4924,
+     "t": "PATTERNS IN ADAPTED FOOTBALL IMMIGRATION",
+     "d": "9 p."
+    },
+    {
+     "id": 5086,
+     "t": "DEVELOPMENT OF A SKATEBOARD FOR A PHYSICALLY DISABLED CHILD",
+     "d": "V014T14A040"
+    }
+   ]
+  },
+  {
+   "cod": "A12",
+   "grav": "aviso",
+   "nome": "Arquivo não é PDF",
+   "explica": "O arquivo anexado não termina em .pdf.",
+   "n": 1,
+   "exemplos": [
+    {
+     "id": 2718,
+     "t": "PEDAGOGIA DO PARADESPORTO EPUB",
+     "d": "91dd3ffc184ca2e208d32acd5e0068e0a96.epub"
+    }
+   ]
+  }
+ ],
+ "por_tipo": {
+  "Artigo": {
+   "ok": 3190,
+   "aviso": 470,
+   "erro": 14
+  },
+  "Resumo": {
+   "ok": 820,
+   "aviso": 311,
+   "erro": 1
+  },
+  "Resumo expandido": {
+   "ok": 380,
+   "aviso": 10
+  },
+  "Dissertação": {
+   "ok": 333,
+   "aviso": 3,
+   "erro": 1
+  },
+  "Monografia": {
+   "ok": 287,
+   "aviso": 4
+  },
+  "Manual": {
+   "ok": 165,
+   "aviso": 20,
+   "erro": 2
+  },
+  "Tese": {
+   "ok": 134,
+   "aviso": 1
+  },
+  "Capítulo de Livro": {
+   "aviso": 98,
+   "ok": 29
+  },
+  "Livro": {
+   "aviso": 72,
+   "ok": 52,
+   "erro": 1
+  },
+  "Documentos": {
+   "ok": 73,
+   "aviso": 12
+  },
+  "Revista": {
+   "ok": 38,
+   "aviso": 1
+  },
+  "Anais": {
+   "ok": 16,
+   "aviso": 3
+  },
+  "Relatório": {
+   "ok": 16,
+   "erro": 1
+  },
+  "Livreto": {
+   "ok": 9
+  },
+  "Diretrizes": {
+   "ok": 6
+  }
+ },
+ "por_ano": {
+  "até 1999": {
+   "ok": 98,
+   "aviso": 12
+  },
+  "2000–2004": {
+   "ok": 128,
+   "aviso": 21
+  },
+  "2005–2009": {
+   "ok": 272,
+   "aviso": 36,
+   "erro": 2
+  },
+  "2010–2014": {
+   "ok": 1212,
+   "aviso": 151,
+   "erro": 4
+  },
+  "2015–2019": {
+   "ok": 1529,
+   "aviso": 447,
+   "erro": 5
+  },
+  "2020–2024": {
+   "ok": 2198,
+   "aviso": 304,
+   "erro": 9
+  },
+  "2025–2029": {
+   "ok": 111,
+   "aviso": 3
+  },
+  "s/d": {
+   "aviso": 31
+  }
+ },
+ "preenchimento": {
+  "Título": 6573,
+  "Autores": 6566,
+  "Ano": 6542,
+  "Fonte": 6572,
+  "Volume": 4010,
+  "Páginas": 5825,
+  "Cidade/país": 1612,
+  "ISBN": 263,
+  "Link": 6053,
+  "PDF": 1675,
+  "Palavras-chave": 6572
+ }
+}

@@ -1,0 +1,16 @@
+﻿id,pt,en,es,total
+1,Artigo,Article,Artículo,3690
+2,Resumo,Abstract,Resumen,1136
+3,Resumo expandido,Extended abstract,Resumen ampliado,392
+4,Livro,Book,Libro,127
+5,Capítulo de Livro,Book chapter,Capítulo de libro,128
+6,Manual,Manual,Manual,187
+7,Anais,Proceedings,Actas,21
+8,Tese,Doctoral thesis,Tesis doctoral,136
+9,Dissertação,Master's thesis,Tesis de maestría,340
+10,Monografia,Undergraduate thesis,Tesis de licenciatura,292
+11,Relatório,Report,Informe,17
+12,Diretrizes,Guidelines,Directrices,6
+13,Documentos,Documents,Documentos,85
+14,Revista,Journal,Revista académica,39
+15,Livreto,Booklet,Folleto,10

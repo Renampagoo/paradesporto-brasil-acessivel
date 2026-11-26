@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repositório: antes e agora</title>
+<style>
+:root{--t:#1C1F23;--s:#52514e;--n:#F1EFE8;--b:#e1e0d9}
+body{font-family:Arimo,Arial,sans-serif;color:var(--t);background:#fff;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.5}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--s);margin:0 0 24px;font-size:14px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 24px}
+.c{background:var(--n);border-radius:8px;padding:14px}.c p{margin:0}.l{font-size:13px;color:var(--s)}.v{font-size:26px;font-weight:700}.ok{color:#0a6b2a;font-size:13px}
+.bar{display:flex;height:24px;border-radius:4px;overflow:hidden;gap:2px}
+.lg{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--s);margin:8px 0 24px}.lg span{display:flex;align-items:center;gap:6px}.sq{width:12px;height:12px;border-radius:2px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;border-bottom:1px solid var(--b);text-align:left}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body>
+<h1>Repositório: antes e agora</h1>
+<p class="sub">Antes = dados logo após o scraping do site original. Agora = depois das correções (21/11/2026). Inclui a busca na internet (OpenAlex e Crossref): 623 campos preenchidos em 595 registros, e 1.661 PDFs disponíveis para download.</p>
+<div class="k">
+<div class="c"><p class="l">Referências no total</p><p class="v">6.573</p><p class="l">antes 6.606 (duplicatas e testes removidos)</p></div>
+<div class="c"><p class="l">Corretas</p><p class="v">5.126</p><p class="ok">antes 4.342 · +784</p></div>
+<div class="c"><p class="l">Com aviso</p><p class="v">1.436</p><p class="ok">antes 2.087 · −651</p></div>
+<div class="c"><p class="l">Com erro</p><p class="v">11</p><p class="ok">antes 177 · −94%</p></div>
+</div>
+<p class="l">Antes</p>
+<div class="bar" role="img" aria-label="Antes: 4342 corretas, 2087 com aviso, 177 com erro"><div style="flex:4342;background:#1baf7a"></div><div style="flex:2087;background:#eda100"></div><div style="flex:177;background:#e34948"></div></div>
+<p class="l" style="margin-top:12px">Agora</p>
+<div class="bar" role="img" aria-label="Agora: 5126 corretas, 1436 com aviso, 11 com erro"><div style="flex:5126;background:#1baf7a"></div><div style="flex:1436;background:#eda100"></div><div style="flex:11;background:#e34948"></div></div>
+<div class="lg"><span><span class="sq" style="background:#1baf7a"></span>Corretas</span><span><span class="sq" style="background:#eda100"></span>Com aviso</span><span><span class="sq" style="background:#e34948"></span>Com erro</span></div>
+<table><caption style="text-align:left;font-weight:700;margin-bottom:8px">Problemas por tipo</caption>
+<thead><tr><th>Tipo</th><th class="n">Antes</th><th class="n">Agora</th></tr></thead><tbody>
+<tr><td>Artigo sem volume ou páginas</td><td class="n">952</td><td class="n">553</td></tr>
+<tr><td>Sem link e sem PDF</td><td class="n">648</td><td class="n">375</td></tr>
+<tr><td>Livro/manual sem ISBN</td><td class="n">376</td><td class="n">365</td></tr>
+<tr><td>Nome de autor fora do padrão</td><td class="n">241</td><td class="n">87</td></tr>
+<tr><td>ISBN inválido</td><td class="n">86</td><td class="n">1</td></tr>
+<tr><td>Título repetido</td><td class="n">74</td><td class="n">72</td></tr>
+<tr><td>Provável duplicata</td><td class="n">58</td><td class="n">0</td></tr>
+<tr><td>Sem data</td><td class="n">34</td><td class="n">31</td></tr>
+<tr><td>Páginas em formato irregular</td><td class="n">27</td><td class="n">25</td></tr>
+<tr><td>Autor repetido no registro</td><td class="n">14</td><td class="n">1</td></tr>
+<tr><td>Link malformado</td><td class="n">7</td><td class="n">0</td></tr>
+<tr><td>Sem autor</td><td class="n">7</td><td class="n">7</td></tr>
+<tr><td>Sem título / registro de teste</td><td class="n">6</td><td class="n">0</td></tr>
+</tbody></table>
+</body></html>

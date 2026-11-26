@@ -1,0 +1,624 @@
+﻿registro,campo,antes,depois,fonte,o que foi
+116,volume,,2 (2),OpenAlex https://openalex.org/W1479677768,volume da revista
+238,volume,,14 (16),OpenAlex https://openalex.org/W1910432972,volume da revista
+278,volume,,2 (2),OpenAlex https://openalex.org/W2081233599,volume da revista
+335,volume,,45 (4),OpenAlex https://openalex.org/W145521233,volume da revista
+337,volume,,7 (3),OpenAlex https://openalex.org/W2005680634,volume da revista
+354,volume,,11 (4),Crossref https://doi.org/10.1080/14763141.2012.699977,volume da revista
+359,volume,,6 (3),OpenAlex https://openalex.org/W131723851,volume da revista
+414,volume,,22 (1),OpenAlex https://openalex.org/W2334946233,volume da revista
+500,volume,,93,OpenAlex https://openalex.org/W2090707347,volume da revista
+501,volume,,3 (1),OpenAlex https://openalex.org/W175078245,volume da revista
+514,volume,,76,OpenAlex https://openalex.org/W2069930426,volume da revista
+534,volume,,n° 84 (2),OpenAlex https://openalex.org/W2048538925,volume da revista
+543,volume,,27 (12),OpenAlex https://openalex.org/W2087646904,volume da revista
+585,paginas,669.2-669,669.2-669,OpenAlex https://openalex.org/W2113185827,páginas
+635,volume,,38,OpenAlex https://openalex.org/W2002583883,volume da revista
+731,volume,,39 (2),OpenAlex https://openalex.org/W1896386506,volume da revista
+809,volume,,2016 (09),OpenAlex https://openalex.org/W2490727125,volume da revista
+813,volume,,36 (4),OpenAlex https://openalex.org/W2586783029,volume da revista
+814,volume,,1 (45),OpenAlex https://openalex.org/W2531107440,volume da revista
+823,volume,,49-50,OpenAlex https://openalex.org/W2225060253,volume da revista
+835,volume,,5 (8),OpenAlex https://openalex.org/W2523104512,volume da revista
+948,volume,,17 (4),OpenAlex https://openalex.org/W2896003985,volume da revista
+948,paginas,,557-562,OpenAlex https://openalex.org/W2896003985,páginas
+1063,volume,,36 (3),Crossref https://doi.org/10.1123/apaq.2018-0140,volume da revista
+1080,volume,,33 (4),Crossref https://doi.org/10.3233/bmr-181452,volume da revista
+1449,volume,,6 (1),Crossref https://doi.org/10.5507/euj.2013.003,volume da revista
+1480,volume,,18 (2),OpenAlex https://openalex.org/W3178350024,volume da revista
+1611,url,,https://doi.org/10.1123/apaq.2022-0212,Crossref https://doi.org/10.1123/apaq.2022-0212,link (DOI)
+1612,url,,https://doi.org/10.1123/apaq.2022-0028,Crossref https://doi.org/10.1123/apaq.2022-0028,link (DOI)
+1613,url,,https://doi.org/10.1002/pmrj.13153,Crossref https://doi.org/10.1002/pmrj.13153,link (DOI)
+1614,url,,https://doi.org/10.1123/apaq.2023-0140,Crossref https://doi.org/10.1123/apaq.2023-0140,link (DOI)
+1615,url,,https://doi.org/10.1123/apaq.2022-0012,Crossref https://doi.org/10.1123/apaq.2022-0012,link (DOI)
+1616,url,,https://doi.org/10.1080/17483107.2024.2372323,Crossref https://doi.org/10.1080/17483107.2024.2372323,link (DOI)
+1617,url,,https://doi.org/10.1123/apaq.2022-0050,Crossref https://doi.org/10.1123/apaq.2022-0050,link (DOI)
+1618,url,,https://doi.org/10.1123/apaq.2022-0055,Crossref https://doi.org/10.1123/apaq.2022-0055,link (DOI)
+1619,url,,https://doi.org/10.1111/jir.13012,Crossref https://doi.org/10.1111/jir.13012,link (DOI)
+1621,url,,https://doi.org/10.1111/jar.13238,Crossref https://doi.org/10.1111/jar.13238,link (DOI)
+1622,url,,https://doi.org/10.3389/fspor.2023.1286909,Crossref https://doi.org/10.3389/fspor.2023.1286909,link (DOI)
+1623,url,,https://doi.org/10.3390/ijerph20085584,Crossref https://doi.org/10.3390/ijerph20085584,link (DOI)
+1624,url,,https://doi.org/10.1080/09638288.2023.2259303,OpenAlex https://openalex.org/W4386843491,link (DOI ou acesso aberto)
+1625,url,,https://doi.org/10.21203/rs.3.rs-2684774/v1,Crossref https://doi.org/10.21203/rs.3.rs-2684774/v1,link (DOI)
+1626,url,,https://doi.org/10.3389/fpsyg.2023.1254580,Crossref https://doi.org/10.3389/fpsyg.2023.1254580,link (DOI)
+1627,url,,https://doi.org/10.3390/sports12060147,Crossref https://doi.org/10.3390/sports12060147,link (DOI)
+1628,url,,https://doi.org/10.1186/s12913-024-11155-0,Crossref https://doi.org/10.1186/s12913-024-11155-0,link (DOI)
+1668,url,,https://doi.org/10.1123/apaq.9.1.5,Crossref https://doi.org/10.1123/apaq.9.1.5,link (DOI)
+1672,url,,https://doi.org/10.1016/s0891-4222(96)00029-7,Crossref https://doi.org/10.1016/s0891-4222(96)00029-7,link (DOI)
+1673,url,,https://doi.org/10.1080/15438629709512515,Crossref https://doi.org/10.1080/15438629709512515,link (DOI)
+1675,url,,https://doi.org/10.1123/apaq.16.3.219,Crossref https://doi.org/10.1123/apaq.16.3.219,link (DOI)
+1676,url,,https://doi.org/10.1080/04419057.2001.9674245,Crossref https://doi.org/10.1080/04419057.2001.9674245,link (DOI)
+1679,url,,https://doi.org/10.1590/s1517-86922002000400005,Crossref https://doi.org/10.1590/s1517-86922002000400005,link (DOI)
+1680,url,,https://doi.org/10.1080/17461390300073205,Crossref https://doi.org/10.1080/17461390300073205,link (DOI)
+1681,url,,https://doi.org/10.1123/apaq.20.3.246,Crossref https://doi.org/10.1123/apaq.20.3.246,link (DOI)
+1682,url,,https://doi.org/10.1123/apaq.20.3.213,Crossref https://doi.org/10.1123/apaq.20.3.213,link (DOI)
+1683,url,,https://doi.org/10.1123/apaq.21.1.4,Crossref https://doi.org/10.1123/apaq.21.1.4,link (DOI)
+1686,url,,https://doi.org/10.1352/0047-6765(2005)43<1:bwsaaw>2.0.co;2,Crossref https://doi.org/10.1352/0047-6765(2005)43<1:bwsaaw>2.0.co;2,link (DOI)
+1687,url,,https://doi.org/10.1080/08924562.2007.10590743,Crossref https://doi.org/10.1080/08924562.2007.10590743,link (DOI)
+1689,url,,https://doi.org/10.1007/s10551-010-0409-1,Crossref https://doi.org/10.1007/s10551-010-0409-1,link (DOI)
+1690,url,,https://doi.org/10.1016/j.apmr.2009.08.153,Crossref https://doi.org/10.1016/j.apmr.2009.08.153,link (DOI)
+1691,url,,https://doi.org/10.5507/euj.2010.005,Crossref https://doi.org/10.5507/euj.2010.005,link (DOI)
+1692,url,,https://doi.org/10.5812/asjsm.34715,Crossref https://doi.org/10.5812/asjsm.34715,link (DOI)
+1694,url,,https://doi.org/10.1145/2700648.2809846,Crossref https://doi.org/10.1145/2700648.2809846,link (DOI)
+1695,url,,https://doi.org/10.5507/euj.2015.008,Crossref https://doi.org/10.5507/euj.2015.008,link (DOI)
+1696,url,,https://doi.org/10.15405/epsbs.2016.12.29,Crossref https://doi.org/10.15405/epsbs.2016.12.29,link (DOI)
+1697,url,,https://doi.org/10.1080/17430437.2016.1225819,Crossref https://doi.org/10.1080/17430437.2016.1225819,link (DOI)
+1698,url,,https://doi.org/10.14306/renhyd.20.4.253,Crossref https://doi.org/10.14306/renhyd.20.4.253,link (DOI)
+1699,url,,https://doi.org/10.17485/ijst/2016/v9i48/94525,Crossref https://doi.org/10.17485/ijst/2016/v9i48/94525,link (DOI)
+1701,url,,https://doi.org/10.1123/jsr.2015-0036,Crossref https://doi.org/10.1123/jsr.2015-0036,link (DOI)
+1702,url,,https://doi.org/10.15804/tner.2016.46.4.19,Crossref https://doi.org/10.15804/tner.2016.46.4.19,link (DOI)
+1703,url,,https://doi.org/10.1111/sms.12921,Crossref https://doi.org/10.1111/sms.12921,link (DOI)
+1704,url,,https://doi.org/10.1590/1517-869220172305150335,Crossref https://doi.org/10.1590/1517-869220172305150335,link (DOI)
+1705,url,,https://doi.org/10.12965/jer.1735112.556,Crossref https://doi.org/10.12965/jer.1735112.556,link (DOI)
+1706,url,,https://doi.org/10.1016/j.jsams.2016.08.010,Crossref https://doi.org/10.1016/j.jsams.2016.08.010,link (DOI)
+1707,url,,https://doi.org/10.5212/publicatioci.soc.v.25i3.0002,Crossref https://doi.org/10.5212/publicatioci.soc.v.25i3.0002,link (DOI)
+1709,url,,https://doi.org/10.1007/s40279-017-0696-0,OpenAlex https://openalex.org/W2588309973,link (DOI ou acesso aberto)
+1710,url,,https://doi.org/10.7752/jpes.2017.02116,Crossref https://doi.org/10.7752/jpes.2017.02116,link (DOI)
+1711,url,,https://doi.org/10.1080/23312521.2017.1299066,Crossref https://doi.org/10.1080/23312521.2017.1299066,link (DOI)
+1712,url,,https://doi.org/10.6020/1679-9844/v12n1a8,Crossref https://doi.org/10.6020/1679-9844/v12n1a8,link (DOI)
+1713,url,,https://doi.org/10.1136/bjsports-2017-097558,Crossref https://doi.org/10.1136/bjsports-2017-097558,link (DOI)
+1714,url,,https://doi.org/10.1080/2159676x.2017.1368695,Crossref https://doi.org/10.1080/2159676x.2017.1368695,link (DOI)
+1715,url,,https://doi.org/10.1108/ijchm-10-2015-0530,Crossref https://doi.org/10.1108/ijchm-10-2015-0530,link (DOI)
+1716,url,,https://doi.org/10.1080/17483107.2017.1297857,Crossref https://doi.org/10.1080/17483107.2017.1297857,link (DOI)
+1717,url,,https://doi.org/10.31501/rbpe.v7i1.7819,Crossref https://doi.org/10.31501/rbpe.v7i1.7819,link (DOI)
+1718,url,,https://doi.org/10.1590/1984-0462/;2017;35;4;00001,Crossref https://doi.org/10.1590/1984-0462/;2017;35;4;00001,link (DOI)
+1720,url,,https://doi.org/10.1123/apaq.2016-0057,Crossref https://doi.org/10.1123/apaq.2016-0057,link (DOI)
+1721,url,,https://doi.org/10.21149/8204,Crossref https://doi.org/10.21149/8204,link (DOI)
+1722,url,,https://doi.org/10.70252/fqdq5053,Crossref https://doi.org/10.70252/fqdq5053,link (DOI)
+1724,url,,https://doi.org/10.1080/10447318.2017.1278895,Crossref https://doi.org/10.1080/10447318.2017.1278895,link (DOI)
+1726,url,,https://doi.org/10.1055/s-0042-121263,Crossref https://doi.org/10.1055/s-0042-121263,link (DOI)
+1727,url,,https://doi.org/10.3917/sm.097.0017,Crossref https://doi.org/10.3917/sm.097.0017,link (DOI)
+1729,url,,https://doi.org/10.21423/awlj-v37.a10,Crossref https://doi.org/10.21423/awlj-v37.a10,link (DOI)
+1730,url,,https://doi.org/10.12965/jer.1735170.585,Crossref https://doi.org/10.12965/jer.1735170.585,link (DOI)
+1731,url,,https://doi.org/10.1080/23750472.2018.1445976,Crossref https://doi.org/10.1080/23750472.2018.1445976,link (DOI)
+1733,url,,https://doi.org/10.5007/1807-0221.2017v14n25p103,Crossref https://doi.org/10.5007/1807-0221.2017v14n25p103,link (DOI)
+1734,url,,https://doi.org/10.1016/j.copsyc.2017.04.016,Crossref https://doi.org/10.1016/j.copsyc.2017.04.016,link (DOI)
+1735,url,,https://doi.org/10.1007/s12283-017-0258-6,Crossref https://doi.org/10.1007/s12283-017-0258-6,link (DOI)
+1738,url,,https://doi.org/10.36311/2674-8681.2016.v17n2.04.p23,Crossref https://doi.org/10.36311/2674-8681.2016.v17n2.04.p23,link (DOI)
+1739,url,,https://doi.org/10.22478/ufpb.2317-6032.2017v21n4.29164,Crossref https://doi.org/10.22478/ufpb.2317-6032.2017v21n4.29164,link (DOI)
+1740,url,,https://doi.org/10.1123/apaq.2015-0028,Crossref https://doi.org/10.1123/apaq.2015-0028,link (DOI)
+1742,url,,https://doi.org/10.1123/ijspp.2016-0199,Crossref https://doi.org/10.1123/ijspp.2016-0199,link (DOI)
+1743,url,,https://doi.org/10.19080/jpfmts.2018.01.555575,Crossref https://doi.org/10.19080/jpfmts.2018.01.555575,link (DOI)
+1744,url,,https://doi.org/10.15804/kie.2017.02.13,Crossref https://doi.org/10.15804/kie.2017.02.13,link (DOI)
+1753,url,,https://doi.org/10.1080/09638288.2017.1397775,Crossref https://doi.org/10.1080/09638288.2017.1397775,link (DOI)
+1755,url,,https://doi.org/10.14712/23366052.2017.6,Crossref https://doi.org/10.14712/23366052.2017.6,link (DOI)
+1760,url,,https://doi.org/10.1111/sms.12847,Crossref https://doi.org/10.1111/sms.12847,link (DOI)
+1761,url,,https://doi.org/10.1097/phm.0000000000000548,Crossref https://doi.org/10.1097/phm.0000000000000548,link (DOI)
+1767,url,,https://doi.org/10.1589/jpts.29.1497,Crossref https://doi.org/10.1589/jpts.29.1497,link (DOI)
+1768,url,,https://doi.org/10.14712/23366052.2017.2,Crossref https://doi.org/10.14712/23366052.2017.2,link (DOI)
+1769,url,,https://doi.org/10.1080/17430437.2016.1273617,Crossref https://doi.org/10.1080/17430437.2016.1273617,link (DOI)
+1770,url,,https://doi.org/10.1515/pjst-2017-0020,OpenAlex https://openalex.org/W2793124346,link (DOI ou acesso aberto)
+1771,url,,https://doi.org/10.1080/17430437.2016.1269084,Crossref https://doi.org/10.1080/17430437.2016.1269084,link (DOI)
+1772,url,,https://doi.org/10.1111/sms.12926,Crossref https://doi.org/10.1111/sms.12926,link (DOI)
+1773,url,,https://doi.org/10.1519/jsc.0000000000001786,Crossref https://doi.org/10.1519/jsc.0000000000001786,link (DOI)
+1775,url,,https://doi.org/10.1136/bjsports-2018-099997,Crossref https://doi.org/10.1136/bjsports-2018-099997,link (DOI)
+1779,url,,https://doi.org/10.1177/1356336x221141598,Crossref https://doi.org/10.1177/1356336x221141598,link (DOI)
+1780,url,,https://doi.org/10.6018/cpd.576511,Crossref https://doi.org/10.6018/cpd.576511,link (DOI)
+1782,url,,https://doi.org/10.1016/j.outlook.2022.08.007,Crossref https://doi.org/10.1016/j.outlook.2022.08.007,link (DOI)
+1785,url,,https://doi.org/10.1080/17518423.2023.2242483,Crossref https://doi.org/10.1080/17518423.2023.2242483,link (DOI)
+1909,url,,https://doi.org/10.36311/2674-8681.2019.v20n1.01.p3,Crossref https://doi.org/10.36311/2674-8681.2019.v20n1.01.p3,link (DOI)
+1914,url,,https://doi.org/10.1145/3311927.3325303,Crossref https://doi.org/10.1145/3311927.3325303,link (DOI)
+1923,url,,https://doi.org/10.1080/10790268.2018.1547861,Crossref https://doi.org/10.1080/10790268.2018.1547861,link (DOI)
+1953,url,,https://doi.org/10.1145/3284179.3284259,Crossref https://doi.org/10.1145/3284179.3284259,link (DOI)
+2018,url,,https://doi.org/10.11606/d.100.2017.tde-06042017-175218,Crossref https://doi.org/10.11606/d.100.2017.tde-06042017-175218,link (DOI)
+2360,url,,https://doi.org/10.33871/2317417x.2018.9.1.2337,Crossref https://doi.org/10.33871/2317417x.2018.9.1.2337,link (DOI)
+2361,url,,https://doi.org/10.1080/j006v23n01_05,Crossref https://doi.org/10.1080/j006v23n01_05,link (DOI)
+2365,url,,https://doi.org/10.1123/apaq.28.1.1,Crossref https://doi.org/10.1123/apaq.28.1.1,link (DOI)
+2366,url,,https://doi.org/10.18666/jlr-2016-v48-i5-6511,Crossref https://doi.org/10.18666/jlr-2016-v48-i5-6511,link (DOI)
+2373,url,,https://doi.org/10.1590/s1678-4634202349255083por,Crossref https://doi.org/10.1590/s1678-4634202349255083por,link (DOI)
+2380,url,,https://doi.org/10.1123/apaq.2023-0139,Crossref https://doi.org/10.1123/apaq.2023-0139,link (DOI)
+2381,url,,https://doi.org/10.1093/milmed/usae237,Crossref https://doi.org/10.1093/milmed/usae237,link (DOI)
+2497,url,,https://doi.org/10.1109/coginfocom.2015.7390587,Crossref https://doi.org/10.1109/coginfocom.2015.7390587,link (DOI)
+2499,url,,https://doi.org/10.19146/pibic-2015-37783,Crossref https://doi.org/10.19146/pibic-2015-37783,link (DOI)
+2528,url,,https://doi.org/10.22533/at.ed.47119200819,Crossref https://doi.org/10.22533/at.ed.47119200819,link (DOI)
+2607,url,,https://doi.org/10.20396/revpibic26201862,Crossref https://doi.org/10.20396/revpibic26201862,link (DOI)
+2733,url,,https://doi.org/10.1123/apaq.2016-0022,Crossref https://doi.org/10.1123/apaq.2016-0022,link (DOI)
+2734,url,,https://doi.org/10.1123/apaq.2016-0121,Crossref https://doi.org/10.1123/apaq.2016-0121,link (DOI)
+2735,volume,,35 (2),Crossref https://doi.org/10.1123/apaq.2017-0051,volume da revista
+2735,paginas,,214-232,Crossref https://doi.org/10.1123/apaq.2017-0051,páginas
+2735,url,,https://doi.org/10.1123/apaq.2017-0051,Crossref https://doi.org/10.1123/apaq.2017-0051,link (DOI)
+2737,url,,https://doi.org/10.1057/978-1-137-53318-0_41,Crossref https://doi.org/10.1057/978-1-137-53318-0_41,link (DOI)
+2738,url,,https://doi.org/10.1057/978-1-137-47901-3_28,Crossref https://doi.org/10.1057/978-1-137-47901-3_28,link (DOI)
+2741,url,,https://doi.org/10.1123/apaq.22.2.160,Crossref https://doi.org/10.1123/apaq.22.2.160,link (DOI)
+2742,url,,https://doi.org/10.1123/apaq.2016-0139,Crossref https://doi.org/10.1123/apaq.2016-0139,link (DOI)
+2743,url,,https://doi.org/10.1123/apaq.2017-0010,Crossref https://doi.org/10.1123/apaq.2017-0010,link (DOI)
+2744,url,,https://doi.org/10.1123/apaq.2019-0147,Crossref https://doi.org/10.1123/apaq.2019-0147,link (DOI)
+2745,url,,https://doi.org/10.1177/1059712320946110,Crossref https://doi.org/10.1177/1059712320946110,link (DOI)
+2746,url,,https://doi.org/10.1007/978-3-319-56568-2_10,Crossref https://doi.org/10.1007/978-3-319-56568-2_10,link (DOI)
+2747,url,,https://doi.org/10.1007/978-3-319-56568-2_13,Crossref https://doi.org/10.1007/978-3-319-56568-2_13,link (DOI)
+2748,url,,https://doi.org/10.1007/978-3-319-56568-2_4,Crossref https://doi.org/10.1007/978-3-319-56568-2_4,link (DOI)
+2749,url,,https://doi.org/10.1007/978-3-319-56568-2_11,Crossref https://doi.org/10.1007/978-3-319-56568-2_11,link (DOI)
+2750,url,,https://doi.org/10.1007/978-3-319-56568-2_18,OpenAlex https://openalex.org/W4238560818,link (DOI ou acesso aberto)
+2751,url,,https://doi.org/10.1007/978-3-319-56568-2_2,Crossref https://doi.org/10.1007/978-3-319-56568-2_2,link (DOI)
+2752,url,,https://doi.org/10.1007/978-3-319-56568-2_22,Crossref https://doi.org/10.1007/978-3-319-56568-2_22,link (DOI)
+2753,url,,https://doi.org/10.1007/978-3-319-56568-2_1,Crossref https://doi.org/10.1007/978-3-319-56568-2_1,link (DOI)
+2754,url,,https://doi.org/10.1007/978-3-319-56568-2_26,Crossref https://doi.org/10.1007/978-3-319-56568-2_26,link (DOI)
+2755,url,,https://doi.org/10.1007/978-3-319-56568-2_27,Crossref https://doi.org/10.1007/978-3-319-56568-2_27,link (DOI)
+2756,url,,https://doi.org/10.1007/978-3-319-56568-2_30,Crossref https://doi.org/10.1007/978-3-319-56568-2_30,link (DOI)
+2757,volume,,31 (1),Crossref https://doi.org/10.1515/rehab-2015-0057,volume da revista
+2757,url,,https://doi.org/10.1515/rehab-2015-0057,Crossref https://doi.org/10.1515/rehab-2015-0057,link (DOI)
+2759,url,,https://doi.org/10.24197/aefd.2-3.2018.279-297,Crossref https://doi.org/10.24197/aefd.2-3.2018.279-297,link (DOI)
+2761,url,,https://doi.org/10.1016/j.amepre.2004.02.002,Crossref https://doi.org/10.1016/j.amepre.2004.02.002,link (DOI)
+2762,url,,https://doi.org/10.29252/acadpub.aassjournal.5.3.63,Crossref https://doi.org/10.29252/acadpub.aassjournal.5.3.63,link (DOI)
+2763,url,,https://doi.org/10.1080/11745398.2017.1307120,Crossref https://doi.org/10.1080/11745398.2017.1307120,link (DOI)
+2764,url,,https://doi.org/10.1080/11745398.2004.10600947,Crossref https://doi.org/10.1080/11745398.2004.10600947,link (DOI)
+2767,url,,https://doi.org/10.5672/apunts.2014-0983.es.(2020/4).142.09,Crossref https://doi.org/10.5672/apunts.2014-0983.es.(2020/4).142.09,link (DOI)
+2768,url,,https://doi.org/10.1111/j.1469-8749.2010.03819.x,Crossref https://doi.org/10.1111/j.1469-8749.2010.03819.x,link (DOI)
+2769,url,,https://doi.org/10.1016/j.apmr.2016.02.029,Crossref https://doi.org/10.1016/j.apmr.2016.02.029,link (DOI)
+2771,url,,https://doi.org/10.1111/aor.13053,Crossref https://doi.org/10.1111/aor.13053,link (DOI)
+2773,url,,https://doi.org/10.3109/07434618.2015.1136686,Crossref https://doi.org/10.3109/07434618.2015.1136686,link (DOI)
+2774,url,,https://doi.org/10.1007/978-3-319-56541-5_18,Crossref https://doi.org/10.1007/978-3-319-56541-5_18,link (DOI)
+2775,url,,https://doi.org/10.29359/bjhpa.10.1.07,Crossref https://doi.org/10.29359/bjhpa.10.1.07,link (DOI)
+2778,url,,https://doi.org/10.1136/bjsports-2017-098256,Crossref https://doi.org/10.1136/bjsports-2017-098256,link (DOI)
+2779,url,,https://doi.org/10.1057/978-1-137-47901-3_17,Crossref https://doi.org/10.1057/978-1-137-47901-3_17,link (DOI)
+2780,url,,https://doi.org/10.1136/bjsports-2020-102756,Crossref https://doi.org/10.1136/bjsports-2020-102756,link (DOI)
+2781,url,,https://doi.org/10.1136/bjsports-2016-097372.320,Crossref https://doi.org/10.1136/bjsports-2016-097372.320,link (DOI)
+2782,url,,https://doi.org/10.1136/bjsports-2020-102616,Crossref https://doi.org/10.1136/bjsports-2020-102616,link (DOI)
+2783,url,,https://doi.org/10.1136/bjsports-2017-098864,Crossref https://doi.org/10.1136/bjsports-2017-098864,link (DOI)
+2784,url,,https://doi.org/10.1136/bjsports-2018-100170,Crossref https://doi.org/10.1136/bjsports-2018-100170,link (DOI)
+2785,url,,https://doi.org/10.1177/0264619620967697,Crossref https://doi.org/10.1177/0264619620967697,link (DOI)
+2787,url,,https://doi.org/10.1177/0885728808315333,Crossref https://doi.org/10.1177/0885728808315333,link (DOI)
+2788,url,,https://doi.org/10.1097/jsm.0000000000000407,Crossref https://doi.org/10.1097/jsm.0000000000000407,link (DOI)
+2791,url,,https://doi.org/10.1177/2167479520942739,Crossref https://doi.org/10.1177/2167479520942739,link (DOI)
+2792,url,,https://doi.org/10.1177/2167479518784278,Crossref https://doi.org/10.1177/2167479518784278,link (DOI)
+2793,url,,https://doi.org/10.1177/2167479519896542,Crossref https://doi.org/10.1177/2167479519896542,link (DOI)
+2794,url,,https://doi.org/10.1177/2167479518811381,Crossref https://doi.org/10.1177/2167479518811381,link (DOI)
+2799,url,,https://doi.org/10.20396/conex.v16i4.8648674,Crossref https://doi.org/10.20396/conex.v16i4.8648674,link (DOI)
+2801,url,,https://doi.org/10.1007/s13668-020-00317-1,Crossref https://doi.org/10.1007/s13668-020-00317-1,link (DOI)
+2803,url,,https://doi.org/10.1111/dmcn.14064,Crossref https://doi.org/10.1111/dmcn.14064,link (DOI)
+2804,url,,https://doi.org/10.1111/dmcn.13464,Crossref https://doi.org/10.1111/dmcn.13464,link (DOI)
+2805,url,,https://doi.org/10.1080/17518423.2020.1819458,Crossref https://doi.org/10.1080/17518423.2020.1819458,link (DOI)
+2807,url,,https://doi.org/10.1080/09687599.2020.1756746,Crossref https://doi.org/10.1080/09687599.2020.1756746,link (DOI)
+2808,url,,https://doi.org/10.1016/j.dhjo.2016.10.007,Crossref https://doi.org/10.1016/j.dhjo.2016.10.007,link (DOI)
+2809,url,,https://doi.org/10.1016/j.dhjo.2018.04.002,OpenAlex https://openalex.org/W2803669022,link (DOI ou acesso aberto)
+2810,url,,https://doi.org/10.1016/j.dhjo.2011.12.002,Crossref https://doi.org/10.1016/j.dhjo.2011.12.002,link (DOI)
+2811,url,,https://doi.org/10.1080/09638280410001711432,Crossref https://doi.org/10.1080/09638280410001711432,link (DOI)
+2812,url,,https://doi.org/10.1080/09638288.2017.1323234,Crossref https://doi.org/10.1080/09638288.2017.1323234,link (DOI)
+2813,url,,https://doi.org/10.1080/0963828021000031025,Crossref https://doi.org/10.1080/0963828021000031025,link (DOI)
+2814,url,,https://doi.org/10.1080/09638288.2017.1402961,Crossref https://doi.org/10.1080/09638288.2017.1402961,link (DOI)
+2815,url,,https://doi.org/10.3109/09638288.2014.918194,Crossref https://doi.org/10.3109/09638288.2014.918194,link (DOI)
+2816,url,,https://doi.org/10.1080/09638288.2020.1734106,Crossref https://doi.org/10.1080/09638288.2020.1734106,link (DOI)
+2817,url,,https://doi.org/10.1080/09638288.2020.1849427,Crossref https://doi.org/10.1080/09638288.2020.1849427,link (DOI)
+2818,url,,https://doi.org/10.1080/17483107.2020.1807620,Crossref https://doi.org/10.1080/17483107.2020.1807620,link (DOI)
+2819,url,,https://doi.org/10.1002/dta.1734,Crossref https://doi.org/10.1002/dta.1734,link (DOI)
+2821,url,,https://doi.org/10.1080/03601270903534945,Crossref https://doi.org/10.1080/03601270903534945,link (DOI)
+2823,url,,https://doi.org/10.1007/s00421-017-3596-y,Crossref https://doi.org/10.1007/s00421-017-3596-y,link (DOI)
+2827,url,,https://doi.org/10.1519/00124278-200605000-00011,Crossref https://doi.org/10.1519/00124278-200605000-00011,link (DOI)
+2828,url,,https://doi.org/10.1080/08856257.2020.1842973,Crossref https://doi.org/10.1080/08856257.2020.1842973,link (DOI)
+2829,url,,https://doi.org/10.1080/17461391.2020.1834623,Crossref https://doi.org/10.1080/17461391.2020.1834623,link (DOI)
+2830,url,,https://doi.org/10.3727/152599517x14942648527473,Crossref https://doi.org/10.3727/152599517x14942648527473,link (DOI)
+2832,url,,https://doi.org/10.1007/978-3-319-76792-5_3,Crossref https://doi.org/10.1007/978-3-319-76792-5_3,link (DOI)
+2837,url,,https://doi.org/10.1080/17542863.2017.1394419,Crossref https://doi.org/10.1080/17542863.2017.1394419,link (DOI)
+2838,url,,https://doi.org/10.1080/1034912x.2017.1400660,Crossref https://doi.org/10.1080/1034912x.2017.1400660,link (DOI)
+2839,url,,https://doi.org/10.1080/10349120902868558,Crossref https://doi.org/10.1080/10349120902868558,link (DOI)
+2841,url,,https://doi.org/10.1080/24711616.2018.1538711,Crossref https://doi.org/10.1080/24711616.2018.1538711,link (DOI)
+2843,url,,https://doi.org/10.1080/24748668.2017.1348059,Crossref https://doi.org/10.1080/24748668.2017.1348059,link (DOI)
+2844,url,,https://doi.org/10.1007/s00038-017-0982-5,Crossref https://doi.org/10.1007/s00038-017-0982-5,link (DOI)
+2845,url,,https://doi.org/10.1080/1612197x.2020.1810865,Crossref https://doi.org/10.1080/1612197x.2020.1810865,link (DOI)
+2846,url,,https://doi.org/10.1108/ijsms-04-2020-0046,Crossref https://doi.org/10.1108/ijsms-04-2020-0046,link (DOI)
+2848,url,,https://doi.org/10.1123/ijspp.2016-0802,Crossref https://doi.org/10.1123/ijspp.2016-0802,link (DOI)
+2849,url,,https://doi.org/10.1123/ijspp.2017-0326,Crossref https://doi.org/10.1123/ijspp.2017-0326,link (DOI)
+2850,url,,https://doi.org/10.1123/ijspp.2017-0683,Crossref https://doi.org/10.1123/ijspp.2017-0683,link (DOI)
+2852,url,,https://doi.org/10.1177/1747954117746495,Crossref https://doi.org/10.1177/1747954117746495,link (DOI)
+2854,url,,https://doi.org/10.1123/jab.2016-0143,Crossref https://doi.org/10.1123/jab.2016-0143,link (DOI)
+2856,url,,https://doi.org/10.1111/jar.12332,Crossref https://doi.org/10.1111/jar.12332,link (DOI)
+2858,url,,https://doi.org/10.1002/casp.2387,Crossref https://doi.org/10.1002/casp.2387,link (DOI)
+2859,url,,https://doi.org/10.11114/jets.v6i6.3231,Crossref https://doi.org/10.11114/jets.v6i6.3231,link (DOI)
+2864,url,,https://doi.org/10.1016/j.jhlste.2017.06.003,Crossref https://doi.org/10.1016/j.jhlste.2017.06.003,link (DOI)
+2872,url,,https://doi.org/10.3109/13668250.2017.1283684,Crossref https://doi.org/10.3109/13668250.2017.1283684,link (DOI)
+2873,url,,https://doi.org/10.1177/1744629520957445,OpenAlex https://openalex.org/W3092632936,link (DOI ou acesso aberto)
+2874,url,,https://doi.org/10.1111/j.1365-2788.2004.00502.x,Crossref https://doi.org/10.1111/j.1365-2788.2004.00502.x,link (DOI)
+2875,url,,https://doi.org/10.1046/j.1365-2788.2002.00415.x,Crossref https://doi.org/10.1046/j.1365-2788.2002.00415.x,link (DOI)
+2876,url,,https://doi.org/10.9782/jisne-d-15-00020.1,Crossref https://doi.org/10.9782/jisne-d-15-00020.1,link (DOI)
+2877,url,,https://doi.org/10.1080/00222216.2004.11950017,Crossref https://doi.org/10.1080/00222216.2004.11950017,link (DOI)
+2878,url,,https://doi.org/10.1080/00222216.2012.11950275,Crossref https://doi.org/10.1080/00222216.2012.11950275,link (DOI)
+2880,url,,https://doi.org/10.1089/neu.2016.4715,Crossref https://doi.org/10.1089/neu.2016.4715,link (DOI)
+2885,url,,https://doi.org/10.1080/07303084.1999.10605645,Crossref https://doi.org/10.1080/07303084.1999.10605645,link (DOI)
+2886,url,,https://doi.org/10.1589/jpts.30.960,Crossref https://doi.org/10.1589/jpts.30.960,link (DOI)
+2887,url,,https://doi.org/10.1353/jsm.2018.0010,Crossref https://doi.org/10.1353/jsm.2018.0010,link (DOI)
+2889,url,,https://doi.org/10.1080/02640414.2017.1398883,Crossref https://doi.org/10.1080/02640414.2017.1398883,link (DOI)
+2890,url,,https://doi.org/10.1519/jsc.0000000000002569,Crossref https://doi.org/10.1519/jsc.0000000000002569,link (DOI)
+2891,url,,https://doi.org/10.1519/jsc.0000000000001525,Crossref https://doi.org/10.1519/jsc.0000000000001525,link (DOI)
+2892,url,,https://doi.org/10.1080/15287394.2010.491042,Crossref https://doi.org/10.1080/15287394.2010.491042,link (DOI)
+2893,url,,https://doi.org/10.1080/13676261.2017.1313969,Crossref https://doi.org/10.1080/13676261.2017.1313969,link (DOI)
+2896,url,,https://doi.org/10.1080/01490409609513283,Crossref https://doi.org/10.1080/01490409609513283,link (DOI)
+2897,url,,https://doi.org/10.1080/01490400.2019.1686446,Crossref https://doi.org/10.1080/01490400.2019.1686446,link (DOI)
+2898,url,,https://doi.org/10.1080/01490400903430889,Crossref https://doi.org/10.1080/01490400903430889,link (DOI)
+2899,url,,https://doi.org/10.1080/02614360903071688,Crossref https://doi.org/10.1080/02614360903071688,link (DOI)
+2900,url,,https://doi.org/10.1080/14927713.2003.9649939,Crossref https://doi.org/10.1080/14927713.2003.9649939,link (DOI)
+2901,url,,https://doi.org/10.1080/14927713.2003.9649937,Crossref https://doi.org/10.1080/14927713.2003.9649937,link (DOI)
+2902,url,,https://doi.org/10.35699/1981-3171.2018.1944,Crossref https://doi.org/10.35699/1981-3171.2018.1944,link (DOI)
+2903,url,,https://doi.org/10.1057/978-1-137-43522-4_10,Crossref https://doi.org/10.1057/978-1-137-43522-4_10,link (DOI)
+2908,url,,https://doi.org/10.6063/motricidade.16033,Crossref https://doi.org/10.6063/motricidade.16033,link (DOI)
+2917,url,,https://doi.org/10.1007/978-3-319-72481-2_12,Crossref https://doi.org/10.1007/978-3-319-72481-2_12,link (DOI)
+2920,url,,https://doi.org/10.1080/01942638.2017.1287810,Crossref https://doi.org/10.1080/01942638.2017.1287810,link (DOI)
+2921,url,,https://doi.org/10.14434/pders.v36i2.23718,Crossref https://doi.org/10.14434/pders.v36i2.23718,link (DOI)
+2926,url,,https://doi.org/10.1016/j.pmr.2018.01.014,Crossref https://doi.org/10.1016/j.pmr.2018.01.014,link (DOI)
+2927,url,,https://doi.org/10.1016/j.pmr.2018.01.005,Crossref https://doi.org/10.1016/j.pmr.2018.01.005,link (DOI)
+2928,url,,https://doi.org/10.1016/j.pmr.2018.01.012,Crossref https://doi.org/10.1016/j.pmr.2018.01.012,link (DOI)
+2929,url,,https://doi.org/10.1016/j.ptsp.2018.04.021,Crossref https://doi.org/10.1016/j.ptsp.2018.04.021,link (DOI)
+2930,url,,https://doi.org/10.1016/j.physio.2016.08.004,Crossref https://doi.org/10.1016/j.physio.2016.08.004,link (DOI)
+2931,url,,https://doi.org/10.5114/pq.2018.79742,Crossref https://doi.org/10.5114/pq.2018.79742,link (DOI)
+2932,url,,https://doi.org/10.1016/j.pmrj.2017.02.017,Crossref https://doi.org/10.1016/j.pmrj.2017.02.017,link (DOI)
+2935,url,,https://doi.org/10.1515/pjst-2017-0003,Crossref https://doi.org/10.1515/pjst-2017-0003,link (DOI)
+2937,url,,https://doi.org/10.1016/j.psychsport.2013.10.001,Crossref https://doi.org/10.1016/j.psychsport.2013.10.001,link (DOI)
+2938,url,,https://doi.org/10.1016/j.psychsport.2017.12.003,Crossref https://doi.org/10.1016/j.psychsport.2017.12.003,link (DOI)
+2939,url,,https://doi.org/10.1177/0033354917706956,Crossref https://doi.org/10.1177/0033354917706956,link (DOI)
+2940,url,,https://doi.org/10.1080/14719030902989540,Crossref https://doi.org/10.1080/14719030902989540,link (DOI)
+2941,url,,https://doi.org/10.1177/1049732314548596,Crossref https://doi.org/10.1177/1049732314548596,link (DOI)
+2942,url,,https://doi.org/10.1080/2159676x.2012.685099,Crossref https://doi.org/10.1080/2159676x.2012.685099,link (DOI)
+2943,url,,https://doi.org/10.1080/2159676x.2017.1311278,OpenAlex https://openalex.org/W2605136787,link (DOI ou acesso aberto)
+2944,url,,https://doi.org/10.1080/2159676x.2017.1393004,Crossref https://doi.org/10.1080/2159676x.2017.1393004,link (DOI)
+2945,url,,https://doi.org/10.1080/2159676x.2017.1407355,Crossref https://doi.org/10.1080/2159676x.2017.1407355,link (DOI)
+2946,url,,https://doi.org/10.1080/2159676x.2019.1645037,Crossref https://doi.org/10.1080/2159676x.2019.1645037,link (DOI)
+2948,url,,https://doi.org/10.2511/rpsd.35.3-4.93,Crossref https://doi.org/10.2511/rpsd.35.3-4.93,link (DOI)
+2949,url,,https://doi.org/10.1016/j.ridd.2015.12.004,Crossref https://doi.org/10.1016/j.ridd.2015.12.004,link (DOI)
+2950,url,,https://doi.org/10.1080/13569783.2017.1326807,Crossref https://doi.org/10.1080/13569783.2017.1326807,link (DOI)
+2954,url,,https://doi.org/10.31501/rbcm.v25i2.6814,Crossref https://doi.org/10.31501/rbcm.v25i2.6814,link (DOI)
+2955,url,,https://doi.org/10.31501/rbcm.v26i3.7308,Crossref https://doi.org/10.31501/rbcm.v26i3.7308,link (DOI)
+2957,url,,https://doi.org/10.1016/j.rbce.2016.08.002,Crossref https://doi.org/10.1016/j.rbce.2016.08.002,link (DOI)
+2958,url,,https://doi.org/10.5007/1980-0037.2017v19n2p196,Crossref https://doi.org/10.5007/1980-0037.2017v19n2p196,link (DOI)
+2972,url,,https://doi.org/10.1111/jar.12052,Crossref https://doi.org/10.1111/jar.12052,link (DOI)
+2974,url,,https://doi.org/10.5432/ijshs.201630,Crossref https://doi.org/10.5432/ijshs.201630,link (DOI)
+2975,url,,https://doi.org/10.14295/idonline.v12i42.1403,Crossref https://doi.org/10.14295/idonline.v12i42.1403,link (DOI)
+2976,volume,,2014 (S1A),Crossref https://doi.org/10.5628/rpcd.14.s1a.130,volume da revista
+2977,volume,,2014,Crossref https://doi.org/10.5628/rpcd.14.s1a.219,volume da revista
+2984,url,,https://doi.org/10.1111/sms.13229,Crossref https://doi.org/10.1111/sms.13229,link (DOI)
+2985,url,,https://doi.org/10.17770/sie2018vol1.3440,Crossref https://doi.org/10.17770/sie2018vol1.3440,link (DOI)
+2986,url,,https://doi.org/10.15391/snsv.2017-5.005,Crossref https://doi.org/10.15391/snsv.2017-5.005,link (DOI)
+2987,url,,https://doi.org/10.15391/snsv.2017-2.004,Crossref https://doi.org/10.15391/snsv.2017-2.004,link (DOI)
+2988,url,,https://doi.org/10.1111/j.1365-2214.2012.01390.x,Crossref https://doi.org/10.1111/j.1365-2214.2012.01390.x,link (DOI)
+2989,url,,https://doi.org/10.1038/s41393-017-0007-5,Crossref https://doi.org/10.1038/s41393-017-0007-5,link (DOI)
+2990,url,,https://doi.org/10.1080/17430437.2017.1421174,Crossref https://doi.org/10.1080/17430437.2017.1421174,link (DOI)
+2991,url,,https://doi.org/10.1080/17430437.2018.1445996,Crossref https://doi.org/10.1080/17430437.2018.1445996,link (DOI)
+2993,url,,https://doi.org/10.1108/sbm-10-2016-0068,Crossref https://doi.org/10.1108/sbm-10-2016-0068,link (DOI)
+2994,url,,https://doi.org/10.1080/17511321.2012.667828,Crossref https://doi.org/10.1080/17511321.2012.667828,link (DOI)
+2995,url,,https://doi.org/10.1080/14763141.2017.1384051,Crossref https://doi.org/10.1080/14763141.2017.1384051,link (DOI)
+2998,url,,https://doi.org/10.1080/09523367.2017.1337000,Crossref https://doi.org/10.1080/09523367.2017.1337000,link (DOI)
+2999,url,,https://doi.org/10.23736/s0022-4707.17.07722-2,Crossref https://doi.org/10.23736/s0022-4707.17.07722-2,link (DOI)
+3003,volume,,51 (3),Crossref https://doi.org/10.18666/trj-2017-v51-i3-7550,volume da revista
+3008,url,,https://doi.org/10.18666/trj-2018-v52-i2-8774,Crossref https://doi.org/10.18666/trj-2018-v52-i2-8774,link (DOI)
+3015,url,,https://doi.org/10.3233/wor-2012-1390,Crossref https://doi.org/10.3233/wor-2012-1390,link (DOI)
+3016,url,,https://doi.org/10.1080/04419057.2001.9674237,Crossref https://doi.org/10.1080/04419057.2001.9674237,link (DOI)
+3054,paginas,,11-16,Crossref https://doi.org/10.1590/s1517-86922005000100002,páginas
+3084,paginas,,58-66,Crossref https://doi.org/10.5628/rpcd.14.s1a.58,páginas
+3085,paginas,,296-307,Crossref https://doi.org/10.5628/rpcd.14.s1a.0296,páginas
+3086,paginas,,687-706,Crossref https://doi.org/10.1123/apaq.2022-0139,páginas
+3087,paginas,,6891,Crossref https://doi.org/10.3390/ijerph20196891,páginas
+3088,paginas,,58-67,Crossref https://doi.org/10.5365/wpsar.2023.14.3.978,páginas
+3096,paginas,,2785,Crossref https://doi.org/10.3390/ani13172785,páginas
+3102,paginas,,9097,Crossref https://doi.org/10.3390/app13169097,páginas
+3110,paginas,,1395,Crossref https://doi.org/10.3390/atmos14091395,páginas
+3111,volume,,51,Crossref https://doi.org/10.21134/eurjhm.2023.51.5,volume da revista
+3113,paginas,,100554,Crossref https://doi.org/10.1016/j.mhpa.2023.100554,páginas
+3121,paginas,,107,Crossref https://doi.org/10.3390/diseases11030107,páginas
+3127,paginas,,102457,Crossref https://doi.org/10.1016/j.psychsport.2023.102457,páginas
+3128,paginas,,e001575,Crossref https://doi.org/10.1136/bmjsem-2023-001575,páginas
+3129,paginas,,e0001367,Crossref https://doi.org/10.1371/journal.pgph.0001367,páginas
+3130,paginas,,104766,Crossref https://doi.org/10.1016/j.tourman.2023.104766,páginas
+3139,paginas,,7489,Crossref https://doi.org/10.3390/s23177489,páginas
+3143,paginas,,3163,Crossref https://doi.org/10.3390/nu15143163,páginas
+3152,paginas,,849,Crossref https://doi.org/10.3390/healthcare11060849,páginas
+3154,paginas,,141,Crossref https://doi.org/10.3390/socsci12030141,páginas
+3160,paginas,,100091,Crossref https://doi.org/10.1016/j.annale.2023.100091,páginas
+3161,paginas,,2578,Crossref https://doi.org/10.3390/nu15112578,páginas
+3162,paginas,,389,Crossref https://doi.org/10.3390/bs13050389,páginas
+3164,paginas,,6134,Crossref https://doi.org/10.3390/ijerph20126134,páginas
+3165,paginas,,6813,Crossref https://doi.org/10.3390/app13116813,páginas
+3168,paginas,,3909,Crossref https://doi.org/10.3390/ijerph20053909,páginas
+3172,paginas,,50,Crossref https://doi.org/10.3390/laws12030050,páginas
+3176,paginas,,2491,Crossref https://doi.org/10.3390/ijerph20032491,páginas
+3189,paginas,,3779,Crossref https://doi.org/10.3390/ijerph20053779,páginas
+3193,paginas,,303-322,Crossref https://doi.org/10.1123/apaq.2022-0046,páginas
+3195,paginas,,3050,Crossref https://doi.org/10.3390/app13053050,páginas
+3203,paginas,,1692,Crossref https://doi.org/10.3390/healthcare11121692,páginas
+3204,paginas,,100413,Crossref https://doi.org/10.1016/j.apunsm.2023.100413,páginas
+3207,paginas,,57,Crossref https://doi.org/10.3390/sports11030057,páginas
+3209,paginas,,7-7,Crossref https://doi.org/10.5507/euj.2022.015,páginas
+3211,paginas,,e16211,Crossref https://doi.org/10.1016/j.heliyon.2023.e16211,páginas
+3212,paginas,,6166,Crossref https://doi.org/10.3390/ijerph20126166,páginas
+3226,paginas,,1027,Crossref https://doi.org/10.3390/healthcare11071027,páginas
+3230,paginas,,1207,Crossref https://doi.org/10.3390/su15021207,páginas
+3237,paginas,,e001467,Crossref https://doi.org/10.1136/bmjsem-2022-001467,páginas
+3254,paginas,,e15785,Crossref https://doi.org/10.7717/peerj.15785,páginas
+3273,volume,,6 (3),Crossref https://doi.org/10.33438/ijdshs.1281462,volume da revista
+3276,volume,,31 (2),Crossref https://doi.org/10.1080/23750472.2023.2292225,volume da revista
+3276,paginas,,336-351,Crossref https://doi.org/10.1080/23750472.2023.2292225,páginas
+3321,volume,,24 (11),Crossref https://doi.org/10.1080/14763141.2023.2242323,volume da revista
+3321,paginas,,3190-3204,Crossref https://doi.org/10.1080/14763141.2023.2242323,páginas
+3346,paginas,,135,Crossref https://doi.org/10.3390/s23010135,páginas
+3350,paginas,,100165,Crossref https://doi.org/10.1016/j.clinsp.2023.100165,páginas
+3356,volume,,38 (5),Crossref https://doi.org/10.1080/08856257.2022.2148601,volume da revista
+3356,paginas,,645-658,Crossref https://doi.org/10.1080/08856257.2022.2148601,páginas
+3366,paginas,,e0280379,Crossref https://doi.org/10.1371/journal.pone.0280379,páginas
+3433,volume,,103 (8),Crossref https://doi.org/10.1097/phm.0000000000002434,volume da revista
+3434,paginas,,1562,Crossref https://doi.org/10.3390/healthcare12161562,páginas
+3437,paginas,,6860,Crossref https://doi.org/10.3390/app14166860,páginas
+3441,paginas,,291,Crossref https://doi.org/10.3390/sports12110291,páginas
+3442,paginas,,100748,Crossref https://doi.org/10.1016/j.resplu.2024.100748,páginas
+3449,paginas,,e0304747,OpenAlex https://openalex.org/W4402898777,páginas
+3459,paginas,,101646,Crossref https://doi.org/10.1016/j.dhjo.2024.101646,páginas
+3468,paginas,,2434,Crossref https://doi.org/10.3390/healthcare12232434,páginas
+3476,paginas,,1250,Crossref https://doi.org/10.3390/life14101250,páginas
+3491,paginas,,104174,Crossref https://doi.org/10.1016/j.medengphy.2024.104174,páginas
+3494,paginas,,3812,Crossref https://doi.org/10.3390/app14093812,páginas
+3497,paginas,,104889,Crossref https://doi.org/10.1016/j.idnow.2024.104889,páginas
+3503,paginas,,e002096,Crossref https://doi.org/10.1136/bmjsem-2024-002096,páginas
+3511,paginas,,94,Crossref https://doi.org/10.3390/sports12040094,páginas
+3515,paginas,,e0302596,Crossref https://doi.org/10.1371/journal.pone.0302596,páginas
+3516,paginas,,103896,Crossref https://doi.org/10.1016/j.jtherbio.2024.103896,páginas
+3522,paginas,,2-2,Crossref https://doi.org/10.5507/euj.2023.009,páginas
+3531,paginas,,101767,Crossref https://doi.org/10.1016/j.bonr.2024.101767,páginas
+3535,paginas,,2923,Crossref https://doi.org/10.3390/app14072923,páginas
+3542,paginas,,102591,Crossref https://doi.org/10.1016/j.psychsport.2024.102591,páginas
+3546,paginas,,102099,Crossref https://doi.org/10.1016/j.foot.2024.102099,páginas
+3553,paginas,,108,Crossref https://doi.org/10.3390/jfmk9020108,páginas
+3554,paginas,,e001991,Crossref https://doi.org/10.1136/bmjsem-2024-001991,páginas
+3557,paginas,,1136,Crossref https://doi.org/10.3390/medicina60071136,páginas
+3559,paginas,,e001794,Crossref https://doi.org/10.1136/bmjsem-2023-001794,páginas
+3561,paginas,,e0298297,Crossref https://doi.org/10.1371/journal.pone.0298297,páginas
+3563,paginas,,e081942,Crossref https://doi.org/10.1136/bmjopen-2023-081942,páginas
+3569,paginas,,e001835,Crossref https://doi.org/10.1136/bmjsem-2023-001835,páginas
+3582,paginas,,147,Crossref https://doi.org/10.3390/sports12060147,páginas
+3585,paginas,,101081,Crossref https://doi.org/10.1016/j.bjpt.2024.101081,páginas
+3586,paginas,,110,Crossref https://doi.org/10.3390/sports12040110,páginas
+3602,paginas,,525,Crossref https://doi.org/10.3390/healthcare12050525,páginas
+3613,paginas,,100556,Crossref https://doi.org/10.1016/j.xinn.2023.100556,páginas
+3617,paginas,,102588,Crossref https://doi.org/10.1016/j.psychsport.2023.102588,páginas
+3649,paginas,,100270,Crossref https://doi.org/10.1016/j.peh.2023.100270,páginas
+3675,paginas,,463,Crossref https://doi.org/10.3390/healthcare12040463,páginas
+3678,paginas,,580,Crossref https://doi.org/10.3390/healthcare12050580,páginas
+3684,volume,,19 (4),Crossref https://doi.org/10.1080/17511321.2024.2418135,volume da revista
+3684,paginas,,424-440,Crossref https://doi.org/10.1080/17511321.2024.2418135,páginas
+3691,volume,,17 (4),Crossref https://doi.org/10.1080/19406940.2024.2442931,volume da revista
+3691,paginas,,755-766,Crossref https://doi.org/10.1080/19406940.2024.2442931,páginas
+3695,volume,,28 (22),OpenAlex https://openalex.org/W4402517805,volume da revista
+3695,paginas,,3661-3674,OpenAlex https://openalex.org/W4402517805,páginas
+3702,paginas,,1-18,Crossref https://doi.org/10.1080/17511321.2024.2432950,páginas
+3706,volume,,30 (6),Crossref https://doi.org/10.1080/23750472.2024.2398463,volume da revista
+3706,paginas,,1284-1292,Crossref https://doi.org/10.1080/23750472.2024.2398463,páginas
+3708,volume,,19 (2),Crossref https://doi.org/10.1080/1750984x.2024.2416967,volume da revista
+3708,paginas,,210-231,Crossref https://doi.org/10.1080/1750984x.2024.2416967,páginas
+3719,volume,,56 (1),Crossref https://doi.org/10.1007/s10803-024-06566-1,volume da revista
+3719,paginas,,162-182,Crossref https://doi.org/10.1007/s10803-024-06566-1,páginas
+3725,paginas,,225-241,Crossref https://doi.org/10.1177/13548565241303317,páginas
+3728,volume,,14 (3),Crossref https://doi.org/10.1177/21674795241286478,volume da revista
+3728,paginas,,1086-1111,Crossref https://doi.org/10.1177/21674795241286478,páginas
+3730,volume,,30 (6),Crossref https://doi.org/10.1080/23750472.2024.2406798,volume da revista
+3730,paginas,,1328-1344,Crossref https://doi.org/10.1080/23750472.2024.2406798,páginas
+3737,volume,,6,Crossref https://doi.org/10.3389/frvir.2025.1561021,volume da revista
+3739,volume,,14 (3),Crossref https://doi.org/10.1037/spy0000377,volume da revista
+3739,paginas,,398-416,Crossref https://doi.org/10.1037/spy0000377,páginas
+3751,paginas,,101511,Crossref https://doi.org/10.1016/j.dhjo.2023.101511,páginas
+3758,volume,,30 (6),Crossref https://doi.org/10.1080/23750472.2024.2420049,volume da revista
+3758,paginas,,1407-1427,Crossref https://doi.org/10.1080/23750472.2024.2420049,páginas
+3764,volume,,48 (6),Crossref https://doi.org/10.1080/10790268.2024.2408053,volume da revista
+3764,paginas,,1100-1111,Crossref https://doi.org/10.1080/10790268.2024.2408053,páginas
+3767,volume,,49 (5),Crossref https://doi.org/10.1097/pxr.0000000000000429,volume da revista
+3767,paginas,,555-558,Crossref https://doi.org/10.1097/pxr.0000000000000429,páginas
+3773,volume,,30 (6),Crossref https://doi.org/10.1080/23750472.2024.2382827,volume da revista
+3773,paginas,,1207-1214,Crossref https://doi.org/10.1080/23750472.2024.2382827,páginas
+3779,volume,,31 (3),Crossref https://doi.org/10.1080/23750472.2024.2354196,volume da revista
+3779,paginas,,573-590,Crossref https://doi.org/10.1080/23750472.2024.2354196,páginas
+3788,paginas,,15,Crossref https://doi.org/10.3390/bioengineering11010015,páginas
+3797,paginas,,889,Crossref https://doi.org/10.3390/su16020889,páginas
+3801,paginas,,100434,Crossref https://doi.org/10.1016/j.apunsm.2024.100434,páginas
+3802,volume,,10 (4),Crossref https://doi.org/10.1080/24704067.2024.2329221,volume da revista
+3802,paginas,,534-559,Crossref https://doi.org/10.1080/24704067.2024.2329221,páginas
+3804,paginas,,269,Crossref https://doi.org/10.3390/app14010269,páginas
+3814,paginas,,102535,Crossref https://doi.org/10.1016/j.psychsport.2023.102535,páginas
+3816,paginas,,1225198,OpenAlex https://openalex.org/W4392859110,páginas
+3829,volume,,31 (4),Crossref https://doi.org/10.1080/17408989.2024.2367494,volume da revista
+3829,paginas,,490-504,Crossref https://doi.org/10.1080/17408989.2024.2367494,páginas
+3836,paginas,,52,Crossref https://doi.org/10.3390/medicina60010052,páginas
+3860,paginas,,112168,Crossref https://doi.org/10.1016/j.nut.2023.112168,páginas
+3861,paginas,,1116,Crossref https://doi.org/10.3390/rel14091116,páginas
+3862,paginas,,166,Crossref https://doi.org/10.3390/jfmk8040166,páginas
+3870,paginas,,102501,Crossref https://doi.org/10.1016/j.psychsport.2023.102501,páginas
+3871,paginas,,151,Crossref https://doi.org/10.3390/sports11080151,páginas
+3872,paginas,,e001730,Crossref https://doi.org/10.1136/bmjsem-2023-001730,páginas
+3892,paginas,,2712,Crossref https://doi.org/10.3390/nu16162712,páginas
+3894,paginas,,2114,Crossref https://doi.org/10.3390/healthcare12212114,páginas
+3901,volume,,17 (4),Crossref https://doi.org/10.1123/ijsc.2024-0055,volume da revista
+3903,paginas,,102-114,Crossref https://doi.org/10.1177/15588661241239047,páginas
+3912,volume,,65,Crossref https://doi.org/10.1016/j.jbiomech.2017.10.040,volume da revista
+3919,paginas,,74-82,Crossref https://doi.org/10.51371/issn.1840-2976.2021.15.1.9,páginas
+3940,paginas,,e001945,Crossref https://doi.org/10.1136/bmjsem-2024-001945,páginas
+3949,paginas,,84,Crossref https://doi.org/10.3390/mps7050084,páginas
+3955,paginas,,250,Crossref https://doi.org/10.3390/sports12090250,páginas
+4010,paginas,,e001025,Crossref https://doi.org/10.1136/bmjsem-2020-001025,páginas
+4036,paginas,,93-101,Crossref https://doi.org/10.1016/j.apunts.2016.11.002,páginas
+4053,paginas,,135,Crossref https://doi.org/10.4025/reveducfis.v25i1.19773,páginas
+4054,paginas,,240-251,Crossref https://doi.org/10.3280/ess1-2021oa11886,páginas
+4056,paginas,,e27048,Crossref https://doi.org/10.22456/1982-8918.113969,páginas
+4111,volume,,68,Crossref https://doi.org/10.1016/j.psychsport.2023.102457,volume da revista
+4111,paginas,,102457,Crossref https://doi.org/10.1016/j.psychsport.2023.102457,páginas
+4115,paginas,,8-8,Crossref https://doi.org/10.5507/euj.2021.013,páginas
+4132,paginas,,103369,Crossref https://doi.org/10.1016/j.apergo.2021.103369,páginas
+4141,paginas,,101941,Crossref https://doi.org/10.1016/j.psychsport.2021.101941,páginas
+4147,paginas,,8515,Crossref https://doi.org/10.3390/ijerph18168515,páginas
+4148,paginas,,8933,Crossref https://doi.org/10.3390/app11198933,páginas
+4154,paginas,,102205,Crossref https://doi.org/10.1016/j.tmaid.2021.102205,páginas
+4160,paginas,,8303,Crossref https://doi.org/10.3390/s21248303,páginas
+4162,paginas,,e12108,Crossref https://doi.org/10.15628/rbept.2022.12108,páginas
+4174,paginas,,502981,OpenAlex https://openalex.org/W3090548186,páginas
+4175,paginas,,e18311427402,Crossref https://doi.org/10.33448/rsd-v11i4.27402,páginas
+4176,paginas,,e269111234340,Crossref https://doi.org/10.33448/rsd-v11i12.34340,páginas
+4185,paginas,,3-3,Crossref https://doi.org/10.5507/euj.2021.014,páginas
+4187,paginas,,14059,Crossref https://doi.org/10.3390/ijerph192114059,páginas
+4188,paginas,,e022002,Crossref https://doi.org/10.20396/conex.v20i00.8660089,páginas
+4189,paginas,,1-19,Crossref https://doi.org/10.53660/clm-272-273,páginas
+4190,paginas,,679-687,Crossref https://doi.org/10.1111/scd.12627,páginas
+4191,paginas,,700-706,Crossref https://doi.org/10.1111/scd.12616,páginas
+4192,volume,,23 (1),Crossref https://doi.org/10.36311/2674-8681.2022.v23n1.p131-144,volume da revista
+4193,paginas,,787-790,Crossref https://doi.org/10.1123/ijspp.2021-0237,páginas
+4196,paginas,,346-351,Crossref https://doi.org/10.1123/jsr.2022-0099,páginas
+4199,paginas,,e26021,Crossref https://doi.org/10.22456/1982-8918.88931,páginas
+4206,paginas,,169-175,Crossref https://doi.org/10.1016/j.rbce.2018.01.017,páginas
+4207,paginas,,e072,Crossref https://doi.org/10.24215/23142561e072,páginas
+4212,paginas,,373-388,Crossref https://doi.org/10.1590/s0101-32892013000200009,páginas
+4213,paginas,,391-402,Crossref https://doi.org/10.1590/s1519-38292005000400002,páginas
+4223,paginas,,69-84,Crossref https://doi.org/10.1590/s1413-65382014000100006,páginas
+4226,paginas,,361-376,Crossref https://doi.org/10.1590/s1413-65382317000300004,páginas
+4237,paginas,,57-63,Crossref https://doi.org/10.36453/2318-5104.2013.v11.n1.p57,páginas
+4238,paginas,,368-377,Crossref https://doi.org/10.1590/s1980-65742013000200014,páginas
+4239,paginas,,679-687,Crossref https://doi.org/10.1590/s1807-55092013005000010,páginas
+4243,paginas,,79-84,OpenAlex https://openalex.org/W2254253344,páginas
+4249,paginas,,112,Crossref https://doi.org/10.3390/sports7050112,páginas
+4261,paginas,,102845,Crossref https://doi.org/10.1016/j.bspc.2021.102845,páginas
+4316,paginas,,156,Crossref https://doi.org/10.3390/medicina56040156,páginas
+4321,paginas,,e792974707,Crossref https://doi.org/10.33448/rsd-v9i7.4707,páginas
+4324,paginas,,e04407,Crossref https://doi.org/10.1016/j.heliyon.2020.e04407,páginas
+4326,paginas,,01-18,Crossref https://doi.org/10.5007/2175-8042.2020e72134,páginas
+4328,paginas,,5824,Crossref https://doi.org/10.3390/su11205824,páginas
+4330,paginas,,101752,Crossref https://doi.org/10.1016/j.psychsport.2020.101752,páginas
+4332,paginas,,01-20,Crossref https://doi.org/10.5007/2175-8042.2020e73677,páginas
+4339,paginas,,159-166,Crossref https://doi.org/10.1515/reveh-2020-0141,páginas
+4345,paginas,,n/a,Crossref https://doi.org/10.2490/prm.20210032,páginas
+4348,paginas,,52-63,Crossref https://doi.org/10.12775/qs.2021.011,páginas
+4354,paginas,,e17310414044,Crossref https://doi.org/10.33448/rsd-v10i4.14044,páginas
+4359,paginas,,1-10,Crossref https://doi.org/10.36692/10.36692/v13n1-21r,páginas
+4360,paginas,,e6974,Crossref https://doi.org/10.25248/reas.e6974.2021,páginas
+4361,paginas,,9253,Crossref https://doi.org/10.3390/su13169253,páginas
+4362,paginas,,101094,OpenAlex https://openalex.org/W3134749584,páginas
+4371,paginas,,57-70,Crossref https://doi.org/10.36311/2674-8681.2021.v22n1.p57-70,páginas
+4373,paginas,,3-14,Crossref https://doi.org/10.36311/2674-8681.2021.v22n1.p3-14,páginas
+4376,paginas,,e27020,Crossref https://doi.org/10.22456/1982-8918.102748,páginas
+4382,paginas,,e37008,Crossref https://doi.org/10.14393/bj-v37n0a2021-53664,páginas
+4399,paginas,,86-96,Crossref https://doi.org/10.25299/sportarea.2021.vol6(1).5504,páginas
+4400,paginas,,7-7,Crossref https://doi.org/10.5507/euj.2021.001,páginas
+4403,paginas,,73-79,Crossref https://doi.org/10.33438/ijdshs.885201,páginas
+4405,paginas,,5907,Crossref https://doi.org/10.3390/ijerph18115907,páginas
+4410,volume,,11 (1),Crossref https://doi.org/10.1038/s41598-021-91734-x,volume da revista
+4416,paginas,,256-259,Crossref https://doi.org/10.1590/s1517-86922013000400006,páginas
+4417,paginas,,53-56,Crossref https://doi.org/10.1590/1517-86922015210101980,páginas
+4421,paginas,,e0201475,Crossref https://doi.org/10.1371/journal.pone.0201475,páginas
+4422,paginas,,508-517,Crossref https://doi.org/10.1123/apaq.2019-0158,páginas
+4423,paginas,,505-511,Crossref https://doi.org/10.1111/scd.12589,páginas
+4442,paginas,,1196-1207,Crossref https://doi.org/10.2522/ptj.20080062,páginas
+4466,paginas,,47630-47637,Crossref https://doi.org/10.34117/bjdv6n7-413,páginas
+4468,paginas,,1062-1066,Crossref https://doi.org/10.1136/bjsm.2009.062521,páginas
+4471,paginas,,9-9,Crossref https://doi.org/10.5507/euj.2019.009,páginas
+4473,paginas,,12-12,Crossref https://doi.org/10.5507/euj.2022.006,páginas
+4485,paginas,,4691-4697,Crossref https://doi.org/10.1007/s10803-019-04164-0,páginas
+4491,paginas,,100301,Crossref https://doi.org/10.1016/j.entcom.2019.100301,páginas
+4497,paginas,,e25034,Crossref https://doi.org/10.22456/1982-8918.87115,páginas
+4505,paginas,,100500,Crossref https://doi.org/10.1016/j.hermed.2021.100500,páginas
+4510,paginas,,e25051,Crossref https://doi.org/10.22456/1982-8918.88691,páginas
+4515,paginas,,e25056,Crossref https://doi.org/10.22456/1982-8918.91481,páginas
+4532,paginas,,e363985466,Crossref https://doi.org/10.33448/rsd-v9i8.5466,páginas
+4533,paginas,,e432974347,Crossref https://doi.org/10.33448/rsd-v9i7.4347,páginas
+4534,paginas,,e9079109306,Crossref https://doi.org/10.33448/rsd-v9i10.9306,páginas
+4536,paginas,,558123,OpenAlex https://openalex.org/W3087887423,páginas
+4537,paginas,,1-7,Crossref https://doi.org/10.36692/v12n3-21,páginas
+4543,paginas,,e0234767,Crossref https://doi.org/10.1371/journal.pone.0234767,páginas
+4552,paginas,,e26033,Crossref https://doi.org/10.22456/1982-8918.91403,páginas
+4553,paginas,,e26093,Crossref https://doi.org/10.22456/1982-8918.100207,páginas
+4555,paginas,,1-17,Crossref https://doi.org/10.5007/2175-8042.2020e75817,páginas
+4556,paginas,,01-18,Crossref https://doi.org/10.5007/2175-8042.2020e64990,páginas
+4563,paginas,,e03581,Crossref https://doi.org/10.1016/j.heliyon.2020.e03581,páginas
+4565,paginas,,4-11,Crossref https://doi.org/10.17309/tmfv.2020.1.01,páginas
+4572,paginas,,e40833,Crossref https://doi.org/10.26512/lc28202240833,páginas
+4573,paginas,,3042,Crossref https://doi.org/10.4025/jphyseduc.v30i13042,páginas
+4580,volume,,23 (7),Crossref https://doi.org/10.1519/jsc.0b013e3181b8d3b5,volume da revista
+4580,paginas,,2102-2106,Crossref https://doi.org/10.1519/jsc.0b013e3181b8d3b5,páginas
+4584,paginas,,e0187237,Crossref https://doi.org/10.1371/journal.pone.0187237,páginas
+4602,paginas,,137-143,Crossref https://doi.org/10.1016/j.peh.2014.09.002,páginas
+4604,paginas,,102233,Crossref https://doi.org/10.1016/j.psychsport.2022.102233,páginas
+4605,paginas,,8695,Crossref https://doi.org/10.5688/ajpe8695,páginas
+4677,paginas,,1-6,Crossref https://doi.org/10.11606/issn.1981-4690.v35inespp1-6,páginas
+4678,paginas,,82,Crossref https://doi.org/10.6063/motricidade.4061,páginas
+4681,paginas,,019,Crossref https://doi.org/10.24215/23142561e019,páginas
+4690,paginas,,e31710212627,Crossref https://doi.org/10.33448/rsd-v10i2.12627,páginas
+4693,paginas,,0-0,Crossref https://doi.org/10.52547/aassjournal.977,páginas
+4694,paginas,,2955,Crossref https://doi.org/10.3390/ijerph19052955,páginas
+4714,paginas,,1,Crossref https://doi.org/10.20396/conex.v14i2.8645959,páginas
+4715,paginas,,33-44,Crossref https://doi.org/10.1590/s1413-65382418000100004,páginas
+4725,paginas,,313-322,Crossref https://doi.org/10.11606/issn.1981-4690.v33i2p313-322,páginas
+4726,paginas,,385,Crossref https://doi.org/10.5007/1980-0037.2017v19n4p385,páginas
+4729,paginas,,1-17,Crossref https://doi.org/10.5007/2175-8042.2019e57043,páginas
+4732,paginas,,76-99,Crossref https://doi.org/10.5007/2175-8042.2018v30n56p76,páginas
+4735,paginas,,1353,Crossref https://doi.org/10.22456/1982-8918.67945,páginas
+4738,paginas,,e26010,Crossref https://doi.org/10.22456/1982-8918.90427,páginas
+4739,paginas,,199-210,Crossref https://doi.org/10.1590/s0102-79722004000200008,páginas
+4745,volume,,15,OpenAlex https://openalex.org/W4210428859,volume da revista
+4745,paginas,,2,OpenAlex https://openalex.org/W4210428859,páginas
+4748,paginas,,217-234,Crossref https://doi.org/10.36311/2674-8681.2021.v22n1.p217-234,páginas
+4774,paginas,,319-323,Crossref https://doi.org/10.1590/s1517-86922011000500005,páginas
+4788,paginas,,e1.23-e1,Crossref https://doi.org/10.1136/bjsm.2010.081554.3,páginas
+4790,volume,,7 (3),Crossref https://doi.org/10.2202/1559-0410.1350,volume da revista
+4841,paginas,,501-519,Crossref https://doi.org/10.3727/152599520x15894679115556,páginas
+4842,volume,,90 (I),Crossref https://doi.org/10.16887/90.a3.137,volume da revista
+4865,paginas,,150-165,Crossref https://doi.org/10.1123/apaq.20.2.150,páginas
+4906,paginas,,e061,Crossref https://doi.org/10.24215/23142561e061,páginas
+4917,volume,,16 (1),OpenAlex https://openalex.org/W2948290208,volume da revista
+4920,volume,,12 (3),Crossref https://doi.org/10.1123/jcsp.2017-0018,volume da revista
+4920,paginas,,285-301,Crossref https://doi.org/10.1123/jcsp.2017-0018,páginas
+4923,volume,,8 (1),Crossref https://doi.org/10.21277/sw.v1i8.359,volume da revista
+4923,paginas,,124-131,Crossref https://doi.org/10.21277/sw.v1i8.359,páginas
+4936,paginas,,79-88,Crossref https://doi.org/10.36453/2318-5104.2013.v11.n2.p79,páginas
+4939,paginas,,25-38,Crossref https://doi.org/10.4322/cto.2014.004,páginas
+4944,paginas,,e019037,Crossref https://doi.org/10.20396/conex.v17i0.8652396,páginas
+4967,paginas,,746-751,Crossref https://doi.org/10.3113/fai.2008.0746,páginas
+4988,paginas,,13-26,Crossref https://doi.org/10.5902/1984686x5707,páginas
+4993,paginas,,61,Crossref https://doi.org/10.5902/1984686x33121,páginas
+5006,paginas,,339-344,OpenAlex https://openalex.org/W2972012974,páginas
+5100,paginas,,6909,Crossref https://doi.org/10.3390/ijerph19116909,páginas
+5184,paginas,,268-296,Crossref https://doi.org/10.35699/1981-3171.2019.13557,páginas
+5194,paginas,,e06295,Crossref https://doi.org/10.1016/j.heliyon.2021.e06295,páginas
+5210,paginas,,399-405,Crossref https://doi.org/10.1016/j.dhjo.2016.04.001,páginas
+5212,paginas,,3013,Crossref https://doi.org/10.54055/ejtr.v30i.2153,páginas
+5213,paginas,,22-35,Crossref https://doi.org/10.1123/jlas.2015-0018,páginas
+5223,paginas,,4-14,Crossref https://doi.org/10.3794/johlste.72.136,páginas
+5226,paginas,,2080-2084,Crossref https://doi.org/10.3109/09638288.2014.892637,páginas
+5236,paginas,,248-265,OpenAlex https://openalex.org/W4389086936,páginas
+5252,paginas,,93-110,Crossref https://doi.org/10.1590/s1413-65382216000100008,páginas
+5319,volume,,16 (31),Crossref https://doi.org/10.20396/lil.v16i31.8664668,volume da revista
+5341,paginas,,147,Crossref https://doi.org/10.11114/jets.v6i3.3048,páginas
+5372,paginas,,e7812139388,Crossref https://doi.org/10.33448/rsd-v12i1.39388,páginas
+5384,paginas,,jrm00273,Crossref https://doi.org/10.2340/jrm.v53.1393,páginas
+5427,paginas,,e001392,Crossref https://doi.org/10.1136/bmjsem-2022-001392,páginas
+5436,volume,,2022,Crossref https://doi.org/10.1155/2022/2596095,volume da revista
+5440,paginas,,101091,Crossref https://doi.org/10.1016/j.dhjo.2021.101091,páginas
+5454,paginas,,208-212,Crossref https://doi.org/10.22161/ijaers.82.26,páginas
+5455,paginas,,841,Crossref https://doi.org/10.3390/ijerph19020841,páginas
+5462,paginas,,1-12,Crossref https://doi.org/10.34256/ijpefs2221,páginas
+5556,volume,,26 (2),Crossref https://doi.org/10.36311/2674-8681.2025.v26n2.p213-230,volume da revista
+5573,paginas,,4221,Crossref https://doi.org/10.3390/s22114221,páginas
+5583,paginas,,2E2-01-2E2-01,Crossref https://doi.org/10.5100/jje.58.2e2-01,páginas
+5636,volume,,16 (32),Crossref https://doi.org/10.15602/1983-9480/cmrs.v16n32p71-84,volume da revista
+5723,volume,,4 (4),Crossref https://doi.org/10.17771/pucrio.miguel.53116,volume da revista
+5896,paginas,,1-10,Crossref https://doi.org/10.5114/hm.2021.100319,páginas
+5938,volume,,28 (52),Crossref https://doi.org/10.5902/1984686x14964,volume da revista
+5944,paginas,,214-218,Crossref https://doi.org/10.1590/s1517-86922009000300010,páginas
+6102,paginas,,1-1,Crossref https://doi.org/10.5507/euj.2021.004,páginas
+6124,paginas,,3-7,Crossref https://doi.org/10.1016/j.tmaid.2018.01.005,páginas
+6127,paginas,,xvii-xviii,Crossref https://doi.org/10.1016/j.pmr.2018.02.001,páginas
+6166,volume,,7,Crossref https://doi.org/10.25248/rae.e20911.2025,volume da revista
+6201,paginas,,319-331,Crossref https://doi.org/10.1080/17408989.2019.1576863,páginas
+6202,volume,,25 (1-2),Crossref https://doi.org/10.1080/09720073.2016.11892104,volume da revista
+6211,paginas,,e057668,Crossref https://doi.org/10.1136/bmjopen-2021-057668,páginas
+6216,paginas,,e2226822,Crossref https://doi.org/10.1001/jamanetworkopen.2022.26822,páginas
+6246,paginas,,36-54,Crossref https://doi.org/10.1007/s40318-020-00164-w,páginas
+6339,paginas,,342-350,Crossref https://doi.org/10.1177/1754337118765851,páginas
+6341,volume,,13 (6),Crossref https://doi.org/10.33448/rsd-v13i6.45998,volume da revista

@@ -1,0 +1,9 @@
+# backend (API + entrega do frontend)
+Flask>=3.0,<4
+
+# gerador do site e scripts de manutenção da base (backend/gerador)
+Pillow
+beautifulsoup4
+lxml
+requests
+pypdf

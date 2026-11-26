@@ -1,0 +1,890 @@
+{
+ "pt-br": {
+  "index": {
+   "cards": [
+    {
+     "href": "https://creators.spotify.com/pod/profile/paradesporto/",
+     "nova_aba": true,
+     "imagem": "img/home/podcast.png",
+     "alt": "",
+     "rotulo": "PODCAST"
+    },
+    {
+     "href": "repositorio/",
+     "nova_aba": false,
+     "imagem": "img/home/paradesporto.png",
+     "alt": "",
+     "rotulo": "Repositório"
+    },
+    {
+     "href": "https://www.youtube.com/@paradesportoacessivel",
+     "nova_aba": true,
+     "imagem": "img/home/logo-youtube.png",
+     "alt": "",
+     "rotulo": "Canal Paradesporto Acessível"
+    },
+    {
+     "href": "producao/",
+     "nova_aba": false,
+     "imagem": "img/home/producao.png",
+     "alt": "",
+     "rotulo": "Produção"
+    },
+    {
+     "href": "projeto.php",
+     "nova_aba": false,
+     "imagem": "img/home/paradesporto.png",
+     "alt": "",
+     "rotulo": "Projeto"
+    }
+   ],
+   "instagram": {
+    "href": "https://www.instagram.com/paradesporto_br/",
+    "rotulo": "@paradesporto_br",
+    "imagem": "img/home/logo-insta.png"
+   },
+   "accessercise": {
+    "href": "accessercise.php",
+    "imagem": "img/home/access.png",
+    "alt": "Accessercise"
+   },
+   "card_congresso_oculto": {
+    "href": "congresso/",
+    "imagem": "img/home/congresso.png",
+    "obs": "card comentado no HTML original (não exibido)"
+   }
+  },
+  "projeto": {
+   "titulos": [
+    "Objetivo",
+    "Coordenação",
+    "Equipe"
+   ],
+   "objetivo_paragrafos": [
+    "O Projeto PARADESPORTO BRASIL + ACESSÍVEL sistematiza, organiza e difunde o conhecimento sobre o paradesporto, por meio da produção de conteúdo específico, a partir das análises das políticas públicas e pedagógicas do esporte para/das pessoas com deficiência.",
+    "O projeto é desenvolvido de maneira multidisciplinar e capitaneada pelo curso de Educação Física da UNIFESP. Contamos com o apoio científico da Federação Sul-americana de Atividade Física Adaptada - FESAFA. A Secretaria Nacional do Paradesporto do Ministério do Esporte é apoiadora do projeto."
+   ],
+   "links_parceiros": [
+    {
+     "texto": "Fesafa",
+     "href": "https://ifapa.net/safapa-south-american-federation-of-adapted-physical-activity/"
+    },
+    {
+     "texto": "Ministério do Esporte",
+     "href": "https://www.gov.br/esporte/pt-br"
+    }
+   ],
+   "coordenacao": "Prof. Dr. Ciro Winckler",
+   "equipe": [
+    {
+     "grupo": "Projeto de Pesquisa em Pedagogia do Paradesporto",
+     "membros": [
+      {
+       "funcao": "Coordenadora",
+       "nome": "Profa. Dra. Mariana Simões Pimentel Gomes"
+      },
+      {
+       "funcao": "",
+       "nome": "Profa. Dra. Elke Lima Trigo"
+      },
+      {
+       "funcao": "",
+       "nome": "Gustavo Moreira de Faria Rosa"
+      },
+      {
+       "funcao": "",
+       "nome": "Ana Carolina Martins Campanaro"
+      },
+      {
+       "funcao": "",
+       "nome": "Gustavo dos Santos Rosa"
+      }
+     ]
+    },
+    {
+     "grupo": "Repositório Temático no Paradesporto",
+     "membros": [
+      {
+       "funcao": "Curadora",
+       "nome": "Profa. Dra. Ruth Eugênia Amarante Cidade"
+      },
+      {
+       "funcao": "",
+       "nome": "Profa. Dra. Renata Matheus Willig"
+      }
+     ]
+    },
+    {
+     "grupo": "Análise de dados de Políticas Públicas no Paradesporto",
+     "membros": [
+      {
+       "funcao": "Responsável",
+       "nome": "Prof. Dr. Gustavo T. F. Santos"
+      },
+      {
+       "funcao": "",
+       "nome": "Prof. Dr. Breno Augusto Bormann de Souza Filho"
+      },
+      {
+       "funcao": "",
+       "nome": "Leonardo Oliveira de Souza"
+      }
+     ]
+    },
+    {
+     "grupo": "Redes Sociais",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Bianca Gesualdi Ferreira de Souza"
+      }
+     ]
+    },
+    {
+     "grupo": "Apoio Técnico",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Elisangela Marina dos Santos"
+      }
+     ]
+    },
+    {
+     "grupo": "Suporte de TI",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Silvio Flores"
+      }
+     ]
+    }
+   ]
+  },
+  "accessercise": {
+   "imagem_app": "img/home/accessercise-mao.png",
+   "imagem_app_alt": "Accessercise App",
+   "qr": "img/home/accessQr.png",
+   "site": "https://accessercise.com/",
+   "titulo": "Bem-vindo ao Accessercise",
+   "paragrafos": [
+    "O Accessercise foi desenvolvido por pessoas com deficiência para pessoas com deficiência.",
+    "É o primeiro aplicativo de condicionamento físico pensado exclusivamente para esse público e já está disponível na App Store e no Google Play.",
+    "A adaptação para o Brasil foi realizada em parceria com a ANDE (Associação Nacional de Desportos para Deficientes), a UNIFESP (Universidade Federal de São Paulo) e o MESP (Ministério do Esporte)."
+   ],
+   "lojas": [
+    {
+     "href": "https://play.google.com/store/apps/details?id=com.accessercise.android.prod&pcampaignid=web_share",
+     "imagem": "img/home/dispGoogle.png",
+     "alt": "Google Play"
+    },
+    {
+     "href": "https://apps.apple.com/br/app/accessercise/id1542340631",
+     "imagem": "img/home/dispApple.png",
+     "alt": "App Store"
+    }
+   ]
+  },
+  "congresso": {
+   "blocos": [
+    {
+     "id": "pt",
+     "titulo": "",
+     "itens": [
+      {
+       "imagem": "img/banner/pt-c.jpg",
+       "audio": "midia/pt-c.mpeg",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/pt-a.jpg",
+       "audio": "midia/pt-a.mpeg",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "lb",
+     "titulo": "Libras",
+     "itens": [
+      {
+       "imagem": "",
+       "audio": "",
+       "video": "midia/vd-c.mp4"
+      },
+      {
+       "imagem": "",
+       "audio": "",
+       "video": "midia/vd-a.mp4"
+      }
+     ]
+    },
+    {
+     "id": "gr",
+     "titulo": "Guarani",
+     "itens": [
+      {
+       "imagem": "img/banner/gr-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/gr-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "en",
+     "titulo": "English",
+     "itens": [
+      {
+       "imagem": "img/banner/en-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/en-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "es",
+     "titulo": "Español",
+     "itens": [
+      {
+       "imagem": "img/banner/es-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/es-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "fr",
+     "titulo": "Français",
+     "itens": [
+      {
+       "imagem": "img/banner/fr-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/fr-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    }
+   ]
+  },
+  "producao": {
+   "botao_congresso": "MODELO DE DESENVOLVIMENTO PARADESPORTIVO",
+   "botao_congresso_href": "../congresso/banner.php"
+  },
+  "contato": {
+   "conteudo_html": "<div class=\"container\">\n<div class=\"col-xl-7 col-lg-9 col-md-11 col-sm-12 divCentro\">\n<form class=\"row g-3\" method=\"post\" onsubmit=\"this.enviar.value='Enviando...'; this.enviar.disabled=true;\">\n<input name=\"hdnEnviaContato\" type=\"hidden\" value=\"novoContato\"/>\n<div class=\"col-sm-6\"><h4>Dados para contato</h4></div>\n<div class=\"col-sm-6 direita\">\n<a href=\"mailto:paradesporto.acessivel@gmail.com\"><img src=\"img/envelope.png\"/>paradesporto.acessivel@gmail.com</a>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtNome\">Nome<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNome\" name=\"txtNome\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMail\">E-mail<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtMail\" name=\"txtMail\" required=\"\" type=\"mail\"/>\n</div>\n<div class=\"col-sm-5\">\n<label class=\"form-label\" for=\"phone\">Telefone</label><br/>\n<input class=\"form-control\" id=\"phone\" name=\"phone\" type=\"tel\"/>\n</div>\n<div class=\"col-sm-7\">\n<label class=\"form-label\">Você é uma pessoa com deficiência?<span class=\"req\"> *</span></label><br/>\n<div class=\"form-check form-check-inline\">\n<input class=\"form-check-input\" id=\"pcdS\" name=\"rdoPcd\" required=\"\" type=\"radio\" value=\"S\"/>\n<label class=\"form-check-label\" for=\"pcdS\">Sim</label>\n</div>\n<div class=\"form-check form-check-inline\">\n<input class=\"form-check-input\" id=\"pcdN\" name=\"rdoPcd\" required=\"\" type=\"radio\" value=\"N\"/>\n<label class=\"form-check-label\" for=\"pcdN\">Não</label>\n</div>\n</div>\n<div class=\"classePcd\">\n<div class=\"container\">\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"cmbPcd\">Qual Deficiência?<span class=\"req\"> *</span></label>\n<select class=\"form-select\" id=\"cmbPcd\" name=\"cmbPcd\">\n<option selected=\"\" value=\"\">Selecione</option>\n<option value=\"1\">Deficiência auditiva</option><option value=\"2\">Deficiência intelectual</option><option value=\"3\">Deficiência visual</option><option value=\"4\">Deficiência física</option><option value=\"5\">Transtorno Global do Desenvolvimento</option><option value=\"6\">Transtorno do Espectro Autista</option><option value=\"7\">Altas Habilidades</option><option value=\"8\">Superdotação</option><option value=\"99\">Prefiro não declarar</option> </select>\n</div>\n<div class=\"col-12 top10\">\n<label class=\"form-label\" for=\"txtApoio\">Você usa algum apoio para navegar na internet ou realizar cursos a distância? Qual?</label>\n<input class=\"form-control\" id=\"txtApoio\" name=\"txtApoio\" type=\"text\"/>\n</div>\n</div>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtAssunto\">Assunto</label>\n<input class=\"form-control\" id=\"txtAssunto\" name=\"txtAssunto\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMensagem\">Mensagem</label>\n<textarea class=\"form-control\" id=\"txtMensagem\" name=\"txtMensagem\" rows=\"3\"></textarea>\n</div>\n<div style=\"text-align:center;\">\n<input class=\"btn btn-success\" id=\"btnEnviaForm\" name=\"enviar\" type=\"submit\" value=\"Enviar\"/>\n</div>\n</form>\n</div>\n</div>\n<br/>"
+  },
+  "material": {
+   "conteudo_html": "<div class=\"container\">\n<div class=\"col-xl-7 col-lg-9 col-md-11 col-sm-12 divCentro\">\n<form class=\"row g-3\" method=\"post\" onsubmit=\"this.enviar.value='Enviando...'; this.enviar.disabled=true;\">\n<input name=\"hdnEnviaMaterial\" type=\"hidden\" value=\"novoMaterial\"/>\n<h4>Dados para contato</h4>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtNome\">Nome<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNome\" name=\"txtNome\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMail\">E-mail<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtMail\" name=\"txtMail\" required=\"\" type=\"mail\"/>\n</div>\n<div class=\"col-md-4 col-sm-8\">\n<label class=\"form-label\" for=\"phone\">Telefone<span class=\"req\"> *</span></label><br/>\n<input class=\"form-control\" id=\"phone\" name=\"phone\" required=\"\" type=\"tel\"/>\n</div>\n<div class=\"col-md-8\">\n<label class=\"form-label\" for=\"txtNacio\">Nacionalidade<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNacio\" name=\"txtNacio\" required=\"\" type=\"text\"/>\n</div>\n<h4>Informações do Trabalho</h4>\n<div class=\"col-md-12\">\n<div class=\"mb-3\" id=\"divChkChave\"> </div>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cmbNaoSelec\">Escolher palavras-chaves</label>\n<select class=\"form-select\" id=\"cmbNaoSelec\">\n<option selected=\"\" value=\"0\">Selecione</option>\n<option value=\"1\">ACESSIBILIDADE</option><option value=\"2\">ADMINISTRAÇÃO</option><option value=\"3\">ADOLESCENTE</option><option value=\"5\">AMPUTAÇÃO</option><option value=\"6\">ANAIS DE EVENTO</option><option value=\"7\">ANÁLISE ANTROPOLÓGICA</option><option value=\"9\">ANSIEDADE</option><option value=\"10\">ANTROPOMETRIA</option><option value=\"11\">APOSENTADORIA</option><option value=\"12\">APRENDIZAGEM MOTORA</option><option value=\"13\">APTIDÃO FÍSICA</option><option value=\"25\">ARBITRAGEM</option><option value=\"14\">ARREMESSO DE PESO</option><option value=\"15\">ARTES MARCIAIS</option><option value=\"8\">ASSEDIO</option><option value=\"16\">ATIVIDADE FÍSICA</option><option value=\"17\">ATIVIDADE FÍSICA ADAPTADA</option><option value=\"18\">ATIVIDADE MOTORA</option><option value=\"19\">ATIVISMO</option><option value=\"20\">ATLETA GUIA</option><option value=\"21\">ATLETAS</option><option value=\"22\">ATLETISMO</option><option value=\"23\">AUTISMO</option><option value=\"24\">AVALIAÇÃO</option><option value=\"26\">AVALIAÇÃO CARDIOVASCULAR</option><option value=\"27\">AVALIAÇÃO CLÍNICA</option><option value=\"28\">AVALIAÇÃO FÍSICA</option><option value=\"29\">AVALIAÇÃO FUNCIONAL</option><option value=\"30\">AVALIAÇÃO NUTRICIONAL</option><option value=\"31\">BADMINTON</option><option value=\"4\">BAIXA VISÃO</option><option value=\"32\">BALÉ</option><option value=\"33\">BASQUETE</option><option value=\"34\">BASQUETE EM CADEIRA DE RODAS</option><option value=\"35\">BEISEBOL</option><option value=\"36\">BIATLO</option><option value=\"37\">BIOMECÂNICA</option><option value=\"38\">BOBSLED</option><option value=\"39\">BOCHA</option><option value=\"40\">BOCHA EM GRAMADO</option><option value=\"41\">BOLSA ATLETA</option><option value=\"42\">BOXE</option><option value=\"43\">CADEIRA DE RODAS</option><option value=\"44\">CANOAGEM</option><option value=\"45\">CAPACIDADE AERÓBIA</option><option value=\"46\">CAPACITAÇÃO</option><option value=\"47\">CAPACITISMO</option><option value=\"48\">CAPOEIRA</option><option value=\"50\">CARREIRA</option><option value=\"51\">CEGO</option><option value=\"52\">CICLISMO</option><option value=\"53\">CINEMÁTICA</option><option value=\"54\">CINESIOLOGIA</option><option value=\"55\">CLASSIFICAÇÃO</option><option value=\"56\">CLASSIFICAÇÃO INTERNACIONAL DE FUNCIONALIDADE</option><option value=\"57\">COMITÊ PARALÍMPICO BRASILEIRO</option><option value=\"58\">COMITÊ PARALÍMPICO INTERNACIONAL</option><option value=\"59\">COMPOSIÇÃO CORPORAL</option><option value=\"60\">COMUNIDADE BRITÂNICA</option><option value=\"61\">CONTROLE MOTOR</option><option value=\"62\">CONTROLE POSTURAL</option><option value=\"63\">COORDENAÇÃO MOTORA</option><option value=\"65\">CORPO</option><option value=\"66\">CORRIDA</option><option value=\"68\">CORRIDA EM CADEIRA DE RODAS</option><option value=\"69\">COVID-19</option><option value=\"49\">CRESCIMENTO E DESENVOLVIMENTO HUMANO</option><option value=\"70\">CRIANÇA</option><option value=\"71\">CRÍQUETE</option><option value=\"72\">CROSS COUNTRY</option><option value=\"73\">CROSSFIT</option><option value=\"74\">CULTURA</option><option value=\"75\">CURLING</option><option value=\"76\">DANÇA</option><option value=\"77\">DANÇA EM CADEIRA DE RODAS</option><option value=\"78\">DANÇA ESPORTIVA</option><option value=\"79\">DARDO</option><option value=\"80\">DEFICIÊNCIA AUDITIVA</option><option value=\"81\">DEFICIÊNCIA FÍSICA</option><option value=\"82\">DEFICIÊNCIA INTELECTUAL</option><option value=\"84\">DEFICIÊNCIA VISUAL</option><option value=\"85\">DEFICIÊNCIAS MÚLTIPLAS</option><option value=\"87\">DESEMPENHO</option><option value=\"88\">DESENVOLVIMENTO MOTOR</option><option value=\"89\">DESIGN</option><option value=\"90\">DESPORTO ADAPTADO</option><option value=\"91\">DETERMINANTES SOCIAIS</option><option value=\"92\">DIA ESCOLAR PARALÍMPICO</option><option value=\"94\">DIVERSIDADE</option><option value=\"95\">DOENÇA</option><option value=\"96\">DOPING</option><option value=\"98\">EDUCAÇÃO FÍSICA</option><option value=\"99\">EDUCAÇÃO FÍSICA ADAPTADA</option><option value=\"100\">EDUCAÇÃO FÍSICA ESCOLAR</option><option value=\"101\">EDUCAÇÃO FÍSICA INCLUSIVA</option><option value=\"102\">EDUCAÇÃO PARALÍMPICA</option><option value=\"103\">ENSINO</option><option value=\"104\">EPIDEMIOLOGIA</option><option value=\"105\">EQUIDADE</option><option value=\"106\">EQUILÍBRIO</option><option value=\"107\">EQUIPAMENTOS</option><option value=\"108\">EQUITAÇÃO</option><option value=\"109\">EQUOTERAPIA</option><option value=\"110\">ERGOESPIROMETRIA</option><option value=\"111\">ERGONOMIA</option><option value=\"112\">ESCALADA</option><option value=\"113\">ESCOLA</option><option value=\"114\">ESGRIMA</option><option value=\"115\">ESGRIMA EM CADEIRA DE RODAS</option><option value=\"116\">ESPIROMETRIA</option><option value=\"117\">ESPORTE ADAPTADO</option><option value=\"118\">ESPORTE DE AVENTURA</option><option value=\"120\">ESPORTE PARALÍMPICO</option><option value=\"122\">ESQUI</option><option value=\"123\">ESQUI ALPINO</option><option value=\"124\">ESQUI CROSS COUNTRY</option><option value=\"125\">ESQUÍ DE FUNDO</option><option value=\"126\">ESTIGMA SOCIAL</option><option value=\"127\">ESTILO DE VIDA</option><option value=\"128\">ESTRATÉGIA DE ENSINO</option><option value=\"129\">ESTRATÉGIA DOCENTE</option><option value=\"130\">ESTRATÉGIAS DE ENSINO</option><option value=\"131\">ESTRESSE</option><option value=\"132\">ETNICIDADE</option><option value=\"64\">EVENTO ESPORTIVO</option><option value=\"133\">EXPERIÊNCIAS</option><option value=\"134\">FESTIVAL PARALÍMPICO</option><option value=\"135\">FISIOLOGIA</option><option value=\"136\">FISIOTERAPIA</option><option value=\"86\">FLEXIBILIDADE</option><option value=\"121\">FONAUDIOLOGIA</option><option value=\"137\">FOOTGOLF</option><option value=\"93\">FORÇA</option><option value=\"138\">FORMAÇÃO DE PROFESSORES</option><option value=\"139\">FORMAÇÃO PROFISSIONAL</option><option value=\"140\">FUSEN</option><option value=\"141\">FUTEBOL</option><option value=\"142\">FUTEBOL DE AMPUTADOS</option><option value=\"143\">FUTEBOL DE CEGOS</option><option value=\"144\">FUTEBOL PC</option><option value=\"145\">FUTSAL</option><option value=\"146\">GESTÃO</option><option value=\"147\">GINÁSTICA</option><option value=\"148\">GOALBALL</option><option value=\"149\">GOLFE</option><option value=\"150\">GOVERNANÇA</option><option value=\"152\">HABILIDADE</option><option value=\"151\">HABILIDADE MOTORA</option><option value=\"153\">HALTEROFILISMO</option><option value=\"154\">HANDBIKE</option><option value=\"155\">HANDEBOL</option><option value=\"156\">HANDEBOL EM CADEIRA DE RODAS</option><option value=\"157\">HIPISMO</option><option value=\"158\">HISTÓRIA</option><option value=\"159\">HISTÓRIA DE VIDA</option><option value=\"160\">HÓQUEI NO GELO</option><option value=\"161\">HÓQUEI NO PISO</option><option value=\"162\">IDENTIDADE</option><option value=\"97\">IDOSO</option><option value=\"163\">IMAGEM CORPORAL</option><option value=\"164\">IMPACTO SOCIAL</option><option value=\"166\">INCLUSÃO</option><option value=\"167\">INCLUSÃO SOCIAL</option><option value=\"168\">INICIAÇÃO ESPORTIVA</option><option value=\"170\">INTEGRAÇÃO</option><option value=\"171\">INVICTUS GAMES</option><option value=\"172\">ISOCINÉTICA</option><option value=\"173\">JIU-JITSU</option><option value=\"174\">JOGOS</option><option value=\"175\">JOGOS ADAPTADOS</option><option value=\"176\">JOGOS DIGITAIS</option><option value=\"177\">JOGOS ELETRÔNICOS</option><option value=\"178\">JOGOS INVICTUS</option><option value=\"184\">JOGOS PAN-AMERICANOS DE SURDOS</option><option value=\"179\">JOGOS PARALÍMPICOS</option><option value=\"180\">JOGOS PARALÍMPICOS DE INVERNO</option><option value=\"181\">JOGOS PARALÍMPICOS ESCOLARES</option><option value=\"183\">JOGOS PARAPAN-AMERICANOS</option><option value=\"185\">JOGOS UNIVERSITÁRIOS</option><option value=\"169\">JOVEM</option><option value=\"186\">JUDÔ</option><option value=\"187\">KARATÊ</option><option value=\"188\">KART</option><option value=\"189\">KUNG FU</option><option value=\"190\">LAWN BOWLS</option><option value=\"191\">LAZER</option><option value=\"192\">LEGADO</option><option value=\"194\">LESÃO</option><option value=\"193\">LESÃO MEDULAR</option><option value=\"195\">LEVANTAMENTO DE PESO</option><option value=\"196\">LIBRAS</option><option value=\"197\">LUTA</option><option value=\"198\">MANUAL</option><option value=\"199\">MARATONA</option><option value=\"200\">MARKETING</option><option value=\"201\">MEDICINA</option><option value=\"202\">MEGAEVENTOS</option><option value=\"203\">MEMÓRIAS</option><option value=\"204\">MÍDIA</option><option value=\"249\">MODELO DE DESENVOLVIMENTO PARADESPORTIVO</option><option value=\"205\">MOTIVAÇÃO</option><option value=\"206\">MOVIMENTO PARALÍMPICO</option><option value=\"207\">MULHERES</option><option value=\"208\">NATAÇÃO</option><option value=\"209\">NETBALL</option><option value=\"210\">NUTRIÇÃO</option><option value=\"211\">OLIMPÍADAS ESPECIAIS</option><option value=\"212\">ORGANIZAÇÃO</option><option value=\"213\">PARA BADMINTON</option><option value=\"214\">PARA BIATLO</option><option value=\"215\">PARA CANOAGEM</option><option value=\"216\">PARA ESCALADA</option><option value=\"217\">PARA ESCALADA</option><option value=\"218\">PARA REMO</option><option value=\"219\">PARA SNOWBOARD</option><option value=\"220\">PARA THIATHLON</option><option value=\"221\">PARA TIRO COM ARCO</option><option value=\"222\">PARA TIRO ESPORTIVO</option><option value=\"223\">PARA TRIATLO</option><option value=\"226\">PARACICLISMO</option><option value=\"227\">PARADESPORTO</option><option value=\"228\">PARADESPORTO MILITAR</option><option value=\"229\">PARAESCALADA</option><option value=\"230\">PARALIMPÍADAS ESCOLARES</option><option value=\"231\">PARALISIA CEREBRAL</option><option value=\"232\">PATINAÇÃO</option><option value=\"233\">PEDAGOGIA DO PARADESPORTO</option><option value=\"234\">PERTENCIMENTO</option><option value=\"67\">PETRA</option><option value=\"235\">POLÍTICAS PÚBLICAS</option><option value=\"236\">POLYBAT</option><option value=\"237\">POTÊNCIA AERÓBIA</option><option value=\"238\">POWERLIFTING</option><option value=\"239\">POWERSOCCER</option><option value=\"240\">PREVENÇÃO</option><option value=\"241\">PRODUÇÃO CIENTÍFICA</option><option value=\"242\">PROFESSORES</option><option value=\"243\">PROFISSIONALISMO</option><option value=\"244\">PROJETOS</option><option value=\"245\">PROJETOS SOCIAIS</option><option value=\"246\">PRÓTESE</option><option value=\"247\">PSICOLOGIA</option><option value=\"248\">PUBLICIDADE</option><option value=\"250\">QUALIDADE DE VIDA</option><option value=\"251\">QUALIFICAÇÃO PROFISSIONAL</option><option value=\"252\">REABILITAÇÃO</option><option value=\"253\">RECREAÇÃO</option><option value=\"254\">RECURSOS</option><option value=\"255\">REMO</option><option value=\"256\">RENDIMENTO</option><option value=\"257\">RISCOS</option><option value=\"258\">ROUPAS</option><option value=\"259\">RUGBY</option><option value=\"260\">RUGBY EM CADEIRA DE RODAS</option><option value=\"261\">RUGBY QUAD</option><option value=\"262\">SAÚDE</option><option value=\"263\">SAÚDE BUCAL</option><option value=\"264\">SAÚDE MENTAL</option><option value=\"265\">SHOWDOWN</option><option value=\"266\">SÍNDROME DE DOWN</option><option value=\"267\">SÍNDROME DE TAR</option><option value=\"268\">SISTEMA CARDIOVASCULAR</option><option value=\"269\">SKATE</option><option value=\"271\">SKATEBOARD</option><option value=\"272\">SKELETON</option><option value=\"273\">SKI CROSS COUNTRY</option><option value=\"274\">SLALOM</option><option value=\"275\">SNOWBOARD</option><option value=\"276\">SOCIALIZAÇÃO</option><option value=\"277\">SOFTBOL</option><option value=\"278\">SONO</option><option value=\"280\">SUPLEMENTAÇÃO ALIMENTAR</option><option value=\"281\">SURDO</option><option value=\"282\">SURDOLIMPÍADAS</option><option value=\"284\">SURFE</option><option value=\"285\">TAEKWONDO</option><option value=\"286\">TALENTO</option><option value=\"287\">TECNOLOGIA</option><option value=\"288\">TECNOLOGIA ASSISTIVA</option><option value=\"289\">TÊNIS</option><option value=\"290\">TÊNIS DE MESA</option><option value=\"291\">TÊNIS EM CADEIRA DE RODAS</option><option value=\"292\">TERAPIA</option><option value=\"293\">TERAPIA OCUPACIONAL</option><option value=\"294\">TIRO COM ARCO</option><option value=\"295\">TIRO ESPORTIVO</option><option value=\"296\">TORBALL</option><option value=\"297\">TRAJETÓRIA</option><option value=\"312\">TRANSTORNO DO ESPECTRO AUTISTA</option><option value=\"311\">TRANSTORNO GLOBAL DO DESENVOLVIMENTO</option><option value=\"298\">TREINADOR</option><option value=\"299\">TREINAMENTO</option><option value=\"300\">TRIATLO</option><option value=\"301\">TRICICLISMO</option><option value=\"302\">TUTORES</option><option value=\"303\">VALORES PARALÍMPICOS</option><option value=\"304\">VELA</option><option value=\"313\">VELOCIDADE</option><option value=\"305\">VÍDEO GAMES</option><option value=\"306\">VÔLEI DE PRAIA</option><option value=\"307\">VÔLEI SENTADO</option><option value=\"308\">VOLEIBOL</option><option value=\"309\">VOLUNTÁRIOS</option><option value=\"310\">XADREZ</option> </select>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cmbTipoTrabalho\">Tipo de Trabalho<span class=\"req\"> *</span></label>\n<select class=\"form-select\" id=\"cmbTipoTrabalho\" name=\"cmbTipoTrabalho\" required=\"\">\n<option selected=\"\" value=\"\">Selecione</option>\n<option value=\"1\">Artigo</option><option value=\"2\">Resumo</option><option value=\"3\">Resumo expandido</option><option value=\"4\">Livro</option><option value=\"5\">Capítulo de Livro</option><option value=\"6\">Manual</option><option value=\"7\">Anais</option><option value=\"8\">Tese</option><option value=\"9\">Dissertação</option><option value=\"10\">Monografia</option><option value=\"11\">Relatório</option><option value=\"12\">Diretrizes</option><option value=\"13\">Documentos</option><option value=\"14\">Revista</option><option value=\"15\">Livreto</option> </select>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"autor\">Autor(es)<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"autor\" maxlength=\"50\" name=\"autor\" placeholder=\"Alves, C.; Prado, D.T.\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"titulo\">Título da Obra<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"titulo\" maxlength=\"500\" name=\"titulo\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"publicadoPor\">Publicado Por <i class=\"bi bi-info-circle-fill\" title=\"Revista / Editora / Instituição\"></i><span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"publicadoPor\" maxlength=\"100\" name=\"publicadoPor\" type=\"text\"/>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"isbn\">ISBN</label>\n<input class=\"form-control\" id=\"isbn\" maxlength=\"20\" name=\"isbn\" type=\"text\"/>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cidade\">Cidade ou País</label>\n<input class=\"form-control\" id=\"cidade\" maxlength=\"100\" name=\"cidade\" type=\"text\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"ano\">Ano de Publicação</label>\n<input class=\"form-control\" id=\"ano\" maxlength=\"4\" name=\"ano\" type=\"number\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"pag\">Páginas</label>\n<input class=\"form-control\" id=\"pag\" maxlength=\"15\" name=\"pag\" placeholder=\"145-223\" type=\"text\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"volume\">Volume</label>\n<input class=\"form-control\" id=\"volume\" maxlength=\"5\" name=\"volume\" type=\"number\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"url\">URL<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"url\" maxlength=\"2000\" name=\"url\" required=\"\" type=\"url\"/>\n</div>\n<div class=\"col-md-9\">\n<label class=\"form-label\" for=\"trabalhoPDF\">Arquivo do Trabalho em PDF<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"trabalhoPDF\" name=\"trabalhoPDF\" type=\"file\"/>\n<div class=\"invalid-feedback\" id=\"trabalhoFeedback\"> </div>\n<br/>\n<div class=\"progress\" style=\"display: none;\">\n<div aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" class=\"progress-bar\" id=\"progressBar\" role=\"progressbar\" style=\"width: 0%;\">\n\n                            0%\n\n                        </div>\n</div>\n<div id=\"divNomeTrabalho\" style=\"display: none;\">\n<input id=\"hdnNameTrabalho\" name=\"hdnNameTrabalho\" type=\"hidden\"/>\n<div class=\"row\" id=\"divUpado\">\n<div class=\"col-11 text-truncate\" id=\"txtUpado\"></div>\n<div class=\"col-1\" style=\"text-align:right;\">\n<button aria-label=\"Excluir\" class=\"btn-close\" id=\"btnExclui\" type=\"button\"></button>\n</div>\n</div>\n</div>\n</div>\n<div class=\"top20\" style=\"text-align:center;\">\n<input class=\"btn btn-success\" id=\"btnEnviaForm\" name=\"enviar\" type=\"submit\" value=\"Enviar\"/>\n</div>\n</form>\n</div>\n</div>\n<br/>"
+  }
+ },
+ "en": {
+  "index": {
+   "cards": [
+    {
+     "href": "https://creators.spotify.com/pod/profile/paradesporto/",
+     "nova_aba": true,
+     "imagem": "img/home/podcast.png",
+     "alt": "",
+     "rotulo": "PODCAST"
+    },
+    {
+     "href": "repositorio/",
+     "nova_aba": false,
+     "imagem": "img/home/paradesporto.png",
+     "alt": "",
+     "rotulo": "Repository"
+    },
+    {
+     "href": "https://www.youtube.com/@paradesportoacessivel",
+     "nova_aba": true,
+     "imagem": "img/home/logo-youtube.png",
+     "alt": "",
+     "rotulo": "Accessible Parasport Channel"
+    },
+    {
+     "href": "producao/",
+     "nova_aba": false,
+     "imagem": "img/home/producao.png",
+     "alt": "",
+     "rotulo": "Production"
+    },
+    {
+     "href": "projeto.php",
+     "nova_aba": false,
+     "imagem": "img/home/paradesporto.png",
+     "alt": "",
+     "rotulo": "Project"
+    }
+   ],
+   "instagram": {
+    "href": "https://www.instagram.com/paradesporto_br/",
+    "rotulo": "@paradesporto_br",
+    "imagem": "img/home/logo-insta.png"
+   },
+   "accessercise": {
+    "href": "accessercise.php",
+    "imagem": "img/home/access.png",
+    "alt": "Accessercise"
+   },
+   "card_congresso_oculto": {
+    "href": "congresso/",
+    "imagem": "img/home/congresso.png",
+    "obs": "card comentado no HTML original (não exibido)"
+   }
+  },
+  "projeto": {
+   "titulos": [
+    "Aim",
+    "Coordination",
+    "Team"
+   ],
+   "objetivo_paragrafos": [
+    "The Brazil parasport + accessible Project systematizes, organizes and disseminates knowledge about Para sports, through the production of specific content, based on analyzing public policies and pedagogical sports for/of people with disabilities.",
+    "The project is developed in a multidisciplinary way and led by the Physical Education course at UNIFESP. We have the scientific support of the South American Federation of Adapted Physical Activity - FESAFA. The Brazilian National Secretary of Para sports at the Ministry of Sport is the supporter of the project."
+   ],
+   "links_parceiros": [
+    {
+     "texto": "Fesafa",
+     "href": "https://ifapa.net/safapa-south-american-federation-of-adapted-physical-activity/"
+    },
+    {
+     "texto": "Ministry of Sport",
+     "href": "https://www.gov.br/esporte/pt-br"
+    }
+   ],
+   "coordenacao": "Prof. Dr. Ciro Winckler",
+   "equipe": [
+    {
+     "grupo": "Research Project on Parasports Pedagogy",
+     "membros": [
+      {
+       "funcao": "Coordenadora",
+       "nome": "Prof. Dr. Mariana Simões Pimentel Gomes"
+      },
+      {
+       "funcao": "",
+       "nome": "Prof. Dr. Elke Lima Trigo"
+      },
+      {
+       "funcao": "",
+       "nome": "Gustavo Moreira de Faria Rosa"
+      },
+      {
+       "funcao": "",
+       "nome": "Ana Carolina Martins Campanaro"
+      },
+      {
+       "funcao": "",
+       "nome": "Gustavo dos Santos Rosa"
+      }
+     ]
+    },
+    {
+     "grupo": "Thematic Repository at Para sport",
+     "membros": [
+      {
+       "funcao": "Curadora",
+       "nome": "Prof. Dr. Ruth Eugênia Amarante Cidade"
+      },
+      {
+       "funcao": "",
+       "nome": "Prof. Dr. Renata Matheus Willig"
+      }
+     ]
+    },
+    {
+     "grupo": "Data Analysis of Public Policies in Para sports",
+     "membros": [
+      {
+       "funcao": "Responsável",
+       "nome": "Prof. Dr. Gustavo T. F. Santos"
+      },
+      {
+       "funcao": "",
+       "nome": "Prof. Dr. Breno Augusto Bormann de Souza Filho"
+      },
+      {
+       "funcao": "",
+       "nome": "Leonardo Oliveira de Souza"
+      }
+     ]
+    },
+    {
+     "grupo": "Social Media",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Bianca Gesualdi Ferreira de Souza"
+      }
+     ]
+    },
+    {
+     "grupo": "Technical support",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Elisangela Marina dos Santos"
+      }
+     ]
+    },
+    {
+     "grupo": "IT support",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Silvio Flores"
+      }
+     ]
+    }
+   ]
+  },
+  "accessercise": {
+   "imagem_app": "img/home/accessercise-mao.png",
+   "imagem_app_alt": "Accessercise App",
+   "qr": "img/home/accessQr.png",
+   "site": "https://accessercise.com/",
+   "titulo": "Welcome to Accessercise",
+   "paragrafos": [
+    "Accessercise was developed by people with disabilities for people with disabilities.",
+    "It is the first fitness app designed exclusively for this audience and is already available on the App Store and Google Play.",
+    "The adaptation for Brazil was carried out in partnership with ANDE (National Association of Sports for People with Disabilities), UNIFESP (Federal University of São Paulo), and MESP (Ministry of Sports)."
+   ],
+   "lojas": [
+    {
+     "href": "https://play.google.com/store/apps/details?id=com.accessercise.android.prod&pcampaignid=web_share",
+     "imagem": "img/home/dispGoogle.png",
+     "alt": "Google Play"
+    },
+    {
+     "href": "https://apps.apple.com/br/app/accessercise/id1542340631",
+     "imagem": "img/home/dispApple.png",
+     "alt": "App Store"
+    }
+   ]
+  },
+  "congresso": {
+   "blocos": [
+    {
+     "id": "pt",
+     "titulo": "",
+     "itens": [
+      {
+       "imagem": "img/banner/pt-c.jpg",
+       "audio": "midia/pt-c.mpeg",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/pt-a.jpg",
+       "audio": "midia/pt-a.mpeg",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "lb",
+     "titulo": "Libras",
+     "itens": [
+      {
+       "imagem": "",
+       "audio": "",
+       "video": "midia/vd-c.mp4"
+      },
+      {
+       "imagem": "",
+       "audio": "",
+       "video": "midia/vd-a.mp4"
+      }
+     ]
+    },
+    {
+     "id": "gr",
+     "titulo": "Guarani",
+     "itens": [
+      {
+       "imagem": "img/banner/gr-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/gr-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "en",
+     "titulo": "English",
+     "itens": [
+      {
+       "imagem": "img/banner/en-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/en-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "es",
+     "titulo": "Español",
+     "itens": [
+      {
+       "imagem": "img/banner/es-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/es-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "fr",
+     "titulo": "Français",
+     "itens": [
+      {
+       "imagem": "img/banner/fr-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/fr-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    }
+   ]
+  },
+  "producao": {
+   "botao_congresso": "PARA SPORTS DEVELOPMENT MODEL",
+   "botao_congresso_href": "../congresso/banner.php"
+  },
+  "contato": {
+   "conteudo_html": "<div class=\"container\">\n<div class=\"col-xl-7 col-lg-9 col-md-11 col-sm-12 divCentro\">\n<form class=\"row g-3\" method=\"post\" onsubmit=\"this.enviar.value='Sending...'; this.enviar.disabled=true;\">\n<input name=\"hdnEnviaContato\" type=\"hidden\" value=\"novoContato\"/>\n<div class=\"col-sm-6\"><h4>Contact Information</h4></div>\n<div class=\"col-sm-6 direita\">\n<a href=\"mailto:paradesporto.acessivel@gmail.com\"><img src=\"img/envelope.png\"/>paradesporto.acessivel@gmail.com</a>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtNome\">Name<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNome\" name=\"txtNome\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMail\">Email<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtMail\" name=\"txtMail\" required=\"\" type=\"mail\"/>\n</div>\n<div class=\"col-sm-5\">\n<label class=\"form-label\" for=\"phone\">Phone</label><br/>\n<input class=\"form-control\" id=\"phone\" name=\"phone\" type=\"tel\"/>\n</div>\n<div class=\"col-sm-7\">\n<label class=\"form-label\">Are you a person with a disability? <span class=\"req\"> *</span></label><br/>\n<div class=\"form-check form-check-inline\">\n<input class=\"form-check-input\" id=\"pcdS\" name=\"rdoPcd\" required=\"\" type=\"radio\" value=\"S\"/>\n<label class=\"form-check-label\" for=\"pcdS\">Yes</label>\n</div>\n<div class=\"form-check form-check-inline\">\n<input class=\"form-check-input\" id=\"pcdN\" name=\"rdoPcd\" required=\"\" type=\"radio\" value=\"N\"/>\n<label class=\"form-check-label\" for=\"pcdN\">Not</label>\n</div>\n</div>\n<div class=\"classePcd\">\n<div class=\"container\">\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"cmbPcd\">Which disability? <span class=\"req\"> *</span></label>\n<select class=\"form-select\" id=\"cmbPcd\" name=\"cmbPcd\">\n<option selected=\"\" value=\"\">Select</option>\n<option value=\"1\">Hearing impairment</option><option value=\"2\">Intellectual disability</option><option value=\"3\">Visual impairment</option><option value=\"4\">Physical Impairment</option><option value=\"5\">Global Development Disorder</option><option value=\"6\">Autistic Spectrum Disorder</option><option value=\"7\">High Ability</option><option value=\"8\">Gifted</option><option value=\"99\">I prefer not to declare</option> </select>\n</div>\n<div class=\"col-12 top10\">\n<label class=\"form-label\" for=\"txtApoio\">Do you use any support to surf the internet or take distance learning courses? Which support?</label>\n<input class=\"form-control\" id=\"txtApoio\" name=\"txtApoio\" type=\"text\"/>\n</div>\n</div>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtAssunto\">Subject</label>\n<input class=\"form-control\" id=\"txtAssunto\" name=\"txtAssunto\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMensagem\">Message</label>\n<textarea class=\"form-control\" id=\"txtMensagem\" name=\"txtMensagem\" rows=\"3\"></textarea>\n</div>\n<div style=\"text-align:center;\">\n<input class=\"btn btn-success\" id=\"btnEnviaForm\" name=\"enviar\" type=\"submit\" value=\"Send\"/>\n</div>\n</form>\n</div>\n</div>\n<br/>"
+  },
+  "material": {
+   "conteudo_html": "<div class=\"container\">\n<div class=\"col-xl-7 col-lg-9 col-md-11 col-sm-12 divCentro\">\n<form class=\"row g-3\" method=\"post\" onsubmit=\"this.enviar.value='Sending...'; this.enviar.disabled=true;\">\n<input name=\"hdnEnviaMaterial\" type=\"hidden\" value=\"novoMaterial\"/>\n<h4>Contact Information</h4>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtNome\">Name<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNome\" name=\"txtNome\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMail\">Email<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtMail\" name=\"txtMail\" required=\"\" type=\"mail\"/>\n</div>\n<div class=\"col-md-4 col-sm-8\">\n<label class=\"form-label\" for=\"phone\">Phone<span class=\"req\"> *</span></label><br/>\n<input class=\"form-control\" id=\"phone\" name=\"phone\" required=\"\" type=\"tel\"/>\n</div>\n<div class=\"col-md-8\">\n<label class=\"form-label\" for=\"txtNacio\">Nationality<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNacio\" name=\"txtNacio\" required=\"\" type=\"text\"/>\n</div>\n<h4>Work Information</h4>\n<div class=\"col-md-12\">\n<div class=\"mb-3\" id=\"divChkChave\"> </div>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cmbNaoSelec\">Choose keywords</label>\n<select class=\"form-select\" id=\"cmbNaoSelec\">\n<option selected=\"\" value=\"0\">Select</option>\n<option value=\"47\">ABLEISM</option><option value=\"1\">ACCESSIBILITY</option><option value=\"19\">ACTIVISM</option><option value=\"175\">ADAPTED GAMES</option><option value=\"17\">ADAPTED PHYSICAL ACTIVITY</option><option value=\"99\">ADAPTED PHYSICAL EDUCATION</option><option value=\"117\">ADAPTED SPORT</option><option value=\"90\">ADAPTED SPORT</option><option value=\"2\">ADMINISTRATION</option><option value=\"3\">ADOLESCENT</option><option value=\"118\">ADVENTURE SPORT</option><option value=\"248\">ADVERTISING</option><option value=\"45\">AEROBIC CAPACITY</option><option value=\"237\">AEROBIC POWER</option><option value=\"123\">ALPINE SKIING</option><option value=\"5\">AMPUTATION</option><option value=\"142\">AMPUTEE FOOTBALL</option><option value=\"7\">ANTHROPOLOGICAL ANALYSIS</option><option value=\"10\">ANTHROPOMETRY</option><option value=\"9\">ANXIETY</option><option value=\"25\">ARBITRATION</option><option value=\"294\">ARCHERY</option><option value=\"288\">ASSISTIVE TECHNOLOGY</option><option value=\"41\">ATHLETE SCHOLARSHIP</option><option value=\"21\">ATHLETES</option><option value=\"22\">ATHLETICS</option><option value=\"23\">AUTISM</option><option value=\"312\">AUTISM SPECTRUM DISORDER</option><option value=\"31\">BADMINTON</option><option value=\"106\">BALANCE</option><option value=\"32\">BALLET</option><option value=\"35\">BASEBALL</option><option value=\"33\">BASKETBALL</option><option value=\"306\">BEACH VOLLEYBALL</option><option value=\"234\">BELONGING</option><option value=\"36\">BIATHLON</option><option value=\"37\">BIOMECHANICS</option><option value=\"51\">BLIND</option><option value=\"143\">BLIND FOOTBALL</option><option value=\"38\">BOBSLED</option><option value=\"39\">BOCCIA</option><option value=\"65\">BODY</option><option value=\"59\">BODY COMPOSITION</option><option value=\"163\">BODY IMAGE</option><option value=\"42\">BOXING</option><option value=\"57\">BRAZILIAN PARALYMPIC COMMITTEE</option><option value=\"196\">BRAZILIAN SIGN LANGUAGE</option><option value=\"60\">BRITISH COMMONWEALTH</option><option value=\"44\">CANOEING</option><option value=\"48\">CAPOEIRA</option><option value=\"26\">CARDIOVASCULAR EVALUATION</option><option value=\"268\">CARDIOVASCULAR SYSTEM</option><option value=\"50\">CAREER</option><option value=\"231\">CEREBRAL PALSY</option><option value=\"310\">CHESS</option><option value=\"70\">CHILD</option><option value=\"55\">CLASSIFICATION</option><option value=\"112\">CLIMBING</option><option value=\"27\">CLINICAL EVALUATION</option><option value=\"258\">CLOTHES</option><option value=\"298\">COACHE</option><option value=\"185\">COLLEGE GAMES</option><option value=\"6\">CONGRESS PROCEEDINGS</option><option value=\"69\">COVID-19</option><option value=\"144\">CP FOOTBALL</option><option value=\"71\">CRICKET</option><option value=\"72\">CROSS COUNTRY</option><option value=\"124\">CROSS COUNTRY SKIING</option><option value=\"73\">CROSSFIT</option><option value=\"74\">CULTURE</option><option value=\"75\">CURLING</option><option value=\"52\">CYCLING</option><option value=\"76\">DANCE</option><option value=\"281\">DEAF</option><option value=\"184\">DEAF PAN AMERICAN GAMES</option><option value=\"282\">DEAFLYMPICS</option><option value=\"89\">DESIGN</option><option value=\"280\">DIETARY SUPPLEMENT</option><option value=\"176\">DIGITAL GAMES</option><option value=\"94\">DIVERSITY</option><option value=\"96\">DOPING</option><option value=\"266\">DOWN SYNDROME</option><option value=\"97\">ELDERLY</option><option value=\"177\">ELECTRONIC GAMES</option><option value=\"104\">EPIDEMIOLOGY</option><option value=\"109\">EQUINE THERAPY</option><option value=\"107\">EQUIPMENT</option><option value=\"105\">EQUITY</option><option value=\"111\">ERGONOMICS</option><option value=\"110\">ERGOSPIROMETRY</option><option value=\"132\">ETHNICITY</option><option value=\"24\">EVALUATION</option><option value=\"133\">EXPERIENCES</option><option value=\"114\">FENCING</option><option value=\"86\">FLEXIBILITY</option><option value=\"161\">FLOOR HOCKEY</option><option value=\"137\">FOOTGOLF</option><option value=\"67\">FRAME RUNNING</option><option value=\"29\">FUNCTIONAL EVALUATION</option><option value=\"140\">FUSEN</option><option value=\"145\">FUTSAL</option><option value=\"174\">GAMES</option><option value=\"311\">GLOBAL DEVELOPMENTAL DISORDER</option><option value=\"148\">GOALBALL</option><option value=\"149\">GOLF</option><option value=\"150\">GOVERNANCE</option><option value=\"20\">GUIDE ATHLETE</option><option value=\"147\">GYMNASTIC</option><option value=\"155\">HANDBALL</option><option value=\"154\">HANDBIKE</option><option value=\"8\">HARASSMENT</option><option value=\"262\">HEALTH</option><option value=\"80\">HEARING IMPAIRMENT</option><option value=\"158\">HISTORY</option><option value=\"108\">HORSE RIDING</option><option value=\"49\">HUMAN GROWTH AND DEVELOPMENT</option><option value=\"160\">ICE HOCKEY</option><option value=\"162\">IDENTITY</option><option value=\"95\">ILLNESS</option><option value=\"166\">INCLUSION</option><option value=\"101\">INCLUSIVE PHYSICAL EDUCATION</option><option value=\"194\">INJURY</option><option value=\"170\">INTEGRATION</option><option value=\"82\">INTELLECTUAL DISABILITY</option><option value=\"56\">INTERNATIONAL CLASSIFICATION OF FUNCTIONALITY</option><option value=\"58\">INTERNATIONAL PARALYMPIC COMMITTEE</option><option value=\"171\">INVICTUS GAMES</option><option value=\"178\">INVICTUS GAMES</option><option value=\"172\">ISOKINETICS</option><option value=\"79\">JAVELIN</option><option value=\"173\">JIU-JITSU</option><option value=\"186\">JUDO</option><option value=\"187\">KARATE</option><option value=\"188\">KART</option><option value=\"53\">KINEMATIC</option><option value=\"54\">KINESIOLOGY</option><option value=\"189\">KUNG FU</option><option value=\"40\">LAWN BOWLS</option><option value=\"190\">LAWN BOWLS</option><option value=\"192\">LEGACY</option><option value=\"191\">LEISURE</option><option value=\"127\">LIFESTYLE</option><option value=\"159\">LIFE´S HISTORY</option><option value=\"4\">LOW VISION</option><option value=\"146\">MANAGEMENT</option><option value=\"198\">MANUAL</option><option value=\"199\">MARATHON</option><option value=\"200\">MARKETING</option><option value=\"15\">MARTIAL ARTS</option><option value=\"204\">MEDIA</option><option value=\"201\">MEDICINE</option><option value=\"202\">MEGA EVENTS</option><option value=\"203\">MEMORIES</option><option value=\"264\">MENTAL HEALTH</option><option value=\"228\">MILITARY PARASPORT</option><option value=\"205\">MOTIVATION</option><option value=\"18\">MOTOR ACTIVITY</option><option value=\"61\">MOTOR CONTROL</option><option value=\"63\">MOTOR COORDINATION</option><option value=\"88\">MOTOR DEVELOPMENT</option><option value=\"12\">MOTOR LEARNING</option><option value=\"151\">MOTOR SKILL</option><option value=\"85\">MULTIPLE DISABILITIES</option><option value=\"209\">NETBALL</option><option value=\"210\">NUTRITION</option><option value=\"30\">NUTRITIONAL EVALUATION</option><option value=\"293\">OCCUPATIONAL THERAPY</option><option value=\"263\">ORAL HEALTH</option><option value=\"212\">ORGANIZATION</option><option value=\"221\">PARA ARCHERY</option><option value=\"213\">PARA BADMINTON</option><option value=\"214\">PARA BIATHLON</option><option value=\"215\">PARA CANOTAJE</option><option value=\"229\">PARA CLIMBING</option><option value=\"216\">PARA CLIMBING</option><option value=\"226\">PARA CYCLING</option><option value=\"157\">PARA EQUESTRIAN</option><option value=\"218\">PARA ROWING</option><option value=\"222\">PARA SHOOTING</option><option value=\"219\">PARA SNOWBOARD</option><option value=\"233\">PARA SPORT PEDAGOGY</option><option value=\"249\">PARA SPORTS DEVELOPMENT MODEL</option><option value=\"220\">PARA THIATHLON</option><option value=\"223\">PARA TRIATHLON</option><option value=\"217\">PARACLIMBING</option><option value=\"102\">PARALYMPIC EDUCATION</option><option value=\"134\">PARALYMPIC FESTIVAL</option><option value=\"179\">PARALYMPIC GAMES</option><option value=\"206\">PARALYMPIC MOVEMENT</option><option value=\"92\">PARALYMPIC SCHOOL DAY</option><option value=\"120\">PARALYMPIC SPORT</option><option value=\"303\">PARALYMPIC VALUES</option><option value=\"183\">PARAPAN AMERICAN GAMES</option><option value=\"227\">PARASPORT</option><option value=\"87\">PERFORMANCE</option><option value=\"256\">PERFORMANCE</option><option value=\"16\">PHYSICAL ACTIVITY</option><option value=\"81\">PHYSICAL DISABILITY</option><option value=\"98\">PHYSICAL EDUCATION</option><option value=\"28\">PHYSICAL EVALUATION</option><option value=\"13\">PHYSICAL FITNESS</option><option value=\"135\">PHYSIOLOGY</option><option value=\"136\">PHYSIOTHERAPY</option><option value=\"236\">POLYBAT</option><option value=\"62\">POSTURAL CONTROL</option><option value=\"153\">POWERLIFTING</option><option value=\"238\">POWERLIFTING</option><option value=\"239\">POWERSOCCER</option><option value=\"240\">PREVENTION</option><option value=\"251\">PROFESSIONAL QUALIFICATION</option><option value=\"139\">PROFESSIONAL TRAINING</option><option value=\"243\">PROFESSIONALISM</option><option value=\"244\">PROJECTS</option><option value=\"246\">PROSTHESIS</option><option value=\"247\">PSYCHOLOGY</option><option value=\"235\">PUBLIC POLICIES</option><option value=\"250\">QUALITY OF LIFE</option><option value=\"253\">RECREATION</option><option value=\"252\">REHABILITATION</option><option value=\"254\">RESOURCES</option><option value=\"11\">RETIREMENT</option><option value=\"257\">RISKS</option><option value=\"255\">ROWING</option><option value=\"259\">RUGBY</option><option value=\"66\">RUNNING</option><option value=\"304\">SAILING</option><option value=\"113\">SCHOOL</option><option value=\"181\">SCHOOL PARALYMPIC GAMES</option><option value=\"230\">SCHOOL PARALYMPICS</option><option value=\"100\">SCHOOL PHYSICAL EDUCATION</option><option value=\"241\">SCIENTIFIC PRODUCTION</option><option value=\"295\">SHOOTING</option><option value=\"14\">SHOT PUT</option><option value=\"265\">SHOWDOWN</option><option value=\"307\">SITTING VOLLEYBALL</option><option value=\"271\">SKATEBOARD</option><option value=\"269\">SKATEBOARDING</option><option value=\"232\">SKATING</option><option value=\"272\">SKELETON</option><option value=\"273\">SKI CROSS COUNTRY</option><option value=\"122\">SKIING</option><option value=\"152\">SKILL</option><option value=\"125\">SKY CROSS COUTRY</option><option value=\"274\">SLALOM</option><option value=\"278\">SLEEP</option><option value=\"275\">SNOWBOARD</option><option value=\"141\">SOCCER</option><option value=\"91\">SOCIAL DETERMINANTS</option><option value=\"164\">SOCIAL IMPACT</option><option value=\"167\">SOCIAL INCLUSION</option><option value=\"245\">SOCIAL PROJECTS</option><option value=\"126\">SOCIAL STIGMA</option><option value=\"276\">SOCIALIZATION</option><option value=\"277\">SOFTBALL</option><option value=\"211\">SPECIAL OLYMPICS</option><option value=\"121\">SPEECH THERAPY</option><option value=\"313\">SPEED</option><option value=\"193\">SPINAL CORD INJURY</option><option value=\"116\">SPIROMETRY</option><option value=\"78\">SPORT DANCE</option><option value=\"64\">SPORTING  EVENT</option><option value=\"168\">SPORTS INITIATION</option><option value=\"93\">STRENGTH</option><option value=\"131\">STRESS</option><option value=\"284\">SURFING</option><option value=\"208\">SWIMMING</option><option value=\"290\">TABLE TENNIS</option><option value=\"285\">TAEKWONDO</option><option value=\"286\">TALENT</option><option value=\"267\">TAR SYNDROME</option><option value=\"138\">TEACHER TRAINING</option><option value=\"242\">TEACHERS</option><option value=\"103\">TEACHING</option><option value=\"130\">TEACHING STRATEGIES</option><option value=\"128\">TEACHING STRATEGY</option><option value=\"129\">TEACHING STRATEGY</option><option value=\"287\">TECHNOLOGY</option><option value=\"289\">TENNIS</option><option value=\"292\">THERAPY</option><option value=\"296\">TORBALL</option><option value=\"46\">TRAINING</option><option value=\"299\">TRAINING</option><option value=\"297\">TRAJECTORY</option><option value=\"300\">TRIATHLON</option><option value=\"301\">TRICYCLING</option><option value=\"302\">TUTORS</option><option value=\"305\">VIDEO GAMES</option><option value=\"84\">VISUAL IMPAIRMENT</option><option value=\"308\">VOLLEYBALL</option><option value=\"309\">VOLUNTEERS</option><option value=\"195\">WEIGHTLIFTING</option><option value=\"43\">WHEELCHAIR</option><option value=\"34\">WHEELCHAIR BASKETBALL</option><option value=\"77\">WHEELCHAIR DANCE</option><option value=\"115\">WHEELCHAIR FENCING</option><option value=\"156\">WHEELCHAIR HANDBALL</option><option value=\"68\">WHEELCHAIR RACING</option><option value=\"260\">WHEELCHAIR RUGBY</option><option value=\"261\">WHEELCHAIR RUGBY QUAD</option><option value=\"291\">WHEELCHAIR TENNIS</option><option value=\"180\">WINTER PARALYMPIC GAMES</option><option value=\"207\">WOMEN</option><option value=\"197\">WRESTLING</option><option value=\"169\">YOUTH</option> </select>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cmbTipoTrabalho\">Type of work<span class=\"req\"> *</span></label>\n<select class=\"form-select\" id=\"cmbTipoTrabalho\" name=\"cmbTipoTrabalho\" required=\"\">\n<option selected=\"\" value=\"\">Select</option>\n<option value=\"1\">Article</option><option value=\"2\">Abstract</option><option value=\"3\">Extended abstract</option><option value=\"4\">Book</option><option value=\"5\">Book chapter</option><option value=\"6\">Manual</option><option value=\"7\">Proceedings</option><option value=\"8\">Doctoral thesis</option><option value=\"9\">Master's thesis</option><option value=\"10\">Undergraduate thesis</option><option value=\"11\">Report</option><option value=\"12\">Guidelines</option><option value=\"13\">Documents</option><option value=\"14\">Journal</option><option value=\"15\">Booklet</option> </select>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"autor\">Author(s)<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"autor\" maxlength=\"50\" name=\"autor\" placeholder=\"Alves, C.; Prado, D.T.\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"titulo\">Title of Work<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"titulo\" maxlength=\"500\" name=\"titulo\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"publicadoPor\">Published By <i class=\"bi bi-info-circle-fill\" title=\"Journal / Publishing company / Institution\"></i><span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"publicadoPor\" maxlength=\"100\" name=\"publicadoPor\" type=\"text\"/>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"isbn\">ISBN</label>\n<input class=\"form-control\" id=\"isbn\" maxlength=\"20\" name=\"isbn\" type=\"text\"/>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cidade\">City or Country</label>\n<input class=\"form-control\" id=\"cidade\" maxlength=\"100\" name=\"cidade\" type=\"text\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"ano\">Publication Year</label>\n<input class=\"form-control\" id=\"ano\" maxlength=\"4\" name=\"ano\" type=\"number\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"pag\">Pages</label>\n<input class=\"form-control\" id=\"pag\" maxlength=\"15\" name=\"pag\" placeholder=\"145-223\" type=\"text\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"volume\">Volume</label>\n<input class=\"form-control\" id=\"volume\" maxlength=\"5\" name=\"volume\" type=\"number\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"url\">URL<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"url\" maxlength=\"2000\" name=\"url\" required=\"\" type=\"url\"/>\n</div>\n<div class=\"col-md-9\">\n<label class=\"form-label\" for=\"trabalhoPDF\">Work file in PDF<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"trabalhoPDF\" name=\"trabalhoPDF\" type=\"file\"/>\n<div class=\"invalid-feedback\" id=\"trabalhoFeedback\"> </div>\n<br/>\n<div class=\"progress\" style=\"display: none;\">\n<div aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" class=\"progress-bar\" id=\"progressBar\" role=\"progressbar\" style=\"width: 0%;\">\n\n                            0%\n\n                        </div>\n</div>\n<div id=\"divNomeTrabalho\" style=\"display: none;\">\n<input id=\"hdnNameTrabalho\" name=\"hdnNameTrabalho\" type=\"hidden\"/>\n<div class=\"row\" id=\"divUpado\">\n<div class=\"col-11 text-truncate\" id=\"txtUpado\"></div>\n<div class=\"col-1\" style=\"text-align:right;\">\n<button aria-label=\"Excluir\" class=\"btn-close\" id=\"btnExclui\" type=\"button\"></button>\n</div>\n</div>\n</div>\n</div>\n<div class=\"top20\" style=\"text-align:center;\">\n<input class=\"btn btn-success\" id=\"btnEnviaForm\" name=\"enviar\" type=\"submit\" value=\"Send\"/>\n</div>\n</form>\n</div>\n</div>\n<br/>"
+  }
+ },
+ "es": {
+  "index": {
+   "cards": [
+    {
+     "href": "https://creators.spotify.com/pod/profile/paradesporto/",
+     "nova_aba": true,
+     "imagem": "img/home/podcast.png",
+     "alt": "",
+     "rotulo": "PODCAST"
+    },
+    {
+     "href": "repositorio/",
+     "nova_aba": false,
+     "imagem": "img/home/paradesporto.png",
+     "alt": "",
+     "rotulo": "Repositorio"
+    },
+    {
+     "href": "https://www.youtube.com/@paradesportoacessivel",
+     "nova_aba": true,
+     "imagem": "img/home/logo-youtube.png",
+     "alt": "",
+     "rotulo": "Canal de Para deporte Accesible"
+    },
+    {
+     "href": "producao/",
+     "nova_aba": false,
+     "imagem": "img/home/producao.png",
+     "alt": "",
+     "rotulo": "Producción"
+    },
+    {
+     "href": "projeto.php",
+     "nova_aba": false,
+     "imagem": "img/home/paradesporto.png",
+     "alt": "",
+     "rotulo": "Proyecto"
+    }
+   ],
+   "instagram": {
+    "href": "https://www.instagram.com/paradesporto_br/",
+    "rotulo": "@paradesporto_br",
+    "imagem": "img/home/logo-insta.png"
+   },
+   "accessercise": {
+    "href": "accessercise.php",
+    "imagem": "img/home/access.png",
+    "alt": "Accessercise"
+   },
+   "card_congresso_oculto": {
+    "href": "congresso/",
+    "imagem": "img/home/congresso.png",
+    "obs": "card comentado no HTML original (não exibido)"
+   }
+  },
+  "projeto": {
+   "titulos": [
+    "Meta",
+    "Coordinación",
+    "Equipo"
+   ],
+   "objetivo_paragrafos": [
+    "El Para deporte Brasil + Accesible sistematiza, organiza y difunde el conocimiento sobre Para deportes, a través de la producción de contenidos específicos, a partir del análisis de políticas públicas y pedagógicas deportivas para/de personas con discapacidad.",
+    "El proyecto es desarrollado de forma multidisciplinaria y liderado por la carrera de Educación Física de la UNIFESP. Contamos con el respaldo científico de la Federación Sudamericana de Actividad Física Adaptada - FESAFA. La Secretaría Nacional de Para-deportes del Ministerio del Deporte es partidaria del proyecto."
+   ],
+   "links_parceiros": [
+    {
+     "texto": "Fesafa",
+     "href": "https://ifapa.net/safapa-south-american-federation-of-adapted-physical-activity/"
+    },
+    {
+     "texto": "Ministerio del Deporte",
+     "href": "https://www.gov.br/esporte/pt-br"
+    }
+   ],
+   "coordenacao": "Profe. doctor Ciro Winckler",
+   "equipe": [
+    {
+     "grupo": "Proyecto de Investigación sobre Pedagogía del Paradeporte",
+     "membros": [
+      {
+       "funcao": "Coordenadora",
+       "nome": "Profe. Dr. Mariana Simões Pimentel Gomes"
+      },
+      {
+       "funcao": "",
+       "nome": "Profe. Dr. Elke Lima Trigo"
+      },
+      {
+       "funcao": "",
+       "nome": "Gustavo Moreira de Faria Rosa"
+      },
+      {
+       "funcao": "",
+       "nome": "Ana Carolina Martins Campanaro"
+      },
+      {
+       "funcao": "",
+       "nome": "Gustavo dos Santos Rosa"
+      }
+     ]
+    },
+    {
+     "grupo": "Repositorio temático en Para deporte",
+     "membros": [
+      {
+       "funcao": "Curadora",
+       "nome": "Profe. Dr. Ruth Eugênia Amarante Cidade"
+      },
+      {
+       "funcao": "",
+       "nome": "Profe. Dr. Renata Matheus Willig"
+      }
+     ]
+    },
+    {
+     "grupo": "Análisis de Datos de Políticas Públicas en Para deporte",
+     "membros": [
+      {
+       "funcao": "Responsável",
+       "nome": "Profe. doctor Gustavo T. F. Santos"
+      },
+      {
+       "funcao": "",
+       "nome": "Profe. doctor Breno Augusto Bormann de Souza Filho"
+      },
+      {
+       "funcao": "",
+       "nome": "Leonardo Oliveira de Souza"
+      }
+     ]
+    },
+    {
+     "grupo": "Redes Sociales",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Bianca Gesualdi Ferreira de Souza"
+      }
+     ]
+    },
+    {
+     "grupo": "Apoyo técnico",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Elisangela Marina dos Santos"
+      }
+     ]
+    },
+    {
+     "grupo": "Soporte de TI",
+     "membros": [
+      {
+       "funcao": "",
+       "nome": "Silvio Flores"
+      }
+     ]
+    }
+   ]
+  },
+  "accessercise": {
+   "imagem_app": "img/home/accessercise-mao.png",
+   "imagem_app_alt": "Accessercise App",
+   "qr": "img/home/accessQr.png",
+   "site": "https://accessercise.com/",
+   "titulo": "Bienvenido a Accessercise",
+   "paragrafos": [
+    "Accessercise fue desarrollado por personas con discapacidad para personas con discapacidad.",
+    "Es la primera aplicación de acondicionamiento físico pensada exclusivamente para este público y ya está disponible en la App Store y en Google Play.",
+    "La adaptación para Brasil se realizó en asociación con la ANDE (Asociación Nacional de Deportes para Personas con Discapacidad), la UNIFESP (Universidad Federal de São Paulo) y el MESP (Ministerio del Deporte)."
+   ],
+   "lojas": [
+    {
+     "href": "https://play.google.com/store/apps/details?id=com.accessercise.android.prod&pcampaignid=web_share",
+     "imagem": "img/home/dispGoogle.png",
+     "alt": "Google Play"
+    },
+    {
+     "href": "https://apps.apple.com/br/app/accessercise/id1542340631",
+     "imagem": "img/home/dispApple.png",
+     "alt": "App Store"
+    }
+   ]
+  },
+  "congresso": {
+   "blocos": [
+    {
+     "id": "pt",
+     "titulo": "",
+     "itens": [
+      {
+       "imagem": "img/banner/pt-c.jpg",
+       "audio": "midia/pt-c.mpeg",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/pt-a.jpg",
+       "audio": "midia/pt-a.mpeg",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "lb",
+     "titulo": "Libras",
+     "itens": [
+      {
+       "imagem": "",
+       "audio": "",
+       "video": "midia/vd-c.mp4"
+      },
+      {
+       "imagem": "",
+       "audio": "",
+       "video": "midia/vd-a.mp4"
+      }
+     ]
+    },
+    {
+     "id": "gr",
+     "titulo": "Guarani",
+     "itens": [
+      {
+       "imagem": "img/banner/gr-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/gr-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "en",
+     "titulo": "English",
+     "itens": [
+      {
+       "imagem": "img/banner/en-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/en-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "es",
+     "titulo": "Español",
+     "itens": [
+      {
+       "imagem": "img/banner/es-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/es-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    },
+    {
+     "id": "fr",
+     "titulo": "Français",
+     "itens": [
+      {
+       "imagem": "img/banner/fr-c.jpg",
+       "audio": "",
+       "video": ""
+      },
+      {
+       "imagem": "img/banner/fr-a.jpg",
+       "audio": "",
+       "video": ""
+      }
+     ]
+    }
+   ]
+  },
+  "producao": {
+   "botao_congresso": "MODELO DE DESARROLO PARA-DEPORTIVO",
+   "botao_congresso_href": "../congresso/banner.php"
+  },
+  "contato": {
+   "conteudo_html": "<div class=\"container\">\n<div class=\"col-xl-7 col-lg-9 col-md-11 col-sm-12 divCentro\">\n<form class=\"row g-3\" method=\"post\" onsubmit=\"this.enviar.value='Enviando...'; this.enviar.disabled=true;\">\n<input name=\"hdnEnviaContato\" type=\"hidden\" value=\"novoContato\"/>\n<div class=\"col-sm-6\"><h4>Datos de contacto</h4></div>\n<div class=\"col-sm-6 direita\">\n<a href=\"mailto:paradesporto.acessivel@gmail.com\"><img src=\"img/envelope.png\"/>paradesporto.acessivel@gmail.com</a>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtNome\">Nombre<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNome\" name=\"txtNome\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMail\">Correo electrónico<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtMail\" name=\"txtMail\" required=\"\" type=\"mail\"/>\n</div>\n<div class=\"col-sm-5\">\n<label class=\"form-label\" for=\"phone\">Teléfono</label><br/>\n<input class=\"form-control\" id=\"phone\" name=\"phone\" type=\"tel\"/>\n</div>\n<div class=\"col-sm-7\">\n<label class=\"form-label\">¿Es usted una persona con discapacidad?<span class=\"req\"> *</span></label><br/>\n<div class=\"form-check form-check-inline\">\n<input class=\"form-check-input\" id=\"pcdS\" name=\"rdoPcd\" required=\"\" type=\"radio\" value=\"S\"/>\n<label class=\"form-check-label\" for=\"pcdS\">Sí</label>\n</div>\n<div class=\"form-check form-check-inline\">\n<input class=\"form-check-input\" id=\"pcdN\" name=\"rdoPcd\" required=\"\" type=\"radio\" value=\"N\"/>\n<label class=\"form-check-label\" for=\"pcdN\">No</label>\n</div>\n</div>\n<div class=\"classePcd\">\n<div class=\"container\">\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"cmbPcd\">¿Qué discapacidad?<span class=\"req\"> *</span></label>\n<select class=\"form-select\" id=\"cmbPcd\" name=\"cmbPcd\">\n<option selected=\"\" value=\"\">Seleccionar</option>\n<option value=\"1\">Discapacidad auditiva</option><option value=\"2\">Discapacidad intelectual</option><option value=\"3\">Discapacidad visual</option><option value=\"4\">Discapacidad física</option><option value=\"5\">Trastorno global del desarrollo</option><option value=\"6\">Trastorno del espectro autista</option><option value=\"7\">Altas capacidades</option><option value=\"8\">Superdotado</option><option value=\"99\">Prefiero no declarar</option> </select>\n</div>\n<div class=\"col-12 top10\">\n<label class=\"form-label\" for=\"txtApoio\">¿Utiliza algún soporte para navegar por Internet o realizar cursos a distancia? ¿Qué apoyo?</label>\n<input class=\"form-control\" id=\"txtApoio\" name=\"txtApoio\" type=\"text\"/>\n</div>\n</div>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtAssunto\">Tema</label>\n<input class=\"form-control\" id=\"txtAssunto\" name=\"txtAssunto\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMensagem\">Mensage</label>\n<textarea class=\"form-control\" id=\"txtMensagem\" name=\"txtMensagem\" rows=\"3\"></textarea>\n</div>\n<div style=\"text-align:center;\">\n<input class=\"btn btn-success\" id=\"btnEnviaForm\" name=\"enviar\" type=\"submit\" value=\"Enviar\"/>\n</div>\n</form>\n</div>\n</div>\n<br/>"
+  },
+  "material": {
+   "conteudo_html": "<div class=\"container\">\n<div class=\"col-xl-7 col-lg-9 col-md-11 col-sm-12 divCentro\">\n<form class=\"row g-3\" method=\"post\" onsubmit=\"this.enviar.value='Enviando...'; this.enviar.disabled=true;\">\n<input name=\"hdnEnviaMaterial\" type=\"hidden\" value=\"novoMaterial\"/>\n<h4>Datos de contacto</h4>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtNome\">Nombre<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNome\" name=\"txtNome\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-12\">\n<label class=\"form-label\" for=\"txtMail\">Correo electrónico<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtMail\" name=\"txtMail\" required=\"\" type=\"mail\"/>\n</div>\n<div class=\"col-md-4 col-sm-8\">\n<label class=\"form-label\" for=\"phone\">Teléfono<span class=\"req\"> *</span></label><br/>\n<input class=\"form-control\" id=\"phone\" name=\"phone\" required=\"\" type=\"tel\"/>\n</div>\n<div class=\"col-md-8\">\n<label class=\"form-label\" for=\"txtNacio\">Nacionalidad<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"txtNacio\" name=\"txtNacio\" required=\"\" type=\"text\"/>\n</div>\n<h4>Información del trabajo</h4>\n<div class=\"col-md-12\">\n<div class=\"mb-3\" id=\"divChkChave\"> </div>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cmbNaoSelec\">Elegir palabras clave</label>\n<select class=\"form-select\" id=\"cmbNaoSelec\">\n<option selected=\"\" value=\"0\">Seleccionar</option>\n<option value=\"1\">ACCESIBILIDAD</option><option value=\"8\">ACOSO</option><option value=\"6\">ACTAS DE EVENTOS</option><option value=\"16\">ACTIVIDAD FÍSICA</option><option value=\"17\">ACTIVIDAD FÍSICA ADAPTADA</option><option value=\"18\">ACTIVIDAD MOTORA</option><option value=\"19\">ACTIVISMO</option><option value=\"2\">ADMINISTRACIÓN</option><option value=\"3\">ADOLESCENTE</option><option value=\"310\">AJEDREZ</option><option value=\"5\">AMPUTACIÓN</option><option value=\"7\">ANÁLISIS ANTROPOLÓGICA</option><option value=\"97\">ANCIANO</option><option value=\"9\">ANSIEDAD</option><option value=\"10\">ANTROPOMETRÍA</option><option value=\"12\">APRENDIZAJE MOTOR</option><option value=\"13\">APTITUD FÍSICA</option><option value=\"25\">ARBITRAJE</option><option value=\"15\">ARTES MARCIALES</option><option value=\"20\">ATLETA GUÍA</option><option value=\"22\">ATLETISMO</option><option value=\"23\">AUTISMO</option><option value=\"31\">BÁDMINTON</option><option value=\"4\">BAJA VISIÓN</option><option value=\"32\">BALLET</option><option value=\"33\">BALONCESTO</option><option value=\"34\">BALONCESTO EN SILLA DE RUEDAS</option><option value=\"155\">BALONMANO</option><option value=\"156\">BALONMANO EN SILLA DE RUEDAS</option><option value=\"41\">BECA DEPORTIVA</option><option value=\"35\">BÉISBOL</option><option value=\"36\">BIATLÓN</option><option value=\"37\">BIOMECÁNICA</option><option value=\"38\">BOBSLED</option><option value=\"39\">BOCCIA</option><option value=\"40\">BOCCIA SOBRE CÉSPED</option><option value=\"42\">BOXEO</option><option value=\"250\">CALIDAD DE VIDA</option><option value=\"251\">CALIFICACIÓN PROFESIONAL</option><option value=\"44\">CANOTAJE</option><option value=\"45\">CAPACIDAD AERÓBICA</option><option value=\"46\">CAPACITACIÓN</option><option value=\"47\">CAPACITISMO</option><option value=\"48\">CAPOEIRA</option><option value=\"50\">CARRERA</option><option value=\"66\">CARRERA</option><option value=\"68\">CARRERA EN SILLA DE RUEDAS</option><option value=\"52\">CICLISMO</option><option value=\"51\">CIÉGO</option><option value=\"53\">CINEMÁTICA</option><option value=\"55\">CLASIFICACIÓN</option><option value=\"56\">CLASIFICACIÓN INTERNACIONAL DE FUNCIONALIDAD</option><option value=\"57\">COMITÉ PARALÍMPICO BRASILEÑO</option><option value=\"58\">COMITÉ PARALÍMPICO INTERNACIONAL</option><option value=\"59\">COMPOSICIÓN CORPORAL</option><option value=\"61\">CONTROL MOTOR</option><option value=\"62\">CONTROL POSTURAL</option><option value=\"63\">COORDINACIÓN MOTORA</option><option value=\"69\">COVID-19</option><option value=\"49\">CRESCIMIENTO Y DESARROLLO HUMANO</option><option value=\"71\">CRÍQUET</option><option value=\"72\">CROSS COUNTRY</option><option value=\"73\">CROSSFIT</option><option value=\"65\">CUERPO</option><option value=\"74\">CULTURA</option><option value=\"75\">CURLING</option><option value=\"76\">DANZA</option><option value=\"78\">DANZA DEPORTIVA</option><option value=\"77\">DANZA EN SILLA DE RUEDAS</option><option value=\"90\">DEPORTE ADAPTADO</option><option value=\"117\">DEPORTE ADAPTADO</option><option value=\"118\">DEPORTE DE AVENTURA</option><option value=\"120\">DEPORTE PARALÍMPICO</option><option value=\"21\">DEPORTISTAS</option><option value=\"88\">DESARROLLO MOTOR</option><option value=\"91\">DETERMINANTES SOCIALES</option><option value=\"92\">DÍA DE LA ESCUELA PARALÍMPICA</option><option value=\"80\">DISCAPACIDAD AUDITIVA</option><option value=\"81\">DISCAPACIDAD FÍSICA</option><option value=\"82\">DISCAPACIDAD INTELECTUAL</option><option value=\"84\">DISCAPACIDAD VISUAL</option><option value=\"85\">DISCAPACIDADES MÚLTIPLES</option><option value=\"89\">DISEÑO</option><option value=\"94\">DIVERSIDAD</option><option value=\"96\">DOPAJE</option><option value=\"98\">EDUCACIÓN FÍSICA</option><option value=\"99\">EDUCACIÓN FÍSICA ADAPTADA</option><option value=\"100\">EDUCACIÓN FÍSICA ESCOLAR</option><option value=\"101\">EDUCACIÓN FÍSICA INCLUSIVA</option><option value=\"102\">EDUCACIÓN PARALÍMPICA</option><option value=\"95\">ENFERMEDAD</option><option value=\"103\">ENSEÑANZA</option><option value=\"298\">ENTRENADOR</option><option value=\"299\">ENTRENAMIENTO</option><option value=\"104\">EPIDEMIOLOGÍA</option><option value=\"105\">EQUIDAD</option><option value=\"106\">EQUILIBRIO</option><option value=\"109\">EQUINOTERAPIA</option><option value=\"107\">EQUIPOS</option><option value=\"108\">EQUITACIÓN</option><option value=\"110\">ERGOESPIROMETRÍA</option><option value=\"111\">ERGONOMÍA</option><option value=\"112\">ESCALADA</option><option value=\"113\">ESCUELA</option><option value=\"114\">ESGRIMA</option><option value=\"115\">ESGRIMA EN SILLA DE RUEDAS</option><option value=\"116\">ESPIROMETRÍA</option><option value=\"122\">ESQUÍ</option><option value=\"123\">ESQUÍ ALPINO</option><option value=\"125\">ESQUÍ DE FONDO</option><option value=\"124\">ESQUÍ DE FONDO</option><option value=\"126\">ESTIGMA SOCIAL</option><option value=\"127\">ESTILO DE VIDA</option><option value=\"128\">ESTRATEGIA DE ENSEÑANZA</option><option value=\"129\">ESTRATEGIA DOCENTE</option><option value=\"130\">ESTRATEGIAS DE ENSEÑANZA</option><option value=\"131\">ESTRÉS</option><option value=\"132\">ETNICIDAD</option><option value=\"24\">EVALUACIÓN</option><option value=\"26\">EVALUACIÓN CARDIOVASCULAR</option><option value=\"27\">EVALUACIÓN CLÍNICA</option><option value=\"28\">EVALUACIÓN FÍSICA</option><option value=\"29\">EVALUACIÓN FUNCIONAL</option><option value=\"30\">EVALUACIÓN NUTRICIONAL</option><option value=\"64\">EVENTO DEPORTIVO</option><option value=\"133\">EXPERIENCIAS</option><option value=\"134\">FESTIVAL PARALÍMPICO</option><option value=\"135\">FISIOLOGÍA</option><option value=\"136\">FISIOTERAPIA</option><option value=\"86\">FLEXIBILIDAD</option><option value=\"137\">FOOTGOLF</option><option value=\"138\">FORMACIÓN DE PROFESORES</option><option value=\"139\">FORMACIÓN PROFESIONAL</option><option value=\"67\">FRAME RUNNING</option><option value=\"93\">FUERZA</option><option value=\"140\">FUSEN</option><option value=\"141\">FÚTBOL</option><option value=\"142\">FÚTBOL DE AMPUTADOS</option><option value=\"143\">FÚTBOL PARA CIEGOS</option><option value=\"144\">FÚTBOL PC</option><option value=\"145\">FUTSAL</option><option value=\"146\">GESTIÓN</option><option value=\"147\">GIMNASIA</option><option value=\"150\">GOBERNANZA</option><option value=\"148\">GÓLBOL</option><option value=\"149\">GOLF</option><option value=\"151\">HABILIDAD MOTORA</option><option value=\"152\">HABILIDADE</option><option value=\"153\">HALTEROFILIA</option><option value=\"154\">HANDBIKE</option><option value=\"158\">HISTORIA</option><option value=\"159\">HISTORIA DE VIDA</option><option value=\"160\">HOCKEY SOBRE HIELO</option><option value=\"161\">HOCKEY SOBRE PISO</option><option value=\"162\">IDENTIDAD</option><option value=\"163\">IMAGEN CORPORAL</option><option value=\"164\">IMPACTO SOCIAL</option><option value=\"166\">INCLUSIÓN</option><option value=\"167\">INCLUSIÓN SOCIAL</option><option value=\"168\">INICIACIÓN DEPORTIVA</option><option value=\"170\">INTEGRACIÓN</option><option value=\"171\">INVICTUS GAMES</option><option value=\"172\">ISOCINÉTICA</option><option value=\"79\">JABALINA</option><option value=\"173\">JIU-JITSU</option><option value=\"169\">JOVEN</option><option value=\"11\">JUBILACIÓN</option><option value=\"186\">JUDO</option><option value=\"174\">JUEGOS</option><option value=\"175\">JUEGOS ADAPTADOS</option><option value=\"176\">JUEGOS DIGITALES</option><option value=\"177\">JUEGOS ELECTRÓNICOS</option><option value=\"178\">JUEGOS INVICTUS</option><option value=\"184\">JUEGOS PANANAMERICANOS DE SORDOS</option><option value=\"179\">JUEGOS PARALÍMPICOS</option><option value=\"180\">JUEGOS PARALÍMPICOS DE INVIERNO</option><option value=\"181\">JUEGOS PARALÍMPICOS ESCOLARES</option><option value=\"183\">JUEGOS PARAPANAMERICANOS</option><option value=\"185\">JUEGOS UNIVERSITARIOS</option><option value=\"187\">KARATE</option><option value=\"188\">KARTING</option><option value=\"54\">KINESIOLOGÍA</option><option value=\"189\">KUNG FU</option><option value=\"14\">LANZAMIENTO DE PESO</option><option value=\"190\">LAWN BOWLS</option><option value=\"192\">LEGADO</option><option value=\"196\">LENGUA DE SEÑAS BRASILEÑA</option><option value=\"194\">LESIÓN</option><option value=\"193\">LESIÓN DE LA MÉDULA ESPINAL</option><option value=\"195\">LEVANTAMIENTO DE PESAS</option><option value=\"197\">LUCHA</option><option value=\"60\">MANCOMUNIDAD BRITÁNICA</option><option value=\"198\">MANUAL</option><option value=\"199\">MARATÓN</option><option value=\"200\">MARKETING</option><option value=\"201\">MEDICINA</option><option value=\"204\">MEDIOS</option><option value=\"202\">MEGAEVENTOS</option><option value=\"203\">MEMORIAS</option><option value=\"249\">MODELO DE DESARROLLO PARA-DEPORTIVO</option><option value=\"205\">MOTIVACIÓN</option><option value=\"206\">MOVIMIENTO PARALÍMPICO</option><option value=\"207\">MUJERES</option><option value=\"208\">NATACIÓN</option><option value=\"209\">NETBALL</option><option value=\"70\">NIÑO</option><option value=\"210\">NUTRICIÓN</option><option value=\"191\">OCIO</option><option value=\"211\">OLIMPIADAS ESPECIALES</option><option value=\"212\">ORGANIZACIÓN</option><option value=\"213\">PARA BÁDMINTON</option><option value=\"214\">PARA BIATLÓN</option><option value=\"215\">PARA CANOTAJE</option><option value=\"229\">PARA ESCALADA</option><option value=\"217\">PARA ESCALADA</option><option value=\"216\">PARA ESCALADA</option><option value=\"218\">PARA REMO</option><option value=\"219\">PARA SNOWBOARD</option><option value=\"220\">PARA THIATHLON</option><option value=\"221\">PARA TIRO CON ARCO</option><option value=\"222\">PARA TIRO DEPORTIVO</option><option value=\"223\">PARA TRIATLÓN</option><option value=\"226\">PARACICLISMO</option><option value=\"227\">PARADEPORTE</option><option value=\"228\">PARADEPORTE MILITAR</option><option value=\"157\">PARAECUESTRE</option><option value=\"230\">PARALIMPIADAS ESCOLARES</option><option value=\"231\">PARÁLISIS CEREBRAL</option><option value=\"232\">PATINAJE</option><option value=\"233\">PEDAGOGÍA DEL PARADEPORTE</option><option value=\"234\">PERTENENCIA</option><option value=\"235\">POLÍTICAS PÚBLICAS</option><option value=\"236\">POLYBAT</option><option value=\"237\">POTENCIA AERÓBICA</option><option value=\"238\">POWERLIFTING</option><option value=\"239\">POWERSOCCER</option><option value=\"240\">PREVENCIÓN</option><option value=\"241\">PRODUCCIÓN CIENTÍFICA</option><option value=\"243\">PROFESIONALISMO</option><option value=\"242\">PROFESORES</option><option value=\"246\">PRÓTESIS</option><option value=\"244\">PROYECTOS</option><option value=\"245\">PROYECTOS SOCIALES</option><option value=\"247\">PSICOLOGÍA</option><option value=\"248\">PUBLICIDAD</option><option value=\"253\">RECREACIÓN</option><option value=\"254\">RECURSOS</option><option value=\"252\">REHABILITACIÓN</option><option value=\"255\">REMO</option><option value=\"256\">RENDIMIENTO</option><option value=\"87\">RENDIMIENTO</option><option value=\"257\">RIESGOS</option><option value=\"258\">ROPA</option><option value=\"259\">RUGBY</option><option value=\"260\">RUGBY EN SILLA DE RUEDAS</option><option value=\"261\">RUGBY EN SILLA DE RUEDAS QUAD</option><option value=\"262\">SALUD</option><option value=\"263\">SALUD BUCAL</option><option value=\"264\">SALUD MENTAL</option><option value=\"265\">SHOWDOWN</option><option value=\"43\">SILLA DE RUEDAS</option><option value=\"266\">SÍNDROME DE DOWN</option><option value=\"267\">SÍNDROME DE TAR</option><option value=\"268\">SISTEMA CARDIOVASCULAR</option><option value=\"269\">SKATE</option><option value=\"271\">SKATEBOARD</option><option value=\"272\">SKELETON</option><option value=\"273\">SKI CROSS COUNTRY</option><option value=\"274\">SLALOM</option><option value=\"275\">SNOWBOARD</option><option value=\"276\">SOCIALIZACIÓN</option><option value=\"277\">SOFTBOL</option><option value=\"281\">SORDO</option><option value=\"278\">SUEÑO</option><option value=\"280\">SUPLEMENTO DIETÉTICO</option><option value=\"282\">SURDOLIMPIADAS</option><option value=\"284\">SURF</option><option value=\"285\">TAEKWONDO</option><option value=\"286\">TALENTO</option><option value=\"287\">TECNOLOGÍA</option><option value=\"288\">TECNOLOGÍA ASISTIVA</option><option value=\"289\">TENIS</option><option value=\"290\">TENIS DE MESA</option><option value=\"291\">TENIS EN SILLA DE RUEDAS</option><option value=\"292\">TERAPIA</option><option value=\"121\">TERAPIA DEL HABLA</option><option value=\"293\">TERAPIA OCUPACIONAL</option><option value=\"294\">TIRO CON ARCO</option><option value=\"295\">TIRO DEPORTIVO</option><option value=\"296\">TORBALL</option><option value=\"312\">TRANSTORNO DEL ESPECTRO AUTISTA</option><option value=\"311\">TRANSTORNO GENERALIZADO DEL DESARROLLO</option><option value=\"297\">TRAYECTORIA</option><option value=\"300\">TRIATLÓN</option><option value=\"301\">TRICICLISMO</option><option value=\"302\">TUTORES</option><option value=\"303\">VALORES PARALÍMPICOS</option><option value=\"304\">VELA</option><option value=\"313\">VELOCIDAD</option><option value=\"305\">VIDEOJUEGOS</option><option value=\"308\">VOLEIBOL</option><option value=\"306\">VÓLEY PLAYA</option><option value=\"307\">VÓLEY SENTADO</option><option value=\"309\">VOLUNTARIOS</option> </select>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cmbTipoTrabalho\">Tipo de trabajo<span class=\"req\"> *</span></label>\n<select class=\"form-select\" id=\"cmbTipoTrabalho\" name=\"cmbTipoTrabalho\" required=\"\">\n<option selected=\"\" value=\"\">Seleccionar</option>\n<option value=\"1\">Artículo</option><option value=\"2\">Resumen</option><option value=\"3\">Resumen ampliado</option><option value=\"4\">Libro</option><option value=\"5\">Capítulo de libro</option><option value=\"6\">Manual</option><option value=\"7\">Actas</option><option value=\"8\">Tesis doctoral</option><option value=\"9\">Tesis de maestría</option><option value=\"10\">Tesis de licenciatura</option><option value=\"11\">Informe</option><option value=\"12\">Directrices</option><option value=\"13\">Documentos</option><option value=\"14\">Revista académica</option><option value=\"15\">Folleto</option> </select>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"autor\">Autor(es)<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"autor\" maxlength=\"50\" name=\"autor\" placeholder=\"Alves, C.; Prado, D.T.\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"titulo\">Título de Trabajo<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"titulo\" maxlength=\"500\" name=\"titulo\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"publicadoPor\">Publicado Por <i class=\"bi bi-info-circle-fill\" title=\"Revista / Compañia de publicidad / Instituição\"></i><span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"publicadoPor\" maxlength=\"100\" name=\"publicadoPor\" type=\"text\"/>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"isbn\">ISBN</label>\n<input class=\"form-control\" id=\"isbn\" maxlength=\"20\" name=\"isbn\" type=\"text\"/>\n</div>\n<div class=\"col-md-6\">\n<label class=\"form-label\" for=\"cidade\">Ciudad o País</label>\n<input class=\"form-control\" id=\"cidade\" maxlength=\"100\" name=\"cidade\" type=\"text\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"ano\">Año de publicación</label>\n<input class=\"form-control\" id=\"ano\" maxlength=\"4\" name=\"ano\" type=\"number\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"pag\">Páginas</label>\n<input class=\"form-control\" id=\"pag\" maxlength=\"15\" name=\"pag\" placeholder=\"145-223\" type=\"text\"/>\n</div>\n<div class=\"col-md-4\">\n<label class=\"form-label\" for=\"volume\">Volumen</label>\n<input class=\"form-control\" id=\"volume\" maxlength=\"5\" name=\"volume\" type=\"number\"/>\n</div>\n<div class=\"col-md-12\">\n<label class=\"form-label\" for=\"url\">URL<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"url\" maxlength=\"2000\" name=\"url\" required=\"\" type=\"url\"/>\n</div>\n<div class=\"col-md-9\">\n<label class=\"form-label\" for=\"trabalhoPDF\">Archivo del trabajo en PDF<span class=\"req\"> *</span></label>\n<input class=\"form-control\" id=\"trabalhoPDF\" name=\"trabalhoPDF\" type=\"file\"/>\n<div class=\"invalid-feedback\" id=\"trabalhoFeedback\"> </div>\n<br/>\n<div class=\"progress\" style=\"display: none;\">\n<div aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" class=\"progress-bar\" id=\"progressBar\" role=\"progressbar\" style=\"width: 0%;\">\n\n                            0%\n\n                        </div>\n</div>\n<div id=\"divNomeTrabalho\" style=\"display: none;\">\n<input id=\"hdnNameTrabalho\" name=\"hdnNameTrabalho\" type=\"hidden\"/>\n<div class=\"row\" id=\"divUpado\">\n<div class=\"col-11 text-truncate\" id=\"txtUpado\"></div>\n<div class=\"col-1\" style=\"text-align:right;\">\n<button aria-label=\"Excluir\" class=\"btn-close\" id=\"btnExclui\" type=\"button\"></button>\n</div>\n</div>\n</div>\n</div>\n<div class=\"top20\" style=\"text-align:center;\">\n<input class=\"btn btn-success\" id=\"btnEnviaForm\" name=\"enviar\" type=\"submit\" value=\"Enviar\"/>\n</div>\n</form>\n</div>\n</div>\n<br/>"
+  }
+ }
+}

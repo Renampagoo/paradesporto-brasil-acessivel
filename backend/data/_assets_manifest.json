@@ -1,0 +1,1283 @@
+[
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css",
+  "arquivo": "vendor/bootstrap/bootstrap.min.css",
+  "status": "cached",
+  "bytes": 220780
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js",
+  "arquivo": "vendor/bootstrap/bootstrap.bundle.min.js",
+  "status": "cached",
+  "bytes": 80599
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+  "arquivo": "vendor/jquery/jquery.min.js",
+  "status": "cached",
+  "bytes": 89501
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.11/jquery.mask.js",
+  "arquivo": "vendor/jquery/jquery.mask.js",
+  "status": "cached",
+  "bytes": 22666
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css",
+  "arquivo": "vendor/intl-tel-input/css/intlTelInput.css",
+  "status": "cached",
+  "bytes": 25875
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js",
+  "arquivo": "vendor/intl-tel-input/js/intlTelInput.min.js",
+  "status": "cached",
+  "bytes": 30620
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/utils.js",
+  "arquivo": "vendor/intl-tel-input/js/utils.js",
+  "status": "cached",
+  "bytes": 253021
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+  "arquivo": "vendor/bootstrap-icons/bootstrap-icons.min.css",
+  "status": "cached",
+  "bytes": 85875
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/fonts/bootstrap-icons.woff2",
+  "arquivo": "vendor/bootstrap-icons/fonts/bootstrap-icons.woff2",
+  "status": "cached",
+  "bytes": 130396
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/fonts/bootstrap-icons.woff",
+  "arquivo": "vendor/bootstrap-icons/fonts/bootstrap-icons.woff",
+  "status": "cached",
+  "bytes": 176032
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/img/flags.png",
+  "arquivo": "vendor/intl-tel-input/img/flags.png",
+  "status": "ok",
+  "bytes": 70857
+ },
+ {
+  "tipo": "vendor",
+  "url": "https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/img/flags@2x.png",
+  "arquivo": "vendor/intl-tel-input/img/flags@2x.png",
+  "status": "ok",
+  "bytes": 174369
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcDRrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-0.woff2",
+  "status": "cached",
+  "bytes": 20128
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcBBrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-1.woff2",
+  "status": "cached",
+  "bytes": 7328
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcDBrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-2.woff2",
+  "status": "cached",
+  "bytes": 4568
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcAxrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-3.woff2",
+  "status": "cached",
+  "bytes": 9092
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcAhrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-4.woff2",
+  "status": "cached",
+  "bytes": 7720
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcDxrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-5.woff2",
+  "status": "cached",
+  "bytes": 4892
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcDhrBZQI.woff2",
+  "arquivo": "vendor/fonts/arimo-6.woff2",
+  "status": "cached",
+  "bytes": 52128
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxcABrB.woff2",
+  "arquivo": "vendor/fonts/arimo-7.woff2",
+  "status": "cached",
+  "bytes": 11456
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcg72j00.woff2",
+  "arquivo": "vendor/fonts/ubuntu-0.woff2",
+  "status": "cached",
+  "bytes": 24472
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKew72j00.woff2",
+  "arquivo": "vendor/fonts/ubuntu-1.woff2",
+  "status": "cached",
+  "bytes": 20852
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcw72j00.woff2",
+  "arquivo": "vendor/fonts/ubuntu-2.woff2",
+  "status": "cached",
+  "bytes": 14664
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKfA72j00.woff2",
+  "arquivo": "vendor/fonts/ubuntu-3.woff2",
+  "status": "cached",
+  "bytes": 15068
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcQ72j00.woff2",
+  "arquivo": "vendor/fonts/ubuntu-4.woff2",
+  "status": "cached",
+  "bytes": 46980
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKfw72.woff2",
+  "arquivo": "vendor/fonts/ubuntu-5.woff2",
+  "status": "cached",
+  "bytes": 34924
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3K8-C8QSw.woff2",
+  "arquivo": "vendor/fonts/anton-0.woff2",
+  "status": "cached",
+  "bytes": 8680
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3K9-C8QSw.woff2",
+  "arquivo": "vendor/fonts/anton-1.woff2",
+  "status": "cached",
+  "bytes": 31356
+ },
+ {
+  "tipo": "fonte",
+  "url": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3Kz-C8.woff2",
+  "arquivo": "vendor/fonts/anton-2.woff2",
+  "status": "cached",
+  "bytes": 18612
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/admin/img/audio.png",
+  "arquivo": "admin/img/audio.png",
+  "status": "cached",
+  "bytes": 14275
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/admin/img/epub.png",
+  "arquivo": "admin/img/epub.png",
+  "status": "cached",
+  "bytes": 43624
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/admin/img/pdf.png",
+  "arquivo": "admin/img/pdf.png",
+  "status": "cached",
+  "bytes": 13965
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/admin/js/sweetalert.min.js",
+  "arquivo": "admin/js/sweetalert.min.js",
+  "status": "cached",
+  "bytes": 65084
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/css/css.css",
+  "arquivo": "congresso/css/css.css",
+  "status": "cached",
+  "bytes": 10859
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/en-a.jpg",
+  "arquivo": "congresso/img/banner/en-a.jpg",
+  "status": "cached",
+  "bytes": 366317
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/en-c.jpg",
+  "arquivo": "congresso/img/banner/en-c.jpg",
+  "status": "cached",
+  "bytes": 340959
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/es-a.jpg",
+  "arquivo": "congresso/img/banner/es-a.jpg",
+  "status": "cached",
+  "bytes": 380395
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/es-c.jpg",
+  "arquivo": "congresso/img/banner/es-c.jpg",
+  "status": "cached",
+  "bytes": 359048
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/fr-a.jpg",
+  "arquivo": "congresso/img/banner/fr-a.jpg",
+  "status": "cached",
+  "bytes": 395321
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/fr-c.jpg",
+  "arquivo": "congresso/img/banner/fr-c.jpg",
+  "status": "cached",
+  "bytes": 363249
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/gr-a.jpg",
+  "arquivo": "congresso/img/banner/gr-a.jpg",
+  "status": "cached",
+  "bytes": 389437
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/gr-c.jpg",
+  "arquivo": "congresso/img/banner/gr-c.jpg",
+  "status": "cached",
+  "bytes": 359921
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/pt-a.jpg",
+  "arquivo": "congresso/img/banner/pt-a.jpg",
+  "status": "cached",
+  "bytes": 393559
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/banner/pt-c.jpg",
+  "arquivo": "congresso/img/banner/pt-c.jpg",
+  "status": "cached",
+  "bytes": 365965
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/js/js.js",
+  "arquivo": "congresso/js/js.js",
+  "status": "cached",
+  "bytes": 301
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/js/rybena.js",
+  "arquivo": "congresso/js/rybena.js",
+  "status": "cached",
+  "bytes": 87329
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/css/css-contato.css",
+  "arquivo": "css/css-contato.css",
+  "status": "cached",
+  "bytes": 269
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/css/css-head-foot.css",
+  "arquivo": "css/css-head-foot.css",
+  "status": "cached",
+  "bytes": 1853
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/css/css-home.css",
+  "arquivo": "css/css-home.css",
+  "status": "cached",
+  "bytes": 3059
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/envelope.png",
+  "arquivo": "img/envelope.png",
+  "status": "cached",
+  "bytes": 346
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/foot/logo-educa.png",
+  "arquivo": "img/foot/logo-educa.png",
+  "status": "cached",
+  "bytes": 716655
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/foot/logo_unifesp_branco.png",
+  "arquivo": "img/foot/logo_unifesp_branco.png",
+  "status": "cached",
+  "bytes": 14445
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/foot/ministerio-esporte.png",
+  "arquivo": "img/foot/ministerio-esporte.png",
+  "status": "cached",
+  "bytes": 74994
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/lang-en.png",
+  "arquivo": "img/head/lang-en.png",
+  "status": "cached",
+  "bytes": 35864
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/lang-es.png",
+  "arquivo": "img/head/lang-es.png",
+  "status": "cached",
+  "bytes": 32934
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/lang-pt.png",
+  "arquivo": "img/head/lang-pt.png",
+  "status": "cached",
+  "bytes": 33206
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/logo-unifesp.png",
+  "arquivo": "img/head/logo-unifesp.png",
+  "status": "cached",
+  "bytes": 15808
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/logo.png",
+  "arquivo": "img/head/logo.png",
+  "status": "cached",
+  "bytes": 24367
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/paradesporto-icon.png",
+  "arquivo": "img/head/paradesporto-icon.png",
+  "status": "cached",
+  "bytes": 36644
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/head/voltar.png",
+  "arquivo": "img/head/voltar.png",
+  "status": "cached",
+  "bytes": 14962
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/access.png",
+  "arquivo": "img/home/access.png",
+  "status": "cached",
+  "bytes": 160806
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/accessQr.png",
+  "arquivo": "img/home/accessQr.png",
+  "status": "cached",
+  "bytes": 1770
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/accessercise-mao.png",
+  "arquivo": "img/home/accessercise-mao.png",
+  "status": "cached",
+  "bytes": 190772
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/congresso.png",
+  "arquivo": "img/home/congresso.png",
+  "status": "cached",
+  "bytes": 169885
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/dispApple.png",
+  "arquivo": "img/home/dispApple.png",
+  "status": "cached",
+  "bytes": 16641
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/dispGoogle.png",
+  "arquivo": "img/home/dispGoogle.png",
+  "status": "cached",
+  "bytes": 7750
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/logo-insta.png",
+  "arquivo": "img/home/logo-insta.png",
+  "status": "cached",
+  "bytes": 16042
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/logo-youtube.png",
+  "arquivo": "img/home/logo-youtube.png",
+  "status": "cached",
+  "bytes": 7137
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/paradesporto.png",
+  "arquivo": "img/home/paradesporto.png",
+  "status": "cached",
+  "bytes": 213694
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/podcast.png",
+  "arquivo": "img/home/podcast.png",
+  "status": "cached",
+  "bytes": 158240
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/img/home/producao.png",
+  "arquivo": "img/home/producao.png",
+  "status": "cached",
+  "bytes": 147699
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/js/js-contato.js",
+  "arquivo": "js/js-contato.js",
+  "status": "cached",
+  "bytes": 1714
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/js/js.js",
+  "arquivo": "js/js.js",
+  "status": "cached",
+  "bytes": 1067
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/js/rybena.js",
+  "arquivo": "js/rybena.js",
+  "status": "cached",
+  "bytes": 87329
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-A_Carta_de_Batatais_e_Seus_Desdobramentos.png",
+  "arquivo": "producao/conteudo/img-A_Carta_de_Batatais_e_Seus_Desdobramentos.png",
+  "status": "cached",
+  "bytes": 41707
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-A_Jornada_das_Mulheres_no_Rugby_em_Cadeira_de_Rodas_no_Brasil.png",
+  "arquivo": "producao/conteudo/img-A_Jornada_das_Mulheres_no_Rugby_em_Cadeira_de_Rodas_no_Brasil.png",
+  "status": "cached",
+  "bytes": 221137
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Anais_do_II_Congresso_Brasileiro_de_Pedagogia_do_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Anais_do_II_Congresso_Brasileiro_de_Pedagogia_do_Paradesporto.png",
+  "status": "cached",
+  "bytes": 282437
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Anais_do_I_Congresso_de_Pedagogia_do_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Anais_do_I_Congresso_de_Pedagogia_do_Paradesporto.png",
+  "status": "cached",
+  "bytes": 59182
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Atlas_da_Extensao_Universitaria_no_Brasil_Pessoa_com_Deficiencia_e_a_Educacao_Fisica.png",
+  "arquivo": "producao/conteudo/img-Atlas_da_Extensao_Universitaria_no_Brasil_Pessoa_com_Deficiencia_e_a_Educacao_Fisica.png",
+  "status": "cached",
+  "bytes": 213108
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Cadeira_de_Rodas_no_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Cadeira_de_Rodas_no_Paradesporto.png",
+  "status": "cached",
+  "bytes": 104055
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Conhecendo_a_Special_Olympics.png",
+  "arquivo": "producao/conteudo/img-Conhecendo_a_Special_Olympics.png",
+  "status": "cached",
+  "bytes": 436310
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Conhecendo_o_Movimento_Surdolimpico.png",
+  "arquivo": "producao/conteudo/img-Conhecendo_o_Movimento_Surdolimpico.png",
+  "status": "cached",
+  "bytes": 172345
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Cuidados_com_o_atleta_no_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Cuidados_com_o_atleta_no_Paradesporto.png",
+  "status": "cached",
+  "bytes": 393305
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Entendendo_a_classificacao_no_paradesporto.png",
+  "arquivo": "producao/conteudo/img-Entendendo_a_classificacao_no_paradesporto.png",
+  "status": "cached",
+  "bytes": 142938
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Estrategias_para_uma_Anamnese_no_Paradesporto(02).png",
+  "arquivo": "producao/conteudo/img-Estrategias_para_uma_Anamnese_no_Paradesporto(02).png",
+  "status": "cached",
+  "bytes": 471963
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Gestao_dos_Municipios_Acoes_esportivas_para_pessoas_com_deficiencia(01).png",
+  "arquivo": "producao/conteudo/img-Gestao_dos_Municipios_Acoes_esportivas_para_pessoas_com_deficiencia(01).png",
+  "status": "cached",
+  "bytes": 365105
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Golden_Book_of_Parasport.png",
+  "arquivo": "producao/conteudo/img-Golden_Book_of_Parasport.png",
+  "status": "cached",
+  "bytes": 773987
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Guia_Parlamentar_Sobre_o_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Guia_Parlamentar_Sobre_o_Paradesporto.png",
+  "status": "cached",
+  "bytes": 288497
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Libro_de_Oro_del_Para_Deporte.png",
+  "arquivo": "producao/conteudo/img-Libro_de_Oro_del_Para_Deporte.png",
+  "status": "cached",
+  "bytes": 507016
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Livro_de_Ouro_do_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Livro_de_Ouro_do_Paradesporto.png",
+  "status": "cached",
+  "bytes": 184171
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Manual_Definindo_o_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Manual_Definindo_o_Paradesporto.png",
+  "status": "cached",
+  "bytes": 77192
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Manual_Definindo_o_Paradesporto_en.png",
+  "arquivo": "producao/conteudo/img-Manual_Definindo_o_Paradesporto_en.png",
+  "status": "cached",
+  "bytes": 425591
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Manual_Paradesporto_Modalidades_e_Conceitos.png",
+  "arquivo": "producao/conteudo/img-Manual_Paradesporto_Modalidades_e_Conceitos.png",
+  "status": "cached",
+  "bytes": 100312
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Modelo_de_Desenvolvimento_Paradesportivo_Deficiencia_Fisica(01).png",
+  "arquivo": "producao/conteudo/img-Modelo_de_Desenvolvimento_Paradesportivo_Deficiencia_Fisica(01).png",
+  "status": "cached",
+  "bytes": 379982
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Modelo_de_Desenvolvimento_Paradesportivo_aplicado_ao_Transtorno_do_Espectro_Autista.png",
+  "arquivo": "producao/conteudo/img-Modelo_de_Desenvolvimento_Paradesportivo_aplicado_ao_Transtorno_do_Espectro_Autista.png",
+  "status": "cached",
+  "bytes": 605848
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Modelo_do_Desenvolvimento_Paradesportivo_Transtorno_do_Espectro_Autista.png",
+  "arquivo": "producao/conteudo/img-Modelo_do_Desenvolvimento_Paradesportivo_Transtorno_do_Espectro_Autista.png",
+  "status": "cached",
+  "bytes": 463235
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Mulheres_no_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Mulheres_no_Paradesporto.png",
+  "status": "cached",
+  "bytes": 316102
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Paradesporto_Caminhos_e_Possibilidades.png",
+  "arquivo": "producao/conteudo/img-Paradesporto_Caminhos_e_Possibilidades.png",
+  "status": "cached",
+  "bytes": 173055
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Pedagogia_do_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Pedagogia_do_Paradesporto.png",
+  "status": "cached",
+  "bytes": 63794
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Pequena_enciclopedia_do_paradesporto.png",
+  "arquivo": "producao/conteudo/img-Pequena_enciclopedia_do_paradesporto.png",
+  "status": "cached",
+  "bytes": 360440
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Planejamento_da_Intervencao_Pedagogica_no_Paradesporto.png",
+  "arquivo": "producao/conteudo/img-Planejamento_da_Intervencao_Pedagogica_no_Paradesporto.png",
+  "status": "cached",
+  "bytes": 529325
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Projeto_Paradesporto_Brasil_Acessivel_e_a_Agenda_2030.png",
+  "arquivo": "producao/conteudo/img-Projeto_Paradesporto_Brasil_Acessivel_e_a_Agenda_2030.png",
+  "status": "cached",
+  "bytes": 265627
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Relatorio_do_Programa_Bolsa_Atleta_no_Paradesporto20102022.png",
+  "arquivo": "producao/conteudo/img-Relatorio_do_Programa_Bolsa_Atleta_no_Paradesporto20102022.png",
+  "status": "cached",
+  "bytes": 78456
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Sindrome_de_Down_e_treinamento_de_resistencia.png",
+  "arquivo": "producao/conteudo/img-Sindrome_de_Down_e_treinamento_de_resistencia.png",
+  "status": "cached",
+  "bytes": 218498
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Sindrome_de_Down_y_entrenamiento_de_resistencia.jpeg",
+  "arquivo": "producao/conteudo/img-Sindrome_de_Down_y_entrenamiento_de_resistencia.jpeg",
+  "status": "cached",
+  "bytes": 424874
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-Taxonomia_das_Modalidades_Paradesportivas.png",
+  "arquivo": "producao/conteudo/img-Taxonomia_das_Modalidades_Paradesportivas.png",
+  "status": "cached",
+  "bytes": 344095
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/img-The_Journey_of_Women_in_Wheelchair_Rugby_in_Brazil.png",
+  "arquivo": "producao/conteudo/img-The_Journey_of_Women_in_Wheelchair_Rugby_in_Brazil.png",
+  "status": "cached",
+  "bytes": 223932
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/css/css.css",
+  "arquivo": "producao/css/css.css",
+  "status": "cached",
+  "bytes": 1184
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/producao/js/js.js",
+  "arquivo": "producao/js/js.js",
+  "status": "cached",
+  "bytes": 1716
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/css/css-accordion.css",
+  "arquivo": "repositorio/css/css-accordion.css",
+  "status": "cached",
+  "bytes": 176
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/css/css-material.css",
+  "arquivo": "repositorio/css/css-material.css",
+  "status": "cached",
+  "bytes": 439
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/css/css.css",
+  "arquivo": "repositorio/css/css.css",
+  "status": "cached",
+  "bytes": 2166
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/img/lupa.png",
+  "arquivo": "repositorio/img/lupa.png",
+  "status": "cached",
+  "bytes": 6413
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/img/pdf.png",
+  "arquivo": "repositorio/img/pdf.png",
+  "status": "cached",
+  "bytes": 13965
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/js/js-material.js",
+  "arquivo": "repositorio/js/js-material.js",
+  "status": "cached",
+  "bytes": 5048
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/js/js.js",
+  "arquivo": "repositorio/js/js.js",
+  "status": "cached",
+  "bytes": 1432
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/repositorio/js/rybena.js",
+  "arquivo": "repositorio/js/rybena.js",
+  "status": "cached",
+  "bytes": 87329
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo1.png",
+  "arquivo": "congresso/img/fundo1.png",
+  "status": "cached",
+  "bytes": 236138
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo2.png",
+  "arquivo": "congresso/img/fundo2.png",
+  "status": "cached",
+  "bytes": 158553
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo2.png",
+  "arquivo": "congresso/img/fundo2.png",
+  "status": "cached",
+  "bytes": 158553
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo4.png",
+  "arquivo": "congresso/img/fundo4.png",
+  "status": "cached",
+  "bytes": 336369
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo5.png",
+  "arquivo": "congresso/img/fundo5.png",
+  "status": "cached",
+  "bytes": 347686
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo6.png",
+  "arquivo": "congresso/img/fundo6.png",
+  "status": "cached",
+  "bytes": 408076
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo7.png",
+  "arquivo": "congresso/img/fundo7.png",
+  "status": "cached",
+  "bytes": 297541
+ },
+ {
+  "tipo": "asset",
+  "url": "https://paradesporto.unifesp.br/congresso/img/fundo2.png",
+  "arquivo": "congresso/img/fundo2.png",
+  "status": "cached",
+  "bytes": 158553
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/congresso/midia/pt-a.mpeg",
+  "arquivo": "congresso/midia/pt-a.mpeg",
+  "status": "nao_baixado",
+  "bytes": 0
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/congresso/midia/pt-c.mpeg",
+  "arquivo": "congresso/midia/pt-c.mpeg",
+  "status": "nao_baixado",
+  "bytes": 0
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/congresso/midia/vd-a.mp4",
+  "arquivo": "congresso/midia/vd-a.mp4",
+  "status": "nao_baixado",
+  "bytes": 0
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/congresso/midia/vd-c.mp4",
+  "arquivo": "congresso/midia/vd-c.mp4",
+  "status": "nao_baixado",
+  "bytes": 0
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/A_Carta_de_Batatais_e_Seus_Desdobramentos.pdf",
+  "arquivo": "producao/conteudo/A_Carta_de_Batatais_e_Seus_Desdobramentos.pdf",
+  "status": "cached",
+  "bytes": 369893
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/A_Jornada_das_Mulheres_no_Rugby_em_Cadeira_de_Rodas_no_Brasil.pdf",
+  "arquivo": "producao/conteudo/A_Jornada_das_Mulheres_no_Rugby_em_Cadeira_de_Rodas_no_Brasil.pdf",
+  "status": "cached",
+  "bytes": 75554260
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Anais_do_II_Congresso_Brasileiro_de_Pedagogia_do_Paradesporto(01).pdf",
+  "arquivo": "producao/conteudo/Anais_do_II_Congresso_Brasileiro_de_Pedagogia_do_Paradesporto(01).pdf",
+  "status": "nao_baixado",
+  "bytes": 0
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Anais_do_I_Congresso_de_Pedagogia_do_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Anais_do_I_Congresso_de_Pedagogia_do_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 1003391
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Atlas_da_Extensao_Universitaria_no_Brasil_Pessoa_com_Deficiencia_e_a_Educacao_Fisica.pdf",
+  "arquivo": "producao/conteudo/Atlas_da_Extensao_Universitaria_no_Brasil_Pessoa_com_Deficiencia_e_a_Educacao_Fisica.pdf",
+  "status": "cached",
+  "bytes": 21533654
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Cadeira_de_Rodas_no_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Cadeira_de_Rodas_no_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 35742954
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Conhecendo_a_Special_Olympics.pdf",
+  "arquivo": "producao/conteudo/Conhecendo_a_Special_Olympics.pdf",
+  "status": "cached",
+  "bytes": 30006157
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Conhecendo_o_Movimento_Surdolimpico.pdf",
+  "arquivo": "producao/conteudo/Conhecendo_o_Movimento_Surdolimpico.pdf",
+  "status": "cached",
+  "bytes": 5580431
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Cuidados_com_o_atleta_no_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Cuidados_com_o_atleta_no_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 6514303
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Entendendo_a_classificacao_no_paradesporto.pdf",
+  "arquivo": "producao/conteudo/Entendendo_a_classificacao_no_paradesporto.pdf",
+  "status": "cached",
+  "bytes": 9328761
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Estrategias_para_uma_Anamnese_no_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Estrategias_para_uma_Anamnese_no_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 7035338
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Gestao_dos_Municipios_Acoes_esportivas_para_pessoas_com_deficiencia(01).pdf",
+  "arquivo": "producao/conteudo/Gestao_dos_Municipios_Acoes_esportivas_para_pessoas_com_deficiencia(01).pdf",
+  "status": "cached",
+  "bytes": 2860950
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Golden_Book_of_Parasport.pdf",
+  "arquivo": "producao/conteudo/Golden_Book_of_Parasport.pdf",
+  "status": "cached",
+  "bytes": 24600898
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Guia_Parlamentar_Sobre_o_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Guia_Parlamentar_Sobre_o_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 4218604
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Libro_de_Oro_del_Para_Deporte.pdf",
+  "arquivo": "producao/conteudo/Libro_de_Oro_del_Para_Deporte.pdf",
+  "status": "cached",
+  "bytes": 12681218
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Livro_de_Ouro_do_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Livro_de_Ouro_do_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 70010289
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Manual_Definindo_o_Paradesporto(02).pdf",
+  "arquivo": "producao/conteudo/Manual_Definindo_o_Paradesporto(02).pdf",
+  "status": "cached",
+  "bytes": 20396891
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Manual_Definindo_o_Paradesporto_en.pdf",
+  "arquivo": "producao/conteudo/Manual_Definindo_o_Paradesporto_en.pdf",
+  "status": "cached",
+  "bytes": 21227715
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Manual_Paradesporto_Modalidades_e_Conceitos.pdf",
+  "arquivo": "producao/conteudo/Manual_Paradesporto_Modalidades_e_Conceitos.pdf",
+  "status": "cached",
+  "bytes": 10388717
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Modelo_de_Desenvolvimento_Paradesportivo_Deficiencia_Fisica(01).pdf",
+  "arquivo": "producao/conteudo/Modelo_de_Desenvolvimento_Paradesportivo_Deficiencia_Fisica(01).pdf",
+  "status": "cached",
+  "bytes": 1068945
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Modelo_de_Desenvolvimento_Paradesportivo_aplicado_ao_Transtorno_do_Espectro_Autista.pdf",
+  "arquivo": "producao/conteudo/Modelo_de_Desenvolvimento_Paradesportivo_aplicado_ao_Transtorno_do_Espectro_Autista.pdf",
+  "status": "cached",
+  "bytes": 4726056
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Modelo_do_Desenvolvimento_Paradesportivo_Transtorno_do_Espectro_Autista.pdf",
+  "arquivo": "producao/conteudo/Modelo_do_Desenvolvimento_Paradesportivo_Transtorno_do_Espectro_Autista.pdf",
+  "status": "cached",
+  "bytes": 10269106
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Mulheres_no_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Mulheres_no_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 10215853
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Paradesporto_Caminhos_e_Possibilidades.pdf",
+  "arquivo": "producao/conteudo/Paradesporto_Caminhos_e_Possibilidades.pdf",
+  "status": "cached",
+  "bytes": 7370001
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Pedagogia_do_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Pedagogia_do_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 73610719
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Pequena_enciclopedia_do_paradesporto.pdf",
+  "arquivo": "producao/conteudo/Pequena_enciclopedia_do_paradesporto.pdf",
+  "status": "cached",
+  "bytes": 7304559
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Planejamento_da_Intervencao_Pedagogica_no_Paradesporto.pdf",
+  "arquivo": "producao/conteudo/Planejamento_da_Intervencao_Pedagogica_no_Paradesporto.pdf",
+  "status": "cached",
+  "bytes": 5900156
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Projeto_Paradesporto_Brasil_Acessivel_e_a_Agenda_2030.pdf",
+  "arquivo": "producao/conteudo/Projeto_Paradesporto_Brasil_Acessivel_e_a_Agenda_2030.pdf",
+  "status": "cached",
+  "bytes": 4543853
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Relatorio_do_Programa_Bolsa_Atleta_no_Paradesporto20102022.pdf",
+  "arquivo": "producao/conteudo/Relatorio_do_Programa_Bolsa_Atleta_no_Paradesporto20102022.pdf",
+  "status": "cached",
+  "bytes": 2618069
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Sindrome_de_Down_e_treinamento_de_resistencia.pdf",
+  "arquivo": "producao/conteudo/Sindrome_de_Down_e_treinamento_de_resistencia.pdf",
+  "status": "cached",
+  "bytes": 19082805
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Sindrome_de_Down_y_entrenamiento_de_resistencia.pdf",
+  "arquivo": "producao/conteudo/Sindrome_de_Down_y_entrenamiento_de_resistencia.pdf",
+  "status": "cached",
+  "bytes": 4661819
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/Taxonomia_das_Modalidades_Paradesportivas.pdf",
+  "arquivo": "producao/conteudo/Taxonomia_das_Modalidades_Paradesportivas.pdf",
+  "status": "cached",
+  "bytes": 9628856
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/The_Journey_of_Women_in_Wheelchair_Rugby_in_Brazil.pdf",
+  "arquivo": "producao/conteudo/The_Journey_of_Women_in_Wheelchair_Rugby_in_Brazil.pdf",
+  "status": "cached",
+  "bytes": 75393338
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/epub-Pedagogia_do_Paradesporto.epub",
+  "arquivo": "producao/conteudo/epub-Pedagogia_do_Paradesporto.epub",
+  "status": "cached",
+  "bytes": 7986714
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Cadeira_de_Rodas_no_Paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Cadeira_de_Rodas_no_Paradesporto.mp3",
+  "status": "cached",
+  "bytes": 47225625
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Conhecendo_a_Special_Olympics.mp3",
+  "arquivo": "producao/conteudo/mp3-Conhecendo_a_Special_Olympics.mp3",
+  "status": "cached",
+  "bytes": 40784874
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Conhecendo_o_Movimento_Surdolimpico.mp3",
+  "arquivo": "producao/conteudo/mp3-Conhecendo_o_Movimento_Surdolimpico.mp3",
+  "status": "cached",
+  "bytes": 25644720
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Cuidados_com_o_atleta_no_Paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Cuidados_com_o_atleta_no_Paradesporto.mp3",
+  "status": "cached",
+  "bytes": 18781412
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Entendendo_a_classificacao_no_paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Entendendo_a_classificacao_no_paradesporto.mp3",
+  "status": "cached",
+  "bytes": 25205863
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Estrategias_para_uma_Anamnese_no_Paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Estrategias_para_uma_Anamnese_no_Paradesporto.mp3",
+  "status": "cached",
+  "bytes": 33650728
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Manual_Definindo_o_Paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Manual_Definindo_o_Paradesporto.mp3",
+  "status": "cached",
+  "bytes": 23546147
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Manual_Paradesporto_Modalidades_e_Conceitos.mp3",
+  "arquivo": "producao/conteudo/mp3-Manual_Paradesporto_Modalidades_e_Conceitos.mp3",
+  "status": "cached",
+  "bytes": 21778598
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Pequena_enciclopedia_do_paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Pequena_enciclopedia_do_paradesporto.mp3",
+  "status": "cached",
+  "bytes": 34623737
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/producao/conteudo/mp3-Planejamento_da_Intervencao_Pedagogica_no_Paradesporto.mp3",
+  "arquivo": "producao/conteudo/mp3-Planejamento_da_Intervencao_Pedagogica_no_Paradesporto.mp3",
+  "status": "cached",
+  "bytes": 23122337
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/1667d0855aaf456b1e9cd6c214e91d4bc7597.pdf",
+  "arquivo": "repositorio/trabalhos/1667d0855aaf456b1e9cd6c214e91d4bc7597.pdf",
+  "status": "nao_baixado",
+  "bytes": 0
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4545dacee64405916158c35279be83e3f36a8.pdf",
+  "arquivo": "repositorio/trabalhos/4545dacee64405916158c35279be83e3f36a8.pdf",
+  "status": "cached",
+  "bytes": 339308
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4546dbc3af616d6142cb1543f8dd995746d9f.pdf",
+  "arquivo": "repositorio/trabalhos/4546dbc3af616d6142cb1543f8dd995746d9f.pdf",
+  "status": "cached",
+  "bytes": 266858
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4547df812c3d8a627b4b8bb5c3eea082e8e8c.pdf",
+  "arquivo": "repositorio/trabalhos/4547df812c3d8a627b4b8bb5c3eea082e8e8c.pdf",
+  "status": "cached",
+  "bytes": 376688
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4548d0805e9d188235c2891e1ed05500b8513.pdf",
+  "arquivo": "repositorio/trabalhos/4548d0805e9d188235c2891e1ed05500b8513.pdf",
+  "status": "cached",
+  "bytes": 975190
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4549d5d7626550b43452d1cdff7bab408ba48.pdf",
+  "arquivo": "repositorio/trabalhos/4549d5d7626550b43452d1cdff7bab408ba48.pdf",
+  "status": "cached",
+  "bytes": 2331184
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4551dee2df9834c510e081b60737720922404.pdf",
+  "arquivo": "repositorio/trabalhos/4551dee2df9834c510e081b60737720922404.pdf",
+  "status": "cached",
+  "bytes": 700761
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4552d3e12171600d57959813d956ff80a6548.pdf",
+  "arquivo": "repositorio/trabalhos/4552d3e12171600d57959813d956ff80a6548.pdf",
+  "status": "cached",
+  "bytes": 567996
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4553d644270d2529b1f9093c7f171d60c49ba.pdf",
+  "arquivo": "repositorio/trabalhos/4553d644270d2529b1f9093c7f171d60c49ba.pdf",
+  "status": "cached",
+  "bytes": 637456
+ },
+ {
+  "tipo": "midia",
+  "url": "https://paradesporto.unifesp.br/repositorio/trabalhos/4555df63c6b3ce3905df2f949b3d65f1b7454.pdf",
+  "arquivo": "repositorio/trabalhos/4555df63c6b3ce3905df2f949b3d65f1b7454.pdf",
+  "status": "cached",
+  "bytes": 610575
+ }
+]

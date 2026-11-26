@@ -1,0 +1,274 @@
+{
+  "_fonte": "Conteúdo resumido do Capítulo 1 (Modelo de Desenvolvimento Paradesportivo, de Mariana Simões Pimentel Gomes, Ciro Winckler e Elke Lima Trigo) do livro Paradesporto: Caminhos e Possibilidades (org. Ciro Winckler). Páginas = numeração impressa; no PDF, somar 8.",
+  "pdf": "producao/conteudo/Paradesporto_Caminhos_e_Possibilidades.pdf",
+  "pdf_offset": 8,
+  "fases_cor": {"letramento": "laranja", "iniciacao": "azul", "excelencia": "verde"},
+  "capitulos": [
+    {"id": "mdp", "pag": 2}, {"id": "estimulacao", "pag": 21}, {"id": "experimentar", "pag": 27},
+    {"id": "brincar", "pag": 36}, {"id": "aprender", "pag": 43}, {"id": "treinar", "pag": 52},
+    {"id": "competir", "pag": 63}, {"id": "vencer", "pag": 71}, {"id": "inspirar", "pag": 79},
+    {"id": "reabilitacao", "pag": 83}, {"id": "ta", "pag": 94}
+  ],
+  "etapas_c": [
+    {"id": "estimulacao", "fase": "letramento"}, {"id": "experimentar", "fase": "letramento"},
+    {"id": "brincar", "fase": "iniciacao"}, {"id": "aprender", "fase": "iniciacao"}, {"id": "treinar", "fase": "iniciacao"},
+    {"id": "competir", "fase": "excelencia"}, {"id": "vencer", "fase": "excelencia"}, {"id": "inspirar", "fase": "excelencia"}
+  ],
+  "etapas_a": [
+    {"id": "experimentar", "fase": "letramento"},
+    {"id": "brincar", "fase": "iniciacao"}, {"id": "aprender", "fase": "iniciacao"}, {"id": "treinar", "fase": "iniciacao"},
+    {"id": "competir", "fase": "excelencia"}, {"id": "vencer", "fase": "excelencia"}, {"id": "inspirar", "fase": "excelencia"}
+  ],
+  "pt-br": {
+    "titulo": "Modelo de Desenvolvimento Paradesportivo",
+    "lead": "Os caminhos possíveis de uma pessoa com deficiência no paradesporto, da primeira experiência com o movimento à excelência esportiva, sempre com a porta aberta para o paradesporto de participação.",
+    "autoria": "Baseado no Capítulo 1 do livro Paradesporto: Caminhos e Possibilidades (org. Ciro Winckler), de Mariana Simões Pimentel Gomes, Ciro Winckler e Elke Lima Trigo.",
+    "intro": [
+      "O Modelo de Desenvolvimento Paradesportivo (MDP) parte da ideia de que cada pessoa pode percorrer caminhos diferentes, e todos são importantes. Alguns levam à excelência paradesportiva, com a busca de resultados e medalhas. Outros levam ao paradesporto de participação, voltado ao lazer, à educação e à saúde, que deveria ser acessível a todos.",
+      "O modelo usa a nomenclatura do Caminho de Desenvolvimento de Atletas do COB e dialoga com o modelo canadense de desenvolvimento de longo prazo (LTAD). A diferença é que o MDP considera a natureza da deficiência (congênita ou adquirida) e não organiza as etapas por idade cronológica, já que as deficiências e as respostas de adaptação são muito diversas."
+    ],
+    "rot": {
+      "escolha": "Escolha o caminho", "escolha_ajuda": "O percurso muda conforme a origem da deficiência.",
+      "c": "Deficiência congênita", "c_curto": "Congênita",
+      "ap": "Adquirida precocemente", "ap_curto": "Adquirida precoce",
+      "at": "Adquirida tardiamente", "at_curto": "Adquirida tardia",
+      "percurso": "O percurso", "percurso_ajuda": "Escolha uma etapa para ver o que acontece nela.",
+      "etapas_lista": "Etapas do percurso", "etapa_n": "Etapa {n} de {total}",
+      "fase": "Fase", "anterior": "Etapa anterior", "proxima": "Próxima etapa",
+      "ler_cap": "Ler o capítulo no livro (PDF, página {p})",
+      "antes": "Antes da primeira etapa", "diagrama": "Diagrama do percurso",
+      "diagrama_desc": "Arco com as etapas numeradas, colorido por fase: laranja para letramento motor, azul para iniciação e verde para excelência. A faixa à esquerda representa o paradesporto de participação.",
+      "marcos_h": "Marcos do percurso", "marcos_sub": "Pontos que mudam a trajetória, em qualquer caminho.",
+      "part_h": "Participação e excelência", "comparar_h": "De onde vem o modelo",
+      "comparar_sub": "Como o MDP se relaciona com os modelos em que se inspirou.",
+      "glossario_h": "Glossário", "livro_h": "O livro, capítulo a capítulo",
+      "livro_sub": "Cada etapa tem um capítulo próprio. Os links abrem o PDF na página do capítulo.",
+      "pag": "p. {p}", "banners_h": "Banners oficiais", "banners_t": "O modelo em 6 idiomas, com áudio e vídeos em Libras.",
+      "banners_btn": "Ver os banners", "baixar_livro": "Baixar o livro completo (PDF)",
+      "participacao": "Paradesporto de participação"
+    },
+    "fases": {"letramento": "Letramento motor", "iniciacao": "Iniciação paradesportiva", "excelencia": "Excelência paradesportiva"},
+    "trajetorias": {
+      "c": "Para quem nasce com a deficiência ou a tem desde o início da vida. O percurso começa na estimulação inicial e tem 8 etapas. A classificação esportiva costuma começar na fase Aprender e treinar.",
+      "ap": "Deficiência adquirida antes do fim da puberdade, quando as habilidades motoras ainda não estão consolidadas. A reabilitação e a adaptação tendem a ser mais longas, com mais intervenções para construir novas habilidades ou adaptar as que já existiam. Se a deficiência surge na infância, recomenda-se explorar bastante a estimulação sensório-motora por meio de atividades físico-esportivas.",
+      "at": "Deficiência adquirida depois da puberdade, com as habilidades motoras já consolidadas. A pessoa pode aproveitar experiências e competências anteriores (transferência de habilidades) e se adaptar mais rápido, embora ainda enfrente desafios na reabilitação e na reconstrução da identidade esportiva. Atenção ao caminho rápido: pular fases pode deixar lacunas na reabilitação física e psicológica."
+    },
+    "antes_a": ["Reabilitação: recuperar funcionalidade e se adaptar à nova condição. O paradesporto pode fazer parte desse processo.", "Primeiro contato: o momento em que a pessoa é apresentada ao paradesporto depois de adquirir a deficiência."],
+    "etapas": {
+      "estimulacao": {"nome": "Estimulação inicial", "c": "Do nascimento até cerca de 3 anos, a criança recebe estímulos variados, inclusive motores. É um período decisivo para atenuar déficits no desenvolvimento motor, cognitivo e social. Jogos, brincadeiras e atividades de psicomotricidade são sistematizados de acordo com as necessidades de cada criança."},
+      "experimentar": {"nome": "Experimentar e brincar", "c": "A criança explora diferentes formas de movimento em brincadeiras. É o início do letramento motor. Ao contrário do brincar livre sem adultos, aqui a mediação de professores, cuidadores e familiares é necessária, mas o foco continua sendo a diversão.", "a": "Fase de explorar movimentos e se engajar em atividades lúdicas. Para quem adquiriu a deficiência, pode significar redescobrir as capacidades motoras num novo contexto corporal, o que é essencial para ganhar confiança e prazer na atividade física."},
+      "brincar": {"nome": "Brincar e aprender", "c": "Começa o contato formal com a iniciação paradesportiva. A criança aprende habilidades motoras fundamentais de forma orientada, com especialização diversificada. A brincadeira ainda é central, agora complementada pelo ensino estruturado de modalidades.", "a": "O aprendizado de habilidades fica mais estruturado: adaptar o que já se sabia ou aprender o que combina com as capacidades atuais. A iniciação deve ser diversificada, e as competições, inclusivas e divertidas, com festivais, jogos cooperativos ou regras adaptadas."},
+      "aprender": {"nome": "Aprender e treinar", "c": "A prática fica mais estruturada, de preferência num grupo de modalidades. O treino é sistematizado e surgem competições com regras flexíveis. É quando pode começar a classificação esportiva: definir a classe marca o início da especialização.", "a": "Prática mais frequente e sistemática, com treinamento especializado e competições locais e regionais. A classificação pode começar, mas é melhor evitar especializar em provas específicas. Uma classificação feita cedo demais, ainda na reabilitação, pode levar a uma classe inadequada."},
+      "treinar": {"nome": "Treinar e competir", "c": "Rotina de treino intensivo e mais ênfase nas competições, desenvolvendo as competências técnicas, táticas e físicas para competir em alto nível. Abrange a passagem pelas categorias de base até a transição para atleta adulto.", "a": "Transição para treinos intensivos, com participação regular em competições. O sucesso depende de adaptar, aceitar e reorganizar as habilidades no novo contexto, integrando a deficiência à identidade de atleta."},
+      "competir": {"nome": "Competir e vencer", "c": "O atleta está na categoria adulta e compete em alto nível, buscando resultados em competições nacionais e internacionais. É a consolidação da carreira, com foco na excelência paradesportiva.", "a": "Competição em alto nível, nacional e internacional. Chegar aqui envolve integrar a deficiência à identidade pessoal e esportiva, não como superação, mas como evolução natural da trajetória."},
+      "vencer": {"nome": "Vencer e inspirar", "c": "Atletas experientes continuam competindo, mantêm e melhoram resultados e se tornam referência para as novas gerações, influenciando a cultura esportiva.", "a": "Com vasta experiência, o atleta segue competindo e passa a servir de exemplo, mostrando que é possível se adaptar e continuar progredindo no esporte."},
+      "inspirar": {"nome": "Inspirar e reinventar", "c": "Planejamento do pós-carreira. Muitos atletas passam a atuar como treinadores, mentores ou em outras áreas do esporte, e seguem contribuindo para o paradesporto de novas maneiras.", "a": "Transição para a vida pós-carreira. Atletas com deficiência adquirida podem contribuir como treinadores, mentores ou em outros papéis que apoiem novos atletas."}
+    },
+    "marcos": [
+      {"nome": "Reabilitação", "texto": "Indispensável para quem adquire uma deficiência. O paradesporto pode ser um dos meios da reabilitação e funcionar como ponte para aceitar o novo corpo e a nova identidade."},
+      {"nome": "Primeiro contato", "texto": "Momento crítico para quem adquiriu a deficiência: a apresentação ao paradesporto. O apoio recebido e a adequação das atividades influenciam o início da trajetória."},
+      {"nome": "Deficiência precoce ou tardia", "texto": "Precoce é a adquirida antes do fim da puberdade; tardia, depois. A distinção ajuda a ajustar a intervenção ao desenvolvimento motor e às experiências anteriores."},
+      {"nome": "Classificação paradesportiva", "texto": "Deve acontecer quando o atleta inicia a participação organizada no seu esporte principal. Ser elegível ou não para uma modalidade pode mudar o caminho, mas não limita o paradesporto de participação."},
+      {"nome": "Deficiência progressiva", "texto": "Em condições como esclerose múltipla ou distrofia muscular, a funcionalidade muda ao longo da carreira. Treino, classificação, apoio psicológico e planejamento de carreira precisam ser flexíveis e revistos com regularidade."},
+      {"nome": "Tecnologia assistiva", "texto": "Produtos, recursos e serviços que dão acesso e desempenho no paradesporto. Na iniciação, costumam ser simples e de baixo custo; na excelência, mais complexos e caros."}
+    ],
+    "participacao": [
+      "Paradesporto de participação: atividades com ênfase em lazer, saúde e inclusão, acessíveis a todos, independentemente de habilidade ou nível. Em qualquer momento da trajetória, a pessoa pode migrar para esse caminho.",
+      "Excelência paradesportiva: o caminho do alto desempenho, de medalhas e títulos. Depende de variáveis pessoais e de oportunidades do ambiente, por isso poucas pessoas chegam a esse patamar."
+    ],
+    "comparar": {
+      "cols": ["", "LTAD (Canadá)", "CDA (COB)", "MDP"],
+      "linhas": [
+        ["Organização das etapas", "Por idade (Active Start, 0 a 6 anos, até Train to Win, 18+)", "Por etapas de desenvolvimento", "Por etapas, sem idade cronológica"],
+        ["Número de etapas", "7", "7", "8 (congênita) ou 7 (adquirida)"],
+        ["Ponto de partida", "Active Start", "Experimentar e brincar", "Estimulação inicial, ou reabilitação e primeiro contato"],
+        ["Pessoas com deficiência", "A versão canadense acrescenta Consciência e Primeiro contato", "Não trata especificamente", "Congênita × adquirida, precoce × tardia"],
+        ["Classificação esportiva", "Não é um marco", "Não é um marco", "Marco do percurso"],
+        ["Saída para a participação", "Active for Life", "Inspirar e reinventar-se", "Possível em qualquer etapa"]
+      ]
+    },
+    "glossario": [
+      ["Letramento motor", "Aquisição das habilidades motoras fundamentais, base para o desenvolvimento esportivo."],
+      ["Atleta jovem × jovem atleta", "Atleta jovem tem deficiência congênita ou adquirida no início do desenvolvimento. Jovem atleta adquiriu a deficiência depois e pode estar nas fases iniciais do esporte mesmo sendo mais velho."],
+      ["Transferência de habilidades", "Usar competências já adquiridas em outro contexto esportivo, o que ajuda na adaptação à deficiência e a novas modalidades."],
+      ["Caminho rápido (fast-track)", "Passagem acelerada entre as fases. No paradesporto, pode acontecer pela boa transferência de habilidades ou por classes com poucos competidores, com risco de lacunas na reabilitação."],
+      ["Plasticidade neural", "Capacidade do sistema nervoso de se reorganizar, importante na adaptação dos movimentos às condições da deficiência."],
+      ["Paradesporto de participação", "Prática com foco em lazer, saúde e inclusão, aberta a todos."],
+      ["Excelência paradesportiva", "Caminho do alto rendimento, com busca de resultados, medalhas e títulos."]
+    ],
+    "capitulos": {
+      "mdp": "Modelo de Desenvolvimento Paradesportivo", "estimulacao": "Estimulação inicial", "experimentar": "Experimentar e brincar",
+      "brincar": "Brincar e aprender", "aprender": "Aprender e treinar", "treinar": "Treinar e competir",
+      "competir": "Competir e vencer", "vencer": "Vencer e inspirar", "inspirar": "Inspirar e reinventar-se",
+      "reabilitacao": "O paradesporto em serviços de reabilitação", "ta": "Tecnologia assistiva no paradesporto"
+    }
+  },
+  "en": {
+    "titulo": "Para Sports Development Model",
+    "lead": "The possible pathways of a person with a disability in para sport, from the first experience of movement to sporting excellence, always with an open door to participation para sport.",
+    "autoria": "Based on Chapter 1 of the book Paradesporto: Caminhos e Possibilidades (ed. Ciro Winckler), by Mariana Simões Pimentel Gomes, Ciro Winckler and Elke Lima Trigo.",
+    "intro": [
+      "The Para Sports Development Model (MDP, in Portuguese) starts from the idea that each person can follow different paths, and all of them matter. Some lead to para sports excellence, with the pursuit of results and medals. Others lead to participation para sport, focused on leisure, education and health, which should be accessible to everyone.",
+      "The model uses the terminology of the Brazilian Olympic Committee's Athlete Development Pathway and draws on the Canadian Long-Term Athlete Development model (LTAD). The difference is that the MDP takes into account the nature of the disability (congenital or acquired) and does not organize the stages by chronological age, since disabilities and adaptive responses are so diverse."
+    ],
+    "rot": {
+      "escolha": "Choose the pathway", "escolha_ajuda": "The pathway changes depending on the origin of the disability.",
+      "c": "Congenital disability", "c_curto": "Congenital",
+      "ap": "Acquired early", "ap_curto": "Acquired early",
+      "at": "Acquired late", "at_curto": "Acquired late",
+      "percurso": "The pathway", "percurso_ajuda": "Choose a stage to see what happens in it.",
+      "etapas_lista": "Pathway stages", "etapa_n": "Stage {n} of {total}",
+      "fase": "Phase", "anterior": "Previous stage", "proxima": "Next stage",
+      "ler_cap": "Read the chapter in the book (PDF, page {p}, in Portuguese)",
+      "antes": "Before the first stage", "diagrama": "Pathway diagram",
+      "diagrama_desc": "Arc with the numbered stages, colored by phase: orange for motor literacy, blue for initiation and green for excellence. The band on the left represents participation para sport.",
+      "marcos_h": "Pathway milestones", "marcos_sub": "Points that change the trajectory, on any pathway.",
+      "part_h": "Participation and excellence", "comparar_h": "Where the model comes from",
+      "comparar_sub": "How the MDP relates to the models that inspired it.",
+      "glossario_h": "Glossary", "livro_h": "The book, chapter by chapter",
+      "livro_sub": "Each stage has its own chapter. The links open the PDF (in Portuguese) at the chapter's page.",
+      "pag": "p. {p}", "banners_h": "Official banners", "banners_t": "The model in 6 languages, with audio and Libras (Brazilian Sign Language) videos.",
+      "banners_btn": "See the banners", "baixar_livro": "Download the full book (PDF, in Portuguese)",
+      "participacao": "Participation para sport"
+    },
+    "fases": {"letramento": "Motor literacy", "iniciacao": "Para sports initiation", "excelencia": "Para sports excellence"},
+    "trajetorias": {
+      "c": "For people born with a disability or who have it from the start of life. The pathway begins with initial encouragement and has 8 stages. Sport classification usually begins in the Learn and train stage.",
+      "ap": "Disability acquired before the end of puberty, when motor skills are not yet consolidated. Rehabilitation and adaptation tend to take longer, with more interventions to build new skills or adapt existing ones. If the disability appears in childhood, sensorimotor stimulation through physical and sports activities should be widely explored.",
+      "at": "Disability acquired after puberty, when motor skills are already consolidated. The person can draw on previous experience and skills (skill transfer) and adapt faster, although challenges in rehabilitation and in rebuilding a sporting identity remain. Beware of the fast track: skipping phases can leave gaps in physical and psychological rehabilitation."
+    },
+    "antes_a": ["Rehabilitation: recovering function and adapting to the new condition. Para sport can be part of this process.", "First involvement: the moment the person is introduced to para sport after acquiring the disability."],
+    "etapas": {
+      "estimulacao": {"nome": "Initial encouragement", "c": "From birth to about age 3, the child receives varied stimuli, including motor ones. It is a decisive period to reduce deficits in motor, cognitive and social development. Games, play and psychomotor activities are organized around each child's needs."},
+      "experimentar": {"nome": "Experiment and play", "c": "The child explores different ways of moving through play. This is the start of motor literacy. Unlike free play without adults, mediation by teachers, caregivers and family is needed here, but the focus remains on fun.", "a": "A phase to explore movement and engage in playful activities. For people who acquired a disability, it can mean rediscovering motor abilities in a new bodily context, which is essential to build confidence and enjoyment of physical activity."},
+      "brincar": {"nome": "Play and learn", "c": "Formal contact with para sports initiation begins. The child learns fundamental motor skills in a guided way, with diversified specialization. Play is still central, now complemented by structured teaching of sports.", "a": "Skill learning becomes more structured: adapting what was already known or learning what fits current abilities. Initiation should be diversified, and competitions inclusive and fun, with festivals, cooperative games or adapted rules."},
+      "aprender": {"nome": "Learn and train", "c": "Practice becomes more structured, preferably in a group of sports. Training is systematic and competitions with flexible rules appear. This is when sport classification may begin: defining the class marks the start of specialization.", "a": "More frequent and systematic practice, with specialized training and local and regional competitions. Classification may begin, but specializing in specific events is best avoided. Classification done too early, still during rehabilitation, can lead to an inappropriate class."},
+      "treinar": {"nome": "Train and compete", "c": "An intensive training routine with more emphasis on competition, developing the technical, tactical and physical skills to compete at a high level. It covers the youth categories up to the transition to adult athlete.", "a": "Transition to intensive training, with regular participation in competitions. Success depends on adapting, accepting and reorganizing skills in the new context, integrating the disability into the athletic identity."},
+      "competir": {"nome": "Compete and win", "c": "The athlete is in the adult category and competes at a high level, seeking results in national and international competitions. It is the consolidation of the career, focused on para sports excellence.", "a": "High-level national and international competition. Getting here involves integrating the disability into one's personal and sporting identity, not as overcoming, but as a natural evolution of the journey."},
+      "vencer": {"nome": "Win and inspire", "c": "Experienced athletes keep competing, maintain and improve results and become role models for new generations, shaping sporting culture.", "a": "With wide experience, the athlete keeps competing and becomes an example, showing that it is possible to adapt and keep progressing in sport."},
+      "inspirar": {"nome": "Inspire and reinvent", "c": "Post-career planning. Many athletes go on to work as coaches, mentors or in other areas of sport, and keep contributing to para sport in new ways.", "a": "Transition to life after a sporting career. Athletes with acquired disabilities can contribute as coaches, mentors or in other roles that support new athletes."}
+    },
+    "marcos": [
+      {"nome": "Rehabilitation", "texto": "Essential for people who acquire a disability. Para sport can be one of the means of rehabilitation and act as a bridge to accepting the new body and the new identity."},
+      {"nome": "First involvement", "texto": "A critical moment for people who acquired a disability: being introduced to para sport. The support received and how suitable the activities are shape the start of the journey."},
+      {"nome": "Early or late disability", "texto": "Early means acquired before the end of puberty; late, afterwards. The distinction helps tailor the intervention to motor development and previous experience."},
+      {"nome": "Para sport classification", "texto": "It should take place when the athlete starts organized participation in their main sport. Being eligible or not for a sport can change the pathway, but does not limit participation para sport."},
+      {"nome": "Progressive disability", "texto": "In conditions such as multiple sclerosis or muscular dystrophy, function changes over the career. Training, classification, psychological support and career planning must be flexible and reviewed regularly."},
+      {"nome": "Assistive technology", "texto": "Products, resources and services that enable access and performance in para sport. In initiation they tend to be simple and low-cost; in excellence, more complex and expensive."}
+    ],
+    "participacao": [
+      "Participation para sport: activities focused on leisure, health and inclusion, accessible to everyone regardless of skill or level. At any point of the journey, a person can move to this pathway.",
+      "Para sports excellence: the high-performance pathway of medals and titles. It depends on personal variables and environmental opportunities, which is why few people reach this level."
+    ],
+    "comparar": {
+      "cols": ["", "LTAD (Canada)", "CDA (Brazilian Olympic Committee)", "MDP"],
+      "linhas": [
+        ["How stages are organized", "By age (Active Start, 0 to 6, up to Train to Win, 18+)", "By development stages", "By stages, without chronological age"],
+        ["Number of stages", "7", "7", "8 (congenital) or 7 (acquired)"],
+        ["Starting point", "Active Start", "Experiment and play", "Initial encouragement, or rehabilitation and first involvement"],
+        ["People with disabilities", "The Canadian version adds Awareness and First involvement", "Not specifically addressed", "Congenital × acquired, early × late"],
+        ["Sport classification", "Not a milestone", "Not a milestone", "A pathway milestone"],
+        ["Move to participation", "Active for Life", "Inspire and reinvent", "Possible at any stage"]
+      ]
+    },
+    "glossario": [
+      ["Motor literacy", "Acquisition of fundamental motor skills, the basis for sporting development."],
+      ["Young athlete × athlete who is young", "In the book, \"atleta jovem\" has a congenital disability or one acquired early in development; \"jovem atleta\" acquired it later and may be in the early phases of sport even when older."],
+      ["Skill transfer", "Using skills already acquired in another sporting context, which helps adaptation to the disability and to new sports."],
+      ["Fast track", "Accelerated passage between phases. In para sport it can come from good skill transfer or from classes with few competitors, with a risk of gaps in rehabilitation."],
+      ["Neural plasticity", "The nervous system's capacity to reorganize itself, important for adapting movement to the conditions of the disability."],
+      ["Participation para sport", "Practice focused on leisure, health and inclusion, open to everyone."],
+      ["Para sports excellence", "The high-performance pathway, seeking results, medals and titles."]
+    ],
+    "capitulos": {
+      "mdp": "Para Sports Development Model", "estimulacao": "Initial encouragement", "experimentar": "Experiment and play",
+      "brincar": "Play and learn", "aprender": "Learn and train", "treinar": "Train and compete",
+      "competir": "Compete and win", "vencer": "Win and inspire", "inspirar": "Inspire and reinvent",
+      "reabilitacao": "Para sport in rehabilitation services", "ta": "Assistive technology in para sport"
+    }
+  },
+  "es": {
+    "titulo": "Modelo de Desarrollo Para-Deportivo",
+    "lead": "Los caminos posibles de una persona con discapacidad en el para-deporte, desde la primera experiencia con el movimiento hasta la excelencia deportiva, siempre con la puerta abierta a la participación en para-deporte.",
+    "autoria": "Basado en el Capítulo 1 del libro Paradesporto: Caminhos e Possibilidades (org. Ciro Winckler), de Mariana Simões Pimentel Gomes, Ciro Winckler y Elke Lima Trigo.",
+    "intro": [
+      "El Modelo de Desarrollo Para-Deportivo (MDP) parte de la idea de que cada persona puede recorrer caminos distintos, y todos son importantes. Algunos llevan a la excelencia para-deportiva, con la búsqueda de resultados y medallas. Otros llevan a la participación en para-deporte, orientada al ocio, la educación y la salud, que debería ser accesible para todos.",
+      "El modelo usa la nomenclatura del Camino de Desarrollo de Atletas del Comité Olímpico de Brasil y dialoga con el modelo canadiense de desarrollo a largo plazo (LTAD). La diferencia es que el MDP considera la naturaleza de la discapacidad (congénita o adquirida) y no organiza las etapas por edad cronológica, ya que las discapacidades y las respuestas de adaptación son muy diversas."
+    ],
+    "rot": {
+      "escolha": "Elija el camino", "escolha_ajuda": "El recorrido cambia según el origen de la discapacidad.",
+      "c": "Discapacidad congénita", "c_curto": "Congénita",
+      "ap": "Adquirida precozmente", "ap_curto": "Adquirida precoz",
+      "at": "Adquirida tardíamente", "at_curto": "Adquirida tardía",
+      "percurso": "El recorrido", "percurso_ajuda": "Elija una etapa para ver qué ocurre en ella.",
+      "etapas_lista": "Etapas del recorrido", "etapa_n": "Etapa {n} de {total}",
+      "fase": "Fase", "anterior": "Etapa anterior", "proxima": "Etapa siguiente",
+      "ler_cap": "Leer el capítulo en el libro (PDF, página {p}, en portugués)",
+      "antes": "Antes de la primera etapa", "diagrama": "Diagrama del recorrido",
+      "diagrama_desc": "Arco con las etapas numeradas, coloreado por fase: naranja para alfabetización motriz, azul para iniciación y verde para excelencia. La franja de la izquierda representa la participación en para-deporte.",
+      "marcos_h": "Hitos del recorrido", "marcos_sub": "Puntos que cambian la trayectoria, en cualquier camino.",
+      "part_h": "Participación y excelencia", "comparar_h": "De dónde viene el modelo",
+      "comparar_sub": "Cómo se relaciona el MDP con los modelos que lo inspiraron.",
+      "glossario_h": "Glosario", "livro_h": "El libro, capítulo a capítulo",
+      "livro_sub": "Cada etapa tiene su propio capítulo. Los enlaces abren el PDF (en portugués) en la página del capítulo.",
+      "pag": "p. {p}", "banners_h": "Banners oficiales", "banners_t": "El modelo en 6 idiomas, con audio y videos en Libras (lengua de señas brasileña).",
+      "banners_btn": "Ver los banners", "baixar_livro": "Descargar el libro completo (PDF, en portugués)",
+      "participacao": "Participación en para-deporte"
+    },
+    "fases": {"letramento": "Alfabetización motriz", "iniciacao": "Iniciación para-deportiva", "excelencia": "Excelencia para-deportiva"},
+    "trajetorias": {
+      "c": "Para quien nace con la discapacidad o la tiene desde el inicio de la vida. El recorrido empieza en la estimulación inicial y tiene 8 etapas. La clasificación deportiva suele comenzar en la etapa Aprender y entrenar.",
+      "ap": "Discapacidad adquirida antes del final de la pubertad, cuando las habilidades motoras aún no están consolidadas. La rehabilitación y la adaptación suelen ser más largas, con más intervenciones para construir nuevas habilidades o adaptar las existentes. Si la discapacidad aparece en la infancia, se recomienda explorar ampliamente la estimulación sensoriomotora mediante actividades físico-deportivas.",
+      "at": "Discapacidad adquirida después de la pubertad, con las habilidades motoras ya consolidadas. La persona puede aprovechar experiencias y competencias anteriores (transferencia de habilidades) y adaptarse más rápido, aunque sigue enfrentando desafíos en la rehabilitación y en la reconstrucción de su identidad deportiva. Atención al camino rápido: saltar fases puede dejar lagunas en la rehabilitación física y psicológica."
+    },
+    "antes_a": ["Rehabilitación: recuperar la funcionalidad y adaptarse a la nueva condición. El para-deporte puede formar parte de este proceso.", "Primer contacto: el momento en que la persona conoce el para-deporte después de adquirir la discapacidad."],
+    "etapas": {
+      "estimulacao": {"nome": "Estimulación inicial", "c": "Desde el nacimiento hasta cerca de los 3 años, el niño recibe estímulos variados, incluidos los motores. Es un período decisivo para atenuar déficits en el desarrollo motor, cognitivo y social. Juegos y actividades de psicomotricidad se organizan según las necesidades de cada niño."},
+      "experimentar": {"nome": "Experimentar y jugar", "c": "El niño explora distintas formas de movimiento jugando. Es el inicio de la alfabetización motriz. A diferencia del juego libre sin adultos, aquí la mediación de docentes, cuidadores y familiares es necesaria, pero el foco sigue siendo la diversión.", "a": "Fase para explorar movimientos y participar en actividades lúdicas. Para quien adquirió la discapacidad, puede significar redescubrir las capacidades motoras en un nuevo contexto corporal, algo esencial para ganar confianza y placer en la actividad física."},
+      "brincar": {"nome": "Jugar y aprender", "c": "Comienza el contacto formal con la iniciación para-deportiva. El niño aprende habilidades motoras fundamentales de forma orientada, con especialización diversificada. El juego sigue siendo central, ahora complementado con la enseñanza estructurada de modalidades.", "a": "El aprendizaje se vuelve más estructurado: adaptar lo que ya se sabía o aprender lo que encaja con las capacidades actuales. La iniciación debe ser diversificada, y las competiciones, inclusivas y divertidas, con festivales, juegos cooperativos o reglas adaptadas."},
+      "aprender": {"nome": "Aprender y entrenar", "c": "La práctica se vuelve más estructurada, preferiblemente en un grupo de modalidades. El entrenamiento es sistemático y aparecen competiciones con reglas flexibles. Es cuando puede empezar la clasificación deportiva: definir la clase marca el inicio de la especialización.", "a": "Práctica más frecuente y sistemática, con entrenamiento especializado y competiciones locales y regionales. La clasificación puede comenzar, pero conviene evitar especializarse en pruebas concretas. Una clasificación hecha demasiado pronto, aún en la rehabilitación, puede llevar a una clase inadecuada."},
+      "treinar": {"nome": "Entrenar y competir", "c": "Rutina de entrenamiento intensivo y más énfasis en las competiciones, desarrollando las competencias técnicas, tácticas y físicas para competir a alto nivel. Abarca el paso por las categorías de base hasta la transición a atleta adulto.", "a": "Transición a entrenamientos intensivos, con participación regular en competiciones. El éxito depende de adaptar, aceptar y reorganizar las habilidades en el nuevo contexto, integrando la discapacidad en la identidad de atleta."},
+      "competir": {"nome": "Competir y ganar", "c": "El atleta está en la categoría adulta y compite a alto nivel, buscando resultados en competiciones nacionales e internacionales. Es la consolidación de la carrera, con foco en la excelencia para-deportiva.", "a": "Competición a alto nivel, nacional e internacional. Llegar aquí implica integrar la discapacidad en la identidad personal y deportiva, no como superación, sino como evolución natural de la trayectoria."},
+      "vencer": {"nome": "Ganar e inspirar", "c": "Atletas experimentados siguen compitiendo, mantienen y mejoran sus resultados y se convierten en referentes para las nuevas generaciones, influyendo en la cultura deportiva.", "a": "Con amplia experiencia, el atleta sigue compitiendo y se convierte en ejemplo, mostrando que es posible adaptarse y seguir progresando en el deporte."},
+      "inspirar": {"nome": "Inspirar y reinventar", "c": "Planificación del post-carrera. Muchos atletas pasan a trabajar como entrenadores, mentores o en otras áreas del deporte, y siguen contribuyendo al para-deporte de nuevas maneras.", "a": "Transición a la vida después de la carrera deportiva. Los atletas con discapacidad adquirida pueden contribuir como entrenadores, mentores o en otros roles que apoyen a nuevos atletas."}
+    },
+    "marcos": [
+      {"nome": "Rehabilitación", "texto": "Indispensable para quien adquiere una discapacidad. El para-deporte puede ser uno de los medios de la rehabilitación y servir de puente para aceptar el nuevo cuerpo y la nueva identidad."},
+      {"nome": "Primer contacto", "texto": "Momento crítico para quien adquirió la discapacidad: la presentación al para-deporte. El apoyo recibido y la adecuación de las actividades influyen en el inicio de la trayectoria."},
+      {"nome": "Discapacidad precoz o tardía", "texto": "Precoz es la adquirida antes del final de la pubertad; tardía, después. La distinción ayuda a ajustar la intervención al desarrollo motor y a las experiencias previas."},
+      {"nome": "Clasificación para-deportiva", "texto": "Debe realizarse cuando el atleta inicia la participación organizada en su deporte principal. Ser elegible o no para una modalidad puede cambiar el camino, pero no limita la participación en para-deporte."},
+      {"nome": "Discapacidad progresiva", "texto": "En condiciones como la esclerosis múltiple o la distrofia muscular, la funcionalidad cambia a lo largo de la carrera. Entrenamiento, clasificación, apoyo psicológico y planificación de carrera deben ser flexibles y revisarse con regularidad."},
+      {"nome": "Tecnología de apoyo", "texto": "Productos, recursos y servicios que dan acceso y rendimiento en el para-deporte. En la iniciación suelen ser simples y de bajo costo; en la excelencia, más complejos y caros."}
+    ],
+    "participacao": [
+      "Participación en para-deporte: actividades con énfasis en el ocio, la salud y la inclusión, accesibles para todos, sin importar la habilidad o el nivel. En cualquier momento de la trayectoria, la persona puede pasar a este camino.",
+      "Excelencia para-deportiva: el camino del alto rendimiento, de medallas y títulos. Depende de variables personales y de oportunidades del entorno, por eso pocas personas llegan a ese nivel."
+    ],
+    "comparar": {
+      "cols": ["", "LTAD (Canadá)", "CDA (Comité Olímpico de Brasil)", "MDP"],
+      "linhas": [
+        ["Organización de las etapas", "Por edad (Active Start, de 0 a 6 años, hasta Train to Win, 18+)", "Por etapas de desarrollo", "Por etapas, sin edad cronológica"],
+        ["Número de etapas", "7", "7", "8 (congénita) o 7 (adquirida)"],
+        ["Punto de partida", "Active Start", "Experimentar y jugar", "Estimulación inicial, o rehabilitación y primer contacto"],
+        ["Personas con discapacidad", "La versión canadiense añade Conciencia y Primer contacto", "No lo trata específicamente", "Congénita × adquirida, precoz × tardía"],
+        ["Clasificación deportiva", "No es un hito", "No es un hito", "Hito del recorrido"],
+        ["Paso a la participación", "Active for Life", "Inspirar y reinventarse", "Posible en cualquier etapa"]
+      ]
+    },
+    "glossario": [
+      ["Alfabetización motriz", "Adquisición de las habilidades motoras fundamentales, base del desarrollo deportivo."],
+      ["Atleta joven × joven atleta", "Atleta joven tiene discapacidad congénita o adquirida al inicio del desarrollo. Joven atleta la adquirió después y puede estar en las fases iniciales del deporte aunque sea mayor."],
+      ["Transferencia de habilidades", "Usar competencias ya adquiridas en otro contexto deportivo, lo que ayuda a adaptarse a la discapacidad y a nuevas modalidades."],
+      ["Camino rápido (fast-track)", "Paso acelerado entre fases. En el para-deporte puede deberse a una buena transferencia de habilidades o a clases con pocos competidores, con riesgo de lagunas en la rehabilitación."],
+      ["Plasticidad neural", "Capacidad del sistema nervioso para reorganizarse, importante en la adaptación de los movimientos a las condiciones de la discapacidad."],
+      ["Participación en para-deporte", "Práctica centrada en el ocio, la salud y la inclusión, abierta a todos."],
+      ["Excelencia para-deportiva", "Camino del alto rendimiento, con búsqueda de resultados, medallas y títulos."]
+    ],
+    "capitulos": {
+      "mdp": "Modelo de Desarrollo Para-Deportivo", "estimulacao": "Estimulación inicial", "experimentar": "Experimentar y jugar",
+      "brincar": "Jugar y aprender", "aprender": "Aprender y entrenar", "treinar": "Entrenar y competir",
+      "competir": "Competir y ganar", "vencer": "Ganar e inspirar", "inspirar": "Inspirar y reinventarse",
+      "reabilitacao": "El para-deporte en servicios de rehabilitación", "ta": "Tecnología de apoyo en el para-deporte"
+    }
+  }
+}
